@@ -1,7 +1,7 @@
 {
  "_doc": "État persistant de déduplication. vus = liens/ids déjà rencontrés par source. postees = offres envoyées dans Slack. La clé primaire est toujours le lien/id, jamais la date.",
  "maj": "2026-11-27",
- "dernier_brief": 88,
+ "dernier_brief": 89,
  "vus": {
   "jobup": [
    "https://www.jobup.ch/fr/emplois/detail/e0d84c8f-749d-4fc8-bfe4-c2d090384441/",
@@ -1617,7 +1617,8 @@
    "bc77c6ea-d41a-4fe9-a320-1a8b718b3049",
    "b2fd0584-a99f-488d-a596-6cef0040c83a",
    "d998e72e-a8a9-4dbe-890f-c15ac2286c45",
-   "4a3ed7f7-c758-436f-a75a-9ec1c23804ab"
+   "4a3ed7f7-c758-436f-a75a-9ec1c23804ab",
+   "89d07a52-fba1-42de-8471-6153c25b78b6"
   ],
   "ats_employeurs": [
    "https://recrutement.eben-hezer.ch/jobs/7602918-responsable-communication-et-recherche-de-fonds",
@@ -5384,7 +5385,22 @@
    "4495082679",
    "4493889173",
    "4495300295",
-   "4495088760"
+   "4495088760",
+   "4496028581",
+   "4495316414",
+   "4496022484",
+   "4495369532",
+   "4496059394",
+   "4493889215",
+   "4493899700",
+   "4495814390",
+   "4495081949",
+   "4494255275",
+   "4493886666",
+   "4495894060",
+   "4495598447",
+   "4495042436",
+   "4494247666"
   ],
   "chuv": [
    "https://recrutement.chuv.ch/vacancy/motion-designer-videaste-au-sein-du-service-de-communication-316433.html"
@@ -5432,7 +5448,8 @@
    "Lausanne Aquatique — Responsable communication 70-80 % (14.11, 👀 sans lien)",
    "BAT — Brand Marketing Executive Vuse (16.11, 👀 sans lien)",
    "Atinary — Marketing & Social Media Associate (20.11, 👀 sans lien)",
-   "EBU — Communications & Content Officer EBU Sport (27.11, 👀 sans lien)"
+   "EBU — Communications & Content Officer EBU Sport (27.11, 👀 sans lien)",
+   "Communications and Branding Consultancy | Nonviolent Peaceforce"
   ],
   "lever": [
    "3d1597a7-4535-4f22-8554-9a4a5df242b9",
@@ -7403,7 +7420,28 @@
    "62ce3dee-06db-4fd7-93d0-702c98e1a9d3",
    "60672b58-4688-4a30-8134-37a2de367e81",
    "3e148b00-12e2-445e-bcd5-743fb7ba7f2d",
-   "024dc7ba-d5f2-4549-9ca1-c046e972f290"
+   "024dc7ba-d5f2-4549-9ca1-c046e972f290",
+   "dcf5567e-126d-4c1f-98e9-d892cd3fca8c",
+   "df184768-7b99-4bb9-be01-99e2d09e4ec8",
+   "52cb7c0f-ece0-41e9-83b3-ce52174ee620",
+   "3be5ba55-001e-441e-b77c-e191f2bca829",
+   "e3ee4ba5-0bfd-4cf2-9fba-70b01de9dffc",
+   "b0fab338-a577-496b-92b7-fc73acd20c6f",
+   "f5e424e1-c218-4f36-ba8a-2474012073cb",
+   "d3c42cb3-ee0d-47f8-a9f1-b3da0656e707",
+   "02df61f5-fa94-464a-872b-cbadee97914f",
+   "82e7c5a5-6fb4-40d4-8ab8-fb51d61951a2",
+   "2ea25273-0dd7-40d3-8c07-9d634c40eb47",
+   "635898cb-676c-416d-9af4-f126b4b0d90d",
+   "c2e0f515-e5af-4ac5-b4d5-692367f6a6df",
+   "b24fbfbb-f037-4aa4-8033-741c4aecb7c0",
+   "f1a03f72-2c7b-40bd-8c49-f7ed5da3e510",
+   "46343360-ad3e-40bd-8215-0235bf6c5b37",
+   "e224e564-a7c5-4074-a832-5eb063cbd5f6",
+   "728f5634-24b0-4c7c-a068-d53c8712464b",
+   "36734898-d2d8-4204-bf86-03e2b0a1f982",
+   "3df0ece2-4771-4d14-ac64-88b5146ba27d",
+   "9ac4ebdb-9f22-40e4-b8f8-6658a18e376e"
   ]
  },
  "postees": [
@@ -9919,6 +9957,22 @@
    "titre": "Designer Horloger",
    "entreprise": "Blancpain SA",
    "lien": "https://www.jobup.ch/fr/emplois/detail/4a3ed7f7-c758-436f-a75a-9ec1c23804ab/"
+  },
+  {
+   "brief": 89,
+   "date": "2026-11-29",
+   "score": "👀",
+   "titre": "Social Media Manager (marque streetwear)",
+   "entreprise": "Twine (client non nommé)",
+   "lien": "https://ch.linkedin.com/jobs/view/social-media-manager-at-twine-4493886666"
+  },
+  {
+   "brief": 89,
+   "date": "2026-11-29",
+   "score": "👀",
+   "titre": "Communications and Branding Consultancy (UCP Academy)",
+   "entreprise": "Nonviolent Peaceforce",
+   "lien": ""
   }
  ]
 }

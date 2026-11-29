@@ -1,6 +1,6 @@
 {
  "_doc": "Source de vérité du job board artifact. Chaque run quotidien : ajouter les NOUVELLES offres publiées au brief, mettre à jour st (ouverte/fermee/incertaine) et jours des suivies, puis python3 state/build_board.py et republier l'artifact (même URL). Champs : d=date publication brief, b=n° brief, s=cible|solide|avoir, st=ouverte|fermee|incertaine, t=titre, c=entreprise, l=lieu, tx=taux, ct=contrat, xp=expérience exigée, u=lien verbatim (null=à retrouver), n=note/accroche, g=GenAI, cl=mention Claude, dl=deadline, suivi=pin re-checké quotidiennement, depuis=date première apparition pour les suivies",
- "maj": "2026-11-28",
+ "maj": "2026-11-29",
  "offres": [
   {
    "d": "2026-10-03",
@@ -6724,6 +6724,75 @@
     "Design produit, pas marketing"
    ],
    "at": "Ta pratique 3D (Overnight) colle au volet rendus."
+  },
+  {
+   "d": "2026-11-29",
+   "b": 89,
+   "st": "ouverte",
+   "cl": false,
+   "dl": null,
+   "s": "avoir",
+   "t": "Social Media Manager (marque streetwear)",
+   "c": "Twine (client non nommé)",
+   "l": "Remote Suisse",
+   "dist": "Remote",
+   "tx": "n.p.",
+   "ct": "Freelance / contrat",
+   "xp": "Mid-Senior, non chiffrée",
+   "lg": "EN",
+   "g": true,
+   "u": "https://ch.linkedin.com/jobs/view/social-media-manager-at-twine-4493886666",
+   "n": "Stratégie de contenu Instagram et TikTok pour une marque de streetwear masculin inspirée du luxe, à partir de photos et vidéos de mode générées par IA ; croissance organique, campagnes pour les ventes Shopify, reporting mensuel.",
+   "fit": {
+    "m": 2,
+    "da": 2,
+    "ia": 2,
+    "pct": 62
+   },
+   "ms": [
+    "Contenus mode générés par IA",
+    "Social media Instagram/TikTok",
+    "Shopify"
+   ],
+   "inf": [
+    "Mission freelance (Twine est une plateforme de freelances)"
+   ],
+   "at": "GenAI au cœur du poste : visuels de mode générés par IA."
+  },
+  {
+   "d": "2026-11-29",
+   "b": 89,
+   "st": "ouverte",
+   "cl": false,
+   "dl": null,
+   "s": "avoir",
+   "t": "Communications and Branding Consultancy (UCP Academy)",
+   "c": "Nonviolent Peaceforce",
+   "l": "Remote (listée Lausanne)",
+   "dist": "Remote",
+   "tx": "n.p.",
+   "ct": "Consultance",
+   "xp": "non connue",
+   "lg": "EN",
+   "g": false,
+   "u": "",
+   "n": "Définir la stratégie de marque de l'UCP Academy (plateforme d'apprentissage en ligne, lancement 2027), documenter un pilote de formation vocale en RDC en études de cas, concevoir la stratégie marketing.",
+   "fit": {
+    "m": 2,
+    "da": 1,
+    "ia": 0,
+    "pct": 45
+   },
+   "ms": [
+    "Stratégie de marque",
+    "Études de cas",
+    "Plan marketing"
+   ],
+   "inf": [
+    "Mission de consultance courte",
+    "Lien non vérifié (agrégateur bloqué)"
+   ],
+   "at": "🔎 cherche « Communications and Branding Consultancy UCP Academy » sur le site de Nonviolent Peaceforce."
   }
  ]
 }
