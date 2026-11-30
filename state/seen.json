@@ -1,7 +1,7 @@
 {
  "_doc": "État persistant de déduplication. vus = liens/ids déjà rencontrés par source. postees = offres envoyées dans Slack. La clé primaire est toujours le lien/id, jamais la date.",
  "maj": "2026-11-27",
- "dernier_brief": 89,
+ "dernier_brief": 90,
  "vus": {
   "jobup": [
    "https://www.jobup.ch/fr/emplois/detail/e0d84c8f-749d-4fc8-bfe4-c2d090384441/",
@@ -1618,7 +1618,8 @@
    "b2fd0584-a99f-488d-a596-6cef0040c83a",
    "d998e72e-a8a9-4dbe-890f-c15ac2286c45",
    "4a3ed7f7-c758-436f-a75a-9ec1c23804ab",
-   "89d07a52-fba1-42de-8471-6153c25b78b6"
+   "89d07a52-fba1-42de-8471-6153c25b78b6",
+   "8b301132-575f-4cbf-809e-25395e266b65"
   ],
   "ats_employeurs": [
    "https://recrutement.eben-hezer.ch/jobs/7602918-responsable-communication-et-recherche-de-fonds",
@@ -5400,7 +5401,34 @@
    "4495894060",
    "4495598447",
    "4495042436",
-   "4494247666"
+   "4494247666",
+   "4495835004",
+   "4496063670",
+   "4496091024",
+   "4495838677",
+   "4495310612",
+   "4494294057",
+   "4495093260",
+   "4496316133",
+   "4495823696",
+   "4494217418",
+   "4496094456",
+   "4495592456",
+   "4494665593",
+   "4496014870",
+   "4496028751",
+   "4495591834",
+   "4496019538",
+   "4495096235",
+   "4495310614",
+   "4494508661",
+   "4496088373",
+   "4495607936",
+   "4494225300",
+   "4495861087",
+   "4495617228",
+   "4495820280",
+   "4495662275"
   ],
   "chuv": [
    "https://recrutement.chuv.ch/vacancy/motion-designer-videaste-au-sein-du-service-de-communication-316433.html"
@@ -7441,7 +7469,12 @@
    "728f5634-24b0-4c7c-a068-d53c8712464b",
    "36734898-d2d8-4204-bf86-03e2b0a1f982",
    "3df0ece2-4771-4d14-ac64-88b5146ba27d",
-   "9ac4ebdb-9f22-40e4-b8f8-6658a18e376e"
+   "9ac4ebdb-9f22-40e4-b8f8-6658a18e376e",
+   "e6062221-0c41-4c01-b7aa-e8cdd9822237",
+   "f0fd13bb-ce12-4cf5-a2cd-957f67527ab1",
+   "d1ef098d-2a21-42cc-a710-6c81ac12c299",
+   "76f3405b-bcff-4ed2-b9c7-737a4e833c6d",
+   "69f99164-d4c8-4d86-b6ba-07e93dad7c87"
   ]
  },
  "postees": [
@@ -9973,6 +10006,14 @@
    "titre": "Communications and Branding Consultancy (UCP Academy)",
    "entreprise": "Nonviolent Peaceforce",
    "lien": ""
+  },
+  {
+   "brief": 90,
+   "date": "2026-11-30",
+   "score": "✅",
+   "titre": "Content & Digital Communications Specialist (remplacement congé maternité)",
+   "entreprise": "Itecor Suisse SA",
+   "lien": "https://www.jobup.ch/en/jobs/detail/8b301132-575f-4cbf-809e-25395e266b65/"
   }
  ]
 }

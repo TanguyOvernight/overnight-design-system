@@ -1,6 +1,6 @@
 {
  "_doc": "Source de vérité du job board artifact. Chaque run quotidien : ajouter les NOUVELLES offres publiées au brief, mettre à jour st (ouverte/fermee/incertaine) et jours des suivies, puis python3 state/build_board.py et republier l'artifact (même URL). Champs : d=date publication brief, b=n° brief, s=cible|solide|avoir, st=ouverte|fermee|incertaine, t=titre, c=entreprise, l=lieu, tx=taux, ct=contrat, xp=expérience exigée, u=lien verbatim (null=à retrouver), n=note/accroche, g=GenAI, cl=mention Claude, dl=deadline, suivi=pin re-checké quotidiennement, depuis=date première apparition pour les suivies",
- "maj": "2026-11-29",
+ "maj": "2026-11-30",
  "offres": [
   {
    "d": "2026-10-03",
@@ -6793,6 +6793,41 @@
     "Lien non vérifié (agrégateur bloqué)"
    ],
    "at": "🔎 cherche « Communications and Branding Consultancy UCP Academy » sur le site de Nonviolent Peaceforce."
+  },
+  {
+   "d": "2026-11-30",
+   "b": 90,
+   "st": "ouverte",
+   "cl": false,
+   "dl": null,
+   "s": "solide",
+   "t": "Content & Digital Communications Specialist (remplacement congé maternité)",
+   "c": "Itecor Suisse SA",
+   "l": "Vevey",
+   "dist": "~15 min en train",
+   "tx": "100%",
+   "ct": "CDD 12 mois",
+   "xp": "junior à confirmé (stages acceptés)",
+   "lg": "EN courant, FR un plus",
+   "g": true,
+   "u": "https://www.jobup.ch/en/jobs/detail/8b301132-575f-4cbf-809e-25395e266b65/",
+   "n": "Créer les contenus du site, de LinkedIn et des newsletters, concevoir visuels et vidéos courtes, communication interne Suisse–France ; utiliser l'IA et l'automatisation pour produire plus efficacement.",
+   "fit": {
+    "m": 2,
+    "da": 2,
+    "ia": 2,
+    "pct": 68
+   },
+   "ms": [
+    "Contenus LinkedIn et site",
+    "Visuels et vidéo courte",
+    "IA et automatisation"
+   ],
+   "inf": [
+    "CDD de 12 mois (remplacement)",
+    "Niveau plutôt junior"
+   ],
+   "at": "Mission « AI & Automation » écrite noir sur blanc ; cabinet de conseil IT."
   }
  ]
 }
