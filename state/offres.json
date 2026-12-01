@@ -1,6 +1,6 @@
 {
  "_doc": "Source de vérité du job board artifact. Chaque run quotidien : ajouter les NOUVELLES offres publiées au brief, mettre à jour st (ouverte/fermee/incertaine) et jours des suivies, puis python3 state/build_board.py et republier l'artifact (même URL). Champs : d=date publication brief, b=n° brief, s=cible|solide|avoir, st=ouverte|fermee|incertaine, t=titre, c=entreprise, l=lieu, tx=taux, ct=contrat, xp=expérience exigée, u=lien verbatim (null=à retrouver), n=note/accroche, g=GenAI, cl=mention Claude, dl=deadline, suivi=pin re-checké quotidiennement, depuis=date première apparition pour les suivies",
- "maj": "2026-11-30",
+ "maj": "2026-12-01",
  "offres": [
   {
    "d": "2026-10-03",
@@ -6828,6 +6828,110 @@
     "Niveau plutôt junior"
    ],
    "at": "Mission « AI & Automation » écrite noir sur blanc ; cabinet de conseil IT."
+  },
+  {
+   "d": "2026-12-01",
+   "b": 91,
+   "st": "ouverte",
+   "cl": false,
+   "dl": null,
+   "s": "solide",
+   "t": "Creative Marketing Designer",
+   "c": "Jobgether (client non nommé)",
+   "l": "Remote Suisse",
+   "dist": "Remote",
+   "tx": "100%",
+   "ct": "n.p.",
+   "xp": "non chiffrée",
+   "lg": "EN",
+   "g": true,
+   "u": "https://ch.linkedin.com/jobs/view/creative-marketing-designer-at-jobgether-4495983769",
+   "n": "Créer les visuels statiques et vidéo des campagnes publicitaires (motion design, montage), gérer templates et librairies Figma, tester de nouvelles approches créatives avec des outils d'IA générative.",
+   "fit": {
+    "m": 2,
+    "da": 3,
+    "ia": 3,
+    "pct": 74
+   },
+   "ms": [
+    "Outils IA créatifs (Midjourney, Runway, ComfyUI, HeyGen, Kling)",
+    "After Effects, Figma, Photoshop, Illustrator",
+    "Vidéo publicitaire"
+   ],
+   "inf": [
+    "Client non nommé",
+    "Orienté créas publicitaires à la performance"
+   ],
+   "at": "IA générative au cœur du poste : la liste d'outils correspond à ta pratique."
+  },
+  {
+   "d": "2026-12-01",
+   "b": 91,
+   "st": "ouverte",
+   "cl": false,
+   "dl": null,
+   "s": "avoir",
+   "t": "Marketing Assistant (Brand & Communication)",
+   "c": "Interiman Group",
+   "l": "Renens",
+   "dist": "5 km",
+   "tx": "100%",
+   "ct": "n.p.",
+   "xp": "1-2 ans",
+   "lg": "FR + EN ou DE",
+   "g": false,
+   "u": "https://ch.linkedin.com/jobs/view/marketing-assistant-at-interiman-group-4496322831",
+   "n": "Exécution marketing au quotidien pour le groupe RH (10 sociétés) : publications selon le calendrier éditorial, supports de communication, coordination ; bases en outils d'IA, Canva ou Adobe.",
+   "fit": {
+    "m": 2,
+    "da": 1,
+    "ia": 1,
+    "pct": 52
+   },
+   "ms": [
+    "Exécution marketing",
+    "Réseaux sociaux",
+    "Canva / Adobe"
+   ],
+   "inf": [
+    "Poste d'assistant, niveau junior"
+   ],
+   "at": "À 5 km, accessible en transports."
+  },
+  {
+   "d": "2026-12-01",
+   "b": 91,
+   "st": "ouverte",
+   "cl": false,
+   "dl": null,
+   "s": "avoir",
+   "t": "Change and Communication Specialist",
+   "c": "Jobgether (client non nommé)",
+   "l": "Remote Suisse",
+   "dist": "Remote",
+   "tx": "100%",
+   "ct": "n.p.",
+   "xp": "5+ ans",
+   "lg": "EN (DE un plus)",
+   "g": false,
+   "u": "https://ch.linkedin.com/jobs/view/change-and-communication-specialist-at-jobgether-4496204526",
+   "n": "Communication de transformation digitale : rendre accessibles des changements de processus et d'outils par le storytelling et des contenus multimédia, y compris vidéo produite avec des outils d'IA.",
+   "fit": {
+    "m": 1,
+    "da": 1,
+    "ia": 1,
+    "pct": 46
+   },
+   "ms": [
+    "Communication interne et du changement",
+    "Vidéo avec outils IA",
+    "Storytelling"
+   ],
+   "inf": [
+    "5 ans minimum",
+    "Déplacements en Europe"
+   ],
+   "at": ""
   }
  ]
 }
