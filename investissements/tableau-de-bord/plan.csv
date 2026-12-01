@@ -1,9 +1,10 @@
 cle,libelle,valeur
-action,Action prioritaire,VENDRE la moitié de Nvidia ET acheter 43 parts de WPEA
-action_parts,Nombre de parts à saisir,43
-montant,Montant de l'achat WPEA,299.71 €
-vente,Vente Nvidia,0.53 part — environ 72 €
-r_apres,Part risquée après les deux opérations,20.42 %
-jours,Jours depuis la première recommandation,43
-versement,Prochain versement,500 € le 1er décembre
+action,Action prioritaire,Acheter 70 parts de WPEA avec le versement du 1er décembre
+action_parts,Nombre de parts à saisir,70
+montant,Montant de l'achat,493.50 € — sous 500 € donc premier ordre du mois GRATUIT
+reste,Ce qu'on laisse en cash,~311 € — pour l'ordre gratuit de janvier (payer 2.81 % de frais pour tout placer maintenant coûterait 1.52 € de plus que d'attendre)
+r_apres,Part risquée après l'achat,21.62 % — sous la butée de 25 % pour la première fois depuis cinq semaines
+jours,Jours depuis la première recommandation d'achat du cœur,45
+retard,Ce que le retard a coûté,Les mêmes 43 parts coûtent 3.44 € de plus qu'au 27/11 — plus que les frais que le report devait éviter
+nvidia,Vente Nvidia,RETIRÉE le 30/11 — le précédent SEC de 2022 (5,5 M$) vide le motif, et R se répare par l'achat du cœur
 frais_regle,Pourquoi 0 €,Premier ordre du mois gratuit en formule Starter si le montant reste sous 500 € — à confirmer sur l'écran de validation

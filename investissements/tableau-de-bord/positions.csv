@@ -1,7 +1,7 @@
 poche,ligne,ticker,valeur_eur,pv_eur,categorie,note
-PEA Fortuneo,iShares MSCI World Swap PEA,WPEA,487.90,-7.84,Cœur,70 parts · PRU 7.082 € · seule ligne encore sous son PRU
-eToro,Vanguard Total Stock Market,VTI,281.15,+57.92,Cœur,
-eToro,iShares Core MSCI World,SWDA,227.18,+54.45,Cœur,
-eToro,Nvidia,NVDA,144.92,+10.98,Risqué,🔴 enquête SEC sur la comptabilité (inchangée) · vendre la MOITIÉ — 35.8 % de la poche risquée
-eToro,Tesla,TSLA,187.43,+8.84,Risqué,repassée au-dessus du PRU
-eToro,Microsoft,MSFT.RTH,72.70,+16.45,Risqué,
+PEA Fortuneo,iShares MSCI World Swap PEA,WPEA,493.50,-2.24,Cœur,70 parts · PRU 7.082 € · à -2.24 € du seuil de rentabilité
+eToro,Vanguard Total Stock Market,VTI,283.41,+60.18,Cœur,
+eToro,iShares Core MSCI World,SWDA,230.20,+57.47,Cœur,
+eToro,Nvidia,NVDA,147.39,+13.45,Risqué,recommandation de vente RETIRÉE le 30/11 — le précédent SEC de 2022 s'est soldé par 5,5 M$
+eToro,Tesla,TSLA,194.52,+15.93,Risqué,
+eToro,Microsoft,MSFT.RTH,72.10,+15.85,Risqué,

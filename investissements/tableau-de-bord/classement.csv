@@ -1,7 +1,8 @@
 rang,candidat,cours,devise,seuil,statut
-1,Cœur World (WPEA),6.97,€,,ACHAT — 43 parts = 299.71 € (tout le cash du PEA) · R passe de 28.91 % à 23.81 %
-2,STMicroelectronics,37.15,€,42 (SUSPENDU),DÉCLENCHEUR SUSPENDU — 11.6 % sous le seuil · l'écart hebdo vendredi-vendredi n'est que de -1.7 pt contre le CAC (et non -11.4 pt comme le laissait croire la fenêtre lundi-jeudi) · la suspension tient sur la thèse non réinstruite, pas sur l'écart
-3,Eli Lilly,1392.38,$,PER 33,DORMANTE — PER 45.2
+1,Cœur World (WPEA),7.05,€,,ACHAT — 70 parts = 493.50 € (ordre gratuit de décembre) · garder ~311 € pour janvier · R passe de 29.13 % à 21.62 %
+2,STMicroelectronics,38.43,€,42 (SUSPENDU),DÉCLENCHEUR SUSPENDU — 8.5 % sous le seuil après un rebond de 3.45 % · réarmement par une thèse écrite ou un fait émetteur daté
+3,Eli Lilly,1394.32,$,PER 33,DORMANTE — PER ~45
 4,Magnum Ice Cream,,€,,Dormant
-radar,Vallourec,15.56,€,,RADAR — +0.52 % sur la semaine après 6 baisses · toujours aucun fait publié depuis le T3
-tuée,ICAPE Holding,9.88,€,,TUÉE le 13/11 — +5.11 % sur la semaine, au plus haut annuel
+radar,Vallourec,15.26,€,,RADAR — aucun fait publié depuis le T3 du 20/11
+non instruite,Sanofi,97.95,€,,NON INSTRUITE — rachat d'Insmed pour 41 Md$ annoncé le 24/11 (+15.2 % en deux séances) · échoue à T1 PRIX (proche du plus haut) donc le dossier n'est pas ouvert · PER 28.2
+tuée,ICAPE Holding,,€,,TUÉE le 13/11
