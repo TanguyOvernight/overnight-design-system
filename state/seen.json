@@ -1,7 +1,7 @@
 {
  "_doc": "État persistant de déduplication. vus = liens/ids déjà rencontrés par source. postees = offres envoyées dans Slack. La clé primaire est toujours le lien/id, jamais la date.",
  "maj": "2026-11-27",
- "dernier_brief": 91,
+ "dernier_brief": 92,
  "vus": {
   "jobup": [
    "https://www.jobup.ch/fr/emplois/detail/e0d84c8f-749d-4fc8-bfe4-c2d090384441/",
@@ -1619,7 +1619,8 @@
    "d998e72e-a8a9-4dbe-890f-c15ac2286c45",
    "4a3ed7f7-c758-436f-a75a-9ec1c23804ab",
    "89d07a52-fba1-42de-8471-6153c25b78b6",
-   "8b301132-575f-4cbf-809e-25395e266b65"
+   "8b301132-575f-4cbf-809e-25395e266b65",
+   "47778f2e-dd92-45dc-877d-7a7604e8e02a"
   ],
   "ats_employeurs": [
    "https://recrutement.eben-hezer.ch/jobs/7602918-responsable-communication-et-recherche-de-fonds",
@@ -5504,7 +5505,40 @@
    "4496338639",
    "4494543016",
    "4495979181",
-   "4496394438"
+   "4496394438",
+   "4494885470",
+   "4496290284",
+   "4496671907",
+   "4494875600",
+   "4496700427",
+   "4496734305",
+   "4497021201",
+   "4496784098",
+   "4494842400",
+   "4495951597",
+   "4497226807",
+   "4494847106",
+   "4494879024",
+   "4496713361",
+   "4494854849",
+   "4494827626",
+   "4496758766",
+   "4494814998",
+   "4495134366",
+   "4496751988",
+   "4496635169",
+   "4496704825",
+   "4496693678",
+   "4494897640",
+   "4496769728",
+   "4494822678",
+   "4494832532",
+   "4496644819",
+   "4497045494",
+   "4496374907",
+   "4496298007",
+   "4495923737",
+   "4496296235"
   ],
   "chuv": [
    "https://recrutement.chuv.ch/vacancy/motion-designer-videaste-au-sein-du-service-de-communication-316433.html"
@@ -5667,7 +5701,12 @@
    "a04f746694280465",
    "1268ffec66fac00f",
    "53c53dc4e215ce96",
-   "0cc09ac97815b4d9"
+   "0cc09ac97815b4d9",
+   "8b7885319ad5cb55",
+   "cc40c87952fc5aaa",
+   "ace52b00a8ec79aa",
+   "965f31f64ad05802",
+   "c51ce2ec21d9fc92"
   ],
   "jobroom": [
    "6ce0fade-e7cd-41e3-9327-208a9b3f763d",
@@ -7569,7 +7608,28 @@
    "a03a44dd-ea63-4536-b246-835a705094c3",
    "dd549eba-0509-4e8c-ac47-9b11b0a160bd",
    "59573595-a2ed-4a1b-ad00-8f31f3fc9280",
-   "732927fa-9d4d-4945-9cc8-2bb5f6ace35f"
+   "732927fa-9d4d-4945-9cc8-2bb5f6ace35f",
+   "5f03eb23-5f9c-456e-826a-b2677062de5e",
+   "c8c877b2-b02c-4665-9fc7-14adcd00bc73",
+   "b5d362da-8c35-4772-be11-98bfc42c120b",
+   "20adf686-41fe-4f12-92fd-25bbe44a641e",
+   "18bb3a72-70da-4655-a0ef-bd5948d5209e",
+   "3a47f323-d4a6-437d-9701-24f294aea050",
+   "e48242dc-f63e-49f6-80c0-a19800f169dc",
+   "236dd9f5-38bc-4f98-a29f-984112f0ddb0",
+   "c1a9a924-7400-4afe-99a1-11cad1131033",
+   "e249cd44-f6ef-4e17-ab6e-e748e0a3a7a9",
+   "4ff2d1e4-d89b-498a-b761-15721aed2d17",
+   "4a60bf07-10c8-4ed1-acd4-dfce56ba6e85",
+   "d80f152a-e34f-4b51-b02d-635384d06b8f",
+   "27792ecf-9766-4a3d-a04c-c7258566e799",
+   "cb6d0ec8-f96c-4434-9c02-c80f1fcc872c",
+   "16a563fe-6967-40e2-81d4-6d8f5c2428a0",
+   "5d4c3b41-de09-4671-8020-dfc1cf257ee6",
+   "46e69728-6a25-486e-8968-8b5c01bd86aa",
+   "57b75799-60e2-438a-a7a8-27713a63ee43",
+   "b33bc37e-6796-4633-8c54-56cd1e8339bb",
+   "c0c2f038-6d98-43b8-aac2-04d446a4b714"
   ]
  },
  "postees": [
@@ -10133,6 +10193,22 @@
    "titre": "Change and Communication Specialist",
    "entreprise": "Jobgether (client non nommé)",
    "lien": "https://ch.linkedin.com/jobs/view/change-and-communication-specialist-at-jobgether-4496204526"
+  },
+  {
+   "brief": 92,
+   "date": "2026-12-02",
+   "score": "👀",
+   "titre": "Creative Lead",
+   "entreprise": "Swissroc Group (immobilier)",
+   "lien": "https://ch.linkedin.com/jobs/view/creative-lead-at-swissroc-group-4497045494"
+  },
+  {
+   "brief": 92,
+   "date": "2026-12-02",
+   "score": "👀",
+   "titre": "Chargé·e de projet – Communication et accompagnement du changement",
+   "entreprise": "Canton de Vaud (DGEJ)",
+   "lien": "https://www.jobup.ch/fr/emplois/detail/47778f2e-dd92-45dc-877d-7a7604e8e02a/"
   }
  ]
 }

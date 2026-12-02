@@ -1,6 +1,6 @@
 {
  "_doc": "Source de vérité du job board artifact. Chaque run quotidien : ajouter les NOUVELLES offres publiées au brief, mettre à jour st (ouverte/fermee/incertaine) et jours des suivies, puis python3 state/build_board.py et republier l'artifact (même URL). Champs : d=date publication brief, b=n° brief, s=cible|solide|avoir, st=ouverte|fermee|incertaine, t=titre, c=entreprise, l=lieu, tx=taux, ct=contrat, xp=expérience exigée, u=lien verbatim (null=à retrouver), n=note/accroche, g=GenAI, cl=mention Claude, dl=deadline, suivi=pin re-checké quotidiennement, depuis=date première apparition pour les suivies",
- "maj": "2026-12-01",
+ "maj": "2026-12-02",
  "offres": [
   {
    "d": "2026-10-03",
@@ -6932,6 +6932,76 @@
     "Déplacements en Europe"
    ],
    "at": ""
+  },
+  {
+   "d": "2026-12-02",
+   "b": 92,
+   "st": "ouverte",
+   "cl": false,
+   "dl": null,
+   "s": "avoir",
+   "t": "Creative Lead",
+   "c": "Swissroc Group (immobilier)",
+   "l": "Genève (Plan-les-Ouates) ou Bussigny",
+   "dist": "Bussigny ~8 km",
+   "tx": "60-100% (idéal 80%)",
+   "ct": "n.p.",
+   "xp": "5+ ans en gestion de projets créatifs",
+   "lg": "FR + EN B2/C1",
+   "g": true,
+   "u": "https://ch.linkedin.com/jobs/view/creative-lead-at-swissroc-group-4497045494",
+   "n": "Piloter de bout en bout les projets visuels du groupe (80 % pilotage et direction artistique, 20 % exécution) ; arbitrer entre interne, prestataires et production assistée par l'IA ; documenter et améliorer les process de production visuelle.",
+   "fit": {
+    "m": 2,
+    "da": 3,
+    "ia": 2,
+    "pct": 66
+   },
+   "ms": [
+    "Direction artistique",
+    "Gestion de projets créatifs",
+    "Production assistée par IA"
+   ],
+   "inf": [
+    "5 ans minimum",
+    "Idéalement à Genève, Bussigny possible"
+   ],
+   "at": "DA + process + IA : très proche de ton profil hybride."
+  },
+  {
+   "d": "2026-12-02",
+   "b": 92,
+   "st": "ouverte",
+   "cl": false,
+   "dl": null,
+   "s": "avoir",
+   "t": "Chargé·e de projet – Communication et accompagnement du changement",
+   "c": "Canton de Vaud (DGEJ)",
+   "l": "Lausanne / Renens",
+   "dist": "<5 km",
+   "tx": "100%",
+   "ct": "n.p.",
+   "xp": "3 ans souhaités",
+   "lg": "FR",
+   "g": false,
+   "u": "https://www.jobup.ch/fr/emplois/detail/47778f2e-dd92-45dc-877d-7a7604e8e02a/",
+   "n": "Communication et accompagnement du changement autour des outils et processus de la Direction de l'enfance et de la jeunesse ; campagnes de tests des systèmes d'information ; modèles documentaires (Word, Excel).",
+   "fit": {
+    "m": 1,
+    "da": 0,
+    "ia": 1,
+    "pct": 44
+   },
+   "ms": [
+    "Communication du changement",
+    "Coordination de projets",
+    "Microsoft 365 avancé"
+   ],
+   "inf": [
+    "Poste très orienté SI et documentation",
+    "Bachelor HES ingénierie des médias ou équivalent"
+   ],
+   "at": "Formation en IA ou automatisation citée comme un plus."
   }
  ]
 }
