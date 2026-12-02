@@ -1,10 +1,8 @@
 cle,libelle,valeur
-action,Action prioritaire,Acheter 70 parts de WPEA avec le versement du 1er décembre
-action_parts,Nombre de parts à saisir,70
-montant,Montant de l'achat,493.50 € — sous 500 € donc premier ordre du mois GRATUIT
-reste,Ce qu'on laisse en cash,~311 € — pour l'ordre gratuit de janvier (payer 2.81 % de frais pour tout placer maintenant coûterait 1.52 € de plus que d'attendre)
-r_apres,Part risquée après l'achat,21.62 % — sous la butée de 25 % pour la première fois depuis cinq semaines
-jours,Jours depuis la première recommandation d'achat du cœur,45
-retard,Ce que le retard a coûté,Les mêmes 43 parts coûtent 3.44 € de plus qu'au 27/11 — plus que les frais que le report devait éviter
-nvidia,Vente Nvidia,RETIRÉE le 30/11 — le précédent SEC de 2022 (5,5 M$) vide le motif, et R se répare par l'achat du cœur
+action,Action prioritaire,Acheter 69 parts de WPEA si le versement de 500 € est arrivé
+action_parts,Nombre de parts à saisir,69
+montant,Montant de l'achat,491.28 € — sous 500 € donc premier ordre du mois GRATUIT
+glissement,Ce que le report coûte,Le même ticket de ~495 € achetait 71 parts le 27/11, 70 le 30/11, 69 le 01/12
+r_apres,Part risquée après l'achat,21.89 %
+c068,C068 résolu,FAUX le 01/12 — clôture à 7.12 € contre un seuil de 6.80 € · Brier 0.0784 · attendre la butée a économisé 0.4400 car le seuil avait été franchi les 20 et 25/11
 frais_regle,Pourquoi 0 €,Premier ordre du mois gratuit en formule Starter si le montant reste sous 500 € — à confirmer sur l'écran de validation
