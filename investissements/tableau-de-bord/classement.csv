@@ -1,8 +1,8 @@
-rang,candidate,cours,etat,declencheur,date
-1,Coeur World (WPEA),7.15,ACHAT,aucun - c'est le rang de reference,2026-12-02
-2,STMicroelectronics,39.08,SUSPENDU,desarme le 01/12,2026-12-02
-3,Eli Lilly,1410.55,dormante,PER <= 33,2026-12-02
-4,Magnum Ice Cream,,dormante,,2026-12-02
-radar,Vallourec,15.74,radar,motif du probleme US,2026-12-02
-radar,Roche Bobois,,radar,motif des deux demissions,2026-12-02
-NON INSTRUITE,Sanofi,,non instruite,jamais examinee - T1 n'est pas un verdict,2026-12-02
+rang,candidat,cours,devise,seuil,statut
+1,Cœur World (WPEA),7.15,€,,ACHAT — 42 parts = 300.30 € (ordre gratuit de décembre) · R passe de 29.10 % à 24.09 % · 69 parts si les 500 € sont arrivés → 21.68 %
+2,STMicroelectronics,39.08,€,42 (SUSPENDU),DÉCLENCHEUR SUSPENDU depuis le 01/12 — 6.95 % sous le seuil · désarmé, pas supprimé : il faut une thèse écrite ou un fait émetteur daté
+3,Eli Lilly,1410.55,$,PER 33,DORMANTE — +2.44 % le 02/12, s'éloigne encore
+4,Magnum Ice Cream,,€,,Dormant
+radar,Vallourec,15.74,€,,RADAR — 13 séances sans aucun fait publié depuis le T3 du 20/11
+non instruite,Sanofi,,€,,NON INSTRUITE — T1 n'est pas un verdict · le dossier n'est pas ouvert
+tuée,ICAPE Holding,,€,,TUÉE le 13/11

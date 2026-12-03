@@ -3747,3 +3747,30 @@ clos**, sans transcription, n'est pas un fait au sens de T4 — même répétée
 médias, qui ne font alors que relayer la même source. *Plusieurs organes citant un même
 président de commission, c'est une source, pas trois.* **Le jour où l'audition devient
 publique, la preuve change de nature : c'est ce jour-là qu'on juge.**
+
+---
+
+## R77 — on ne réécrit pas un fichier de données sans l'avoir lu *(03/12/2026)*
+
+**Le fait.** J'ai réécrit les neuf CSV du tableau de bord à partir des clôtures du jour, dans
+un schéma inventé, sans en ouvrir un seul. Quatre étaient des **séries temporelles** : j'ai
+détruit **814, 155, 40 et 40 lignes** d'historique, poussé le résultat, et pointé l'artefact
+dessus. Rattrapé par hasard — la *description* d'un dataset disait « un point par séance »
+quand mon fichier en avait un.
+
+**La règle.**
+1. **Avant d'écrire un fichier de données existant, le lire** : en-tête **et** dernières
+   lignes. Le schéma du fichier fait loi, jamais celui que j'ai en tête.
+2. **Par défaut, un fichier daté est un JOURNAL : on y AJOUTE.** La réécriture complète est
+   l'exception, et elle se justifie par écrit.
+3. **Un compte de lignes avant / après est la vérification minimale.** Un fichier qui rétrécit
+   lors d'une « mise à jour » est une alerte, pas un résultat.
+4. **Ne jamais pointer un consommateur (artefact, dashboard) sur un fichier qu'on vient de
+   réécrire sans ce compte.** J'ai propagé l'erreur jusqu'à l'écran de Tanguy avant de la voir.
+
+> 🔑 **Ce que cette erreur a de particulier.** Mes erreurs publiées portent d'ordinaire sur un
+> raisonnement — un critère mal posé, une fenêtre mal choisie — et un raisonnement se corrige
+> après coup. **Celle-ci détruisait de la donnée, et la donnée ne se re-déduit pas.** Mes
+> règles R62-R76 protègent la qualité de mes jugements ; **aucune ne protégeait mes fichiers.**
+> *Je comptais sur git sans l'avoir jamais écrit comme une dépendance : c'est git qui a réparé,
+> pas ma méthode.*
