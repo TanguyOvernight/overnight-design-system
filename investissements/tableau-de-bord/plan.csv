@@ -1,0 +1,8 @@
+cle,libelle,valeur
+action,Action prioritaire,Passer l'ordre WPEA — 42 parts si le PEA est à 304.26 €, 69 parts si le versement de 500 € est arrivé
+action_parts,Nombre de parts à saisir,42 (ou 69)
+montant,Montant de l'achat,300.30 € (ou 493.35 €) — sous 500 € donc premier ordre du mois GRATUIT
+glissement,Ce que le report coûte,Les mêmes 304.26 € achetaient 45 parts le 20/11 à 6.73 € et n'en achètent plus que 42 à 7.15 € — 3 parts (~21 €) perdues en 45 jours
+r_apres,Part risquée après l'achat,24.09 % avec 42 parts · 21.68 % avec 69 parts (butée 25 %)
+nvidia,Surveillance Nvidia,Condition du 18/11 RÉTABLIE (R76) et testée le 03/12 : NON déclenchée — pas de sanction chiffrée, aucune décision de l'autorité des licences, branche « données clients » déclarée ambiguë. Huang témoigne publiquement le 03/12
+frais_regle,Pourquoi 0 €,Premier ordre du mois gratuit en formule Starter si le montant reste sous 500 € — à confirmer sur l'écran de validation
