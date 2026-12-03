@@ -1,6 +1,6 @@
 {
  "_doc": "Suivi des meilleures offres en cours : 🎯 passées + ✅ likées + ✉️, tant que non déclinées ni envoyées. Re-check à CHAQUE run, MÉTHODE STRICTE (règle 04.09) : GET avec suivi de redirections — en ligne seulement si l'URL FINALE contient l'identifiant ET contenu d'offre présent ; 301 vers catégorie = fermée ; 404/410 = fermée. GRANDE PURGE exécutée le 04.09 (egress ouvert) : 10 retirées sur 13, bilan au brief n°8bis et au journal.",
- "maj": "2026-12-02",
+ "maj": "2026-12-03",
  "fermees_recemment": [
   "QoQa Content Manager Brico & Jardin (📌 11.09→24.09) : 410 Gone sur le lien canonique jobup au GET du 24.09 — retirée après 13 j ; QoQa a publié un Social Media Manager 60% le même jour (réorganisation équipe contenu)",
   "CHUV Motion designer-vidéaste (📌 28.08→08.09) : page « Annonce fermée » au GET du 08.09 — retirée ; 1 mois en ligne au total",
@@ -331,6 +331,50 @@
    "premiere_apparition": "2026-11-01",
    "dernier_check": "2026-11-06",
    "statut": "en ligne (GET+titre ✔ 01.11)"
+  },
+  {
+   "id": "jobgether-aicc",
+   "titre": "AI Content Creator",
+   "entreprise": "Jobgether (entreprise non nommée)",
+   "lieu": "Remote Suisse",
+   "score": "🎯",
+   "lien": "https://ch.linkedin.com/jobs/view/ai-content-creator-at-jobgether-4490423321",
+   "premiere_apparition": "2026-11-18",
+   "dernier_check": "2026-12-03",
+   "statut": "en ligne (API guest 200 ✔ 03.12)"
+  },
+  {
+   "id": "jobgether-cm-claude",
+   "titre": "Content Manager (cite Claude)",
+   "entreprise": "Jobgether (plateforme de bien-être digital non nommée)",
+   "lieu": "Remote Suisse",
+   "score": "🎯",
+   "lien": "https://ch.linkedin.com/jobs/view/content-manager-at-jobgether-4490406806",
+   "premiere_apparition": "2026-11-19",
+   "dernier_check": "2026-12-03",
+   "statut": "en ligne (API guest 200 ✔ 03.12)"
+  },
+  {
+   "id": "logitech-owned",
+   "titre": "Owned Media Specialist, Global Communications",
+   "entreprise": "Logitech",
+   "lieu": "Lausanne (hybride, 2 j/sem. sur site)",
+   "score": "✅",
+   "lien": "https://ch.linkedin.com/jobs/view/owned-media-specialist-global-communications-at-logitech-4492982366",
+   "premiere_apparition": "2026-11-21",
+   "dernier_check": "2026-12-03",
+   "statut": "en ligne (API guest 200 ✔ 03.12)"
+  },
+  {
+   "id": "kraken-seoaeo",
+   "titre": "Marketing Operations Specialist, SEO/AEO",
+   "entreprise": "Kraken",
+   "lieu": "Remote Suisse",
+   "score": "✅",
+   "lien": "https://ch.linkedin.com/jobs/view/marketing-operations-specialist-seo-aeo-at-kraken-4494330637",
+   "premiere_apparition": "2026-11-25",
+   "dernier_check": "2026-12-03",
+   "statut": "en ligne (API guest 200 ✔ 03.12)"
   }
  ]
 }

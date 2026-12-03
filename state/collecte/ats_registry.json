@@ -1,10 +1,11 @@
 {
   "_doc": "Registre des employeurs lisibles via API d'ATS publique (gratuite, sans clé). Scanné par state/collecte/ats_scan.py. Ajouter tout nouveau slug trouvé.",
-  "maj": "2026-10-03",
+  "maj": "2026-12-03",
   "ashby": [
     "neuralconcept",
     "harmattan-ai",
-    "adaptyv"
+    "adaptyv",
+    "kraken.com"
   ],
   "greenhouse": [
     "proton",

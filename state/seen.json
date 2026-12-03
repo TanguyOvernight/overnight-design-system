@@ -1,7 +1,7 @@
 {
  "_doc": "État persistant de déduplication. vus = liens/ids déjà rencontrés par source. postees = offres envoyées dans Slack. La clé primaire est toujours le lien/id, jamais la date.",
  "maj": "2026-11-27",
- "dernier_brief": 92,
+ "dernier_brief": 93,
  "vus": {
   "jobup": [
    "https://www.jobup.ch/fr/emplois/detail/e0d84c8f-749d-4fc8-bfe4-c2d090384441/",
@@ -1620,7 +1620,8 @@
    "4a3ed7f7-c758-436f-a75a-9ec1c23804ab",
    "89d07a52-fba1-42de-8471-6153c25b78b6",
    "8b301132-575f-4cbf-809e-25395e266b65",
-   "47778f2e-dd92-45dc-877d-7a7604e8e02a"
+   "47778f2e-dd92-45dc-877d-7a7604e8e02a",
+   "f529311a-2c53-43bf-a015-6abfdafa1d1e"
   ],
   "ats_employeurs": [
    "https://recrutement.eben-hezer.ch/jobs/7602918-responsable-communication-et-recherche-de-fonds",
@@ -5538,7 +5539,73 @@
    "4496374907",
    "4496298007",
    "4495923737",
-   "4496296235"
+   "4496296235",
+   "4497823185",
+   "4497635511",
+   "4496286269",
+   "4497691827",
+   "4496280429",
+   "4496665498",
+   "4497299940",
+   "4497677396",
+   "4495175303",
+   "4497295975",
+   "4496283269",
+   "4496919013",
+   "4495189259",
+   "4495402379",
+   "4497023948",
+   "4497644238",
+   "4497633679",
+   "4497678744",
+   "4497053131",
+   "4497693572",
+   "4496756524",
+   "4487913942",
+   "4497104296",
+   "4496790011",
+   "4488313492",
+   "4498125362",
+   "4497630699",
+   "4496980934",
+   "4497675764",
+   "4497805238",
+   "4495142865",
+   "4495408040",
+   "4496983018",
+   "4497806268",
+   "4497649305",
+   "4496765930",
+   "4497697503",
+   "4496781031",
+   "4497810314",
+   "4496618089",
+   "4496945291",
+   "4496931130",
+   "4497672045",
+   "4497616855",
+   "4497622024",
+   "4497696998",
+   "4496515983",
+   "4489451362",
+   "4497629913",
+   "4497684005",
+   "4496916423",
+   "4497602949",
+   "4495183461",
+   "4495199111",
+   "4496764871",
+   "4495199165",
+   "4488602443",
+   "4494887219",
+   "4497689613",
+   "4497682221",
+   "4496910667",
+   "4494385522",
+   "4494831539",
+   "4495191532",
+   "4496642405",
+   "4496975624"
   ],
   "chuv": [
    "https://recrutement.chuv.ch/vacancy/motion-designer-videaste-au-sein-du-service-de-communication-316433.html"
@@ -5604,7 +5671,9 @@
    "Quantis — Digital Marketing Manager (EPFL Innovation Park, 26.10, non vérifiée)",
    "Securitas coord. appels d'offres, HEFP comm 40 %, Romande Energie stratégie réseau (07.11, ❌)",
    "jobscout24:a49f4ab0 Medicalis « Marketing, auteur/autrice » (09.11, ❌ annonce = texte de blog)",
-   "talent.com 645908192600065277 : UNIL HEC Alumni (brief 27, fermée) recyclée par agrégateur — ignorée 15.11"
+   "talent.com 645908192600065277 : UNIL HEC Alumni (brief 27, fermée) recyclée par agrégateur — ignorée 15.11",
+   "ashby:kraken.com/9cdd4c99-0f19-4886-aa13-ca0327cec800",
+   "ashby:kraken.com/e0230515-9bbe-4fbd-a183-9444bcd8c56f"
   ],
   "ashby": [
    "adaptyv:5a44f0eb",
@@ -5706,7 +5775,8 @@
    "cc40c87952fc5aaa",
    "ace52b00a8ec79aa",
    "965f31f64ad05802",
-   "c51ce2ec21d9fc92"
+   "c51ce2ec21d9fc92",
+   "2eabf90499000f88"
   ],
   "jobroom": [
    "6ce0fade-e7cd-41e3-9327-208a9b3f763d",
@@ -7629,7 +7699,34 @@
    "46e69728-6a25-486e-8968-8b5c01bd86aa",
    "57b75799-60e2-438a-a7a8-27713a63ee43",
    "b33bc37e-6796-4633-8c54-56cd1e8339bb",
-   "c0c2f038-6d98-43b8-aac2-04d446a4b714"
+   "c0c2f038-6d98-43b8-aac2-04d446a4b714",
+   "688435f0-6398-4e65-a854-b277ce3ecbcc",
+   "4d7a61fb-6b4d-49f5-904b-9cee3152db88",
+   "7d21fec1-3439-433a-b05a-79a146087197",
+   "18827cd3-9474-49da-9519-b7b419e87e99",
+   "25434b1a-5712-4251-8aeb-432b12a96efb",
+   "bef345db-020e-4ee7-a572-785fb42660e1",
+   "e07595a1-34e1-4692-aeac-ca5d825d90f1",
+   "cb6b15e9-90d4-4c0a-be4b-d16bf5971d69",
+   "ef9ebf2e-999b-4917-b1e2-86e81e03c496",
+   "e04bbd41-23cb-482f-b77c-f35349504f5c",
+   "82c496fe-da68-4187-b538-cb762586fbd1",
+   "b0269d68-5e79-47a3-a3f0-a06a38e1a3c0",
+   "5166c29a-974e-4608-a81e-a4f7e51604dd",
+   "a7942f21-3342-48d0-939c-1d8b160d558b",
+   "04c01b30-6de3-4651-bd40-1f8c1b268243",
+   "76713978-9c71-41d8-9aed-f0bbefea8a38",
+   "d268b292-d32a-47e5-aa89-61dd07a84847",
+   "d6e5dff3-89cf-4517-9fef-ec1ef9836849",
+   "731681e5-213a-4010-8a31-d431e9769ef0",
+   "92fdcae3-db6f-4192-9f08-7fe93c4b7790",
+   "6189b19a-999d-4619-bf9f-0c451830b3da",
+   "0e5cfbc7-ca6f-44c7-b512-ee95b4d2c5cf",
+   "95fe760f-2966-4535-b564-a4d20fe28a0e",
+   "e8cb9fa7-6fc7-45a0-b678-57a7d25bfc95",
+   "89aa8dcf-134b-4023-851e-eda594628665",
+   "41d9f66d-c41a-4ddb-ada7-01a52d1fb1c4",
+   "688c22b5-0e67-4c5c-b330-3c78895f4e1f"
   ]
  },
  "postees": [
@@ -10209,6 +10306,22 @@
    "titre": "Chargé·e de projet – Communication et accompagnement du changement",
    "entreprise": "Canton de Vaud (DGEJ)",
    "lien": "https://www.jobup.ch/fr/emplois/detail/47778f2e-dd92-45dc-877d-7a7604e8e02a/"
+  },
+  {
+   "brief": 93,
+   "date": "2026-12-03",
+   "score": "👀",
+   "titre": "Sr. Video Creative, Performance — Kraken Consumer",
+   "entreprise": "Kraken",
+   "lien": "https://jobs.ashbyhq.com/kraken.com/9cdd4c99-0f19-4886-aa13-ca0327cec800"
+  },
+  {
+   "brief": 93,
+   "date": "2026-12-03",
+   "score": "👀",
+   "titre": "Creative Strategist & Copywriter — Consumer",
+   "entreprise": "Kraken",
+   "lien": "https://jobs.ashbyhq.com/kraken.com/e0230515-9bbe-4fbd-a183-9444bcd8c56f"
   }
  ]
 }

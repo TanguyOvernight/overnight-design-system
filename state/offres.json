@@ -1,6 +1,6 @@
 {
  "_doc": "Source de vérité du job board artifact. Chaque run quotidien : ajouter les NOUVELLES offres publiées au brief, mettre à jour st (ouverte/fermee/incertaine) et jours des suivies, puis python3 state/build_board.py et republier l'artifact (même URL). Champs : d=date publication brief, b=n° brief, s=cible|solide|avoir, st=ouverte|fermee|incertaine, t=titre, c=entreprise, l=lieu, tx=taux, ct=contrat, xp=expérience exigée, u=lien verbatim (null=à retrouver), n=note/accroche, g=GenAI, cl=mention Claude, dl=deadline, suivi=pin re-checké quotidiennement, depuis=date première apparition pour les suivies",
- "maj": "2026-12-02",
+ "maj": "2026-12-03",
  "offres": [
   {
    "d": "2026-10-03",
@@ -5268,8 +5268,8 @@
   {
    "d": "2026-11-13",
    "b": 73,
-   "st": "ouverte",
-   "cl": false,
+   "st": "fermee",
+   "cl": true,
    "dl": null,
    "s": "solide",
    "t": "Responsable de la communication en Romandie",
@@ -5439,8 +5439,8 @@
   {
    "d": "2026-11-14",
    "b": 74,
-   "st": "ouverte",
-   "cl": false,
+   "st": "fermee",
+   "cl": true,
    "dl": null,
    "s": "cible",
    "t": "Motion Designer (mentionne Claude Code)",
@@ -5645,8 +5645,8 @@
   {
    "d": "2026-11-17",
    "b": 77,
-   "st": "ouverte",
-   "cl": false,
+   "st": "fermee",
+   "cl": true,
    "dl": null,
    "s": "cible",
    "t": "Video Editor & Motion Designer (cite Claude Motion)",
@@ -6049,8 +6049,8 @@
   {
    "d": "2026-11-20",
    "b": 80,
-   "st": "ouverte",
-   "cl": false,
+   "st": "fermee",
+   "cl": true,
    "dl": null,
    "s": "solide",
    "t": "Social Media Manager",
@@ -7002,6 +7002,76 @@
     "Bachelor HES ingénierie des médias ou équivalent"
    ],
    "at": "Formation en IA ou automatisation citée comme un plus."
+  },
+  {
+   "d": "2026-12-03",
+   "b": 93,
+   "st": "ouverte",
+   "cl": false,
+   "dl": null,
+   "s": "avoir",
+   "t": "Sr. Video Creative, Performance — Kraken Consumer",
+   "c": "Kraken",
+   "l": "Remote (Suisse éligible)",
+   "dist": "Remote",
+   "tx": "100%",
+   "ct": "CDI",
+   "xp": "5+ ans",
+   "lg": "EN",
+   "g": true,
+   "u": "https://jobs.ashbyhq.com/kraken.com/9cdd4c99-0f19-4886-aa13-ca0327cec800",
+   "n": "Concevoir, générer, monter et livrer les vidéos publicitaires de Kraken ; l'IA générative est une méthode de production centrale (vidéo générée ou assistée par IA), avec un portfolio montrant au moins une pièce IA.",
+   "fit": {
+    "m": 1,
+    "da": 2,
+    "ia": 3,
+    "pct": 64
+   },
+   "ms": [
+    "Vidéo générée et assistée par IA",
+    "Créa publicitaire",
+    "Montage"
+   ],
+   "inf": [
+    "5 ans minimum en vidéo performance",
+    "Poste senior"
+   ],
+   "at": "« Treat gen AI as a core production method rather than a novelty. »"
+  },
+  {
+   "d": "2026-12-03",
+   "b": 93,
+   "st": "ouverte",
+   "cl": false,
+   "dl": null,
+   "s": "avoir",
+   "t": "Creative Strategist & Copywriter — Consumer",
+   "c": "Kraken",
+   "l": "Remote (Suisse éligible)",
+   "dist": "Remote",
+   "tx": "100%",
+   "ct": "CDI",
+   "xp": "5+ ans",
+   "lg": "EN",
+   "g": false,
+   "u": "https://jobs.ashbyhq.com/kraken.com/e0230515-9bbe-4fbd-a183-9444bcd8c56f",
+   "n": "Stratégie créative et copywriting pour les contenus social, content et performance de Kraken, au sein d'une équipe créative interne (2D/3D, motion, vidéo IA, web).",
+   "fit": {
+    "m": 2,
+    "da": 1,
+    "ia": 1,
+    "pct": 55
+   },
+   "ms": [
+    "Stratégie créative",
+    "Copywriting",
+    "Performance"
+   ],
+   "inf": [
+    "5 ans minimum",
+    "Anglais natif ou quasi"
+   ],
+   "at": "Même équipe que le Staff Brand Designer déjà épinglé."
   }
  ]
 }
