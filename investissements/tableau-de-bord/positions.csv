@@ -1,7 +1,7 @@
-poche,ligne,ticker,valeur_eur,pv_eur,categorie,note
-PEA Fortuneo,iShares MSCI World Swap PEA,WPEA,498.40,+2.66,Cœur,70 parts · PRU 7.082 € · REPASSÉE EN GAIN le 01/12
-eToro,Vanguard Total Stock Market,VTI,287.35,+64.12,Cœur,
-eToro,iShares Core MSCI World,SWDA,232.86,+60.13,Cœur,
-eToro,Nvidia,NVDA,152.07,+18.13,Risqué,recommandation de vente RETIRÉE le 30/11 (précédent SEC 2022 : 5,5 M$)
-eToro,Tesla,TSLA,200.48,+21.89,Risqué,
-eToro,Microsoft,MSFT.RTH,70.69,+14.44,Risqué,
+ticker,quantite,pru_unitaire_eur,pru_total_eur,valeur_eur,poids_pct_total,poids_pct_poche,date_cloture
+WPEA,70.0000,7.0820,495.74,500.50,28.64,48.97,2026-12-02
+VTI,0.8581,260.1445,223.23,288.07,16.48,28.18,2026-12-02
+SWDA,1.7906,96.4649,172.73,233.55,13.36,22.85,2026-12-02
+NVDA,1.0563,126.8011,133.94,147.60,8.44,35.18,2026-12-02
+TSLA,0.5140,347.4514,178.59,200.99,11.50,47.90,2026-12-02
+MSFT,0.1618,347.6514,56.25,71.01,4.06,16.92,2026-12-02

@@ -1,8 +1,8 @@
-cle,libelle,valeur
-action,Action prioritaire,Acheter 69 parts de WPEA si le versement de 500 € est arrivé
-action_parts,Nombre de parts à saisir,69
-montant,Montant de l'achat,491.28 € — sous 500 € donc premier ordre du mois GRATUIT
-glissement,Ce que le report coûte,Le même ticket de ~495 € achetait 71 parts le 27/11, 70 le 30/11, 69 le 01/12
-r_apres,Part risquée après l'achat,21.89 %
-c068,C068 résolu,FAUX le 01/12 — clôture à 7.12 € contre un seuil de 6.80 € · Brier 0.0784 · attendre la butée a économisé 0.4400 car le seuil avait été franchi les 20 et 25/11
-frais_regle,Pourquoi 0 €,Premier ordre du mois gratuit en formule Starter si le montant reste sous 500 € — à confirmer sur l'écran de validation
+rang,candidate,cours,etat,action,montant_eur,frais_eur,enveloppe,date
+1,Coeur World (WPEA),7.15,ACHAT,42 parts si PEA=304.26 (1er ordre du mois gratuit),300.30,0.00,PEA,2026-12-02
+1bis,Coeur World (WPEA),7.15,ACHAT,69 parts si les 500 EUR sont arrives (gratuit) + solde en janvier,493.35,0.00,PEA,2026-12-02
+2,STMicroelectronics,39.08,SUSPENDU,declencheur desarme le 01/12 - motif ecrit,0,0,PEA,2026-12-02
+3,Eli Lilly,1410.55,dormante,PER trop haut,0,0,eToro,2026-12-02
+4,Magnum Ice Cream,,dormante,,0,0,eToro,2026-12-02
+radar,Vallourec,15.74,radar,attend le motif du probleme US,0,0,PEA,2026-12-02
+radar,Roche Bobois,,radar,attend le motif des deux demissions,0,0,PEA,2026-12-02

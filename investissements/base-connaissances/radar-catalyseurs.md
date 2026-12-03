@@ -2868,3 +2868,14 @@ Titre                15,48 €    −14,5 %  ·  1,8 % au-dessus du plus bas 52 
 **L'information qui décide, nommée d'avance** : **ce « problème temporaire aux États-Unis »
 est-il vraiment temporaire ?** Un **chiffrage** ou une **échéance** dans la publication T4
 trancherait. Déclencheur secondaire : une guidance annuelle 2027 explicite.
+
+## 03/12/2026 — mise à jour
+- **03/12 (aujourd'hui)** : **Huang devant la commission bancaire du Sénat — PUBLIC.** Première
+  version vérifiable sur pièce des faits des auditions du 01-02/12. *Les deux conditions
+  Nvidia (18/11 et 30/11) sont armées ; aucune n'est déclenchée par un huis clos.*
+- **31/12/2026** : butées de **C056**, **C061** *(S&P ≤ 6 795,99 — il faut −8,18 % en 19 séances)*
+  et **C069** *(ROUVERT — Huang est DG)*.
+- **Vallourec** : 13 séances sans aucun fait publié depuis le T3 du 20/11. Question au radar
+  entière. 15,74 €.
+- **Roche Bobois** : toujours sans motif publié pour les deux démissions.
+- **STM** : déclencheur **désarmé** le 01/12 (39,08 €, 6,95 % sous le seuil de 42 €).

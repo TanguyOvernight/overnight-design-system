@@ -1,3 +1,4 @@
-compte,titres_eur,especes_eur,total_eur,variation_jour_eur,releve
-PEA Fortuneo,498.40,304.26,802.66,4.90,clôture du 01/12 — versement de 500 € non confirmé sur mes canaux
-eToro,943.46,1.82,945.28,-180.25,clôture du 01/12
+compte,cash_eur,titres_eur,total_eur,date_cloture,note
+PEA Fortuneo,304.26,500.50,804.76,2026-12-02,depot de 500 EUR du 01/12 NON confirmable sur mes canaux
+eToro,1.82,941.22,943.04,2026-12-02,
+TOTAL,306.08,1441.72,1747.80,2026-12-02,

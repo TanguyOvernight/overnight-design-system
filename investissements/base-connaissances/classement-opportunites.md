@@ -3629,3 +3629,54 @@ un achat motivé par un déclencheur de prix.
   plus courte que je fais moi-même et qui arrive vaut mieux qu'une chasse complète qui
   n'arrive pas. *Deuxième fois que je paie cette leçon : je l'avais écrite le 12/11 sans
   l'appliquer.*
+
+---
+
+# 📅 03/12/2026 — jeudi · re-classement sur le mètre commun *(clôtures du 02/12)*
+
+| Rang | Candidate | Cours | État |
+|---|---|---|---|
+| **1** | **Cœur World (WPEA)** | **7,15 €** *(record)* | 🔔 **ACHAT — 42 parts = 300,30 €, frais 0 €** *(1er ordre du mois < 500 €)* · R 29,10 % → **24,09 %**. Si les 500 € sont arrivés : **69 parts = 493,35 €, gratuit** → R **21,68 %** |
+| **2** | **STMicroelectronics** | **39,08 €** | ⏸️ **SUSPENDU** depuis le 01/12 *(motif écrit)* — 6,95 % sous le seuil de 42 €, déclencheur **désarmé**, pas supprimé |
+| **3** | Eli Lilly | 1 410,55 $ | dormante — **+2,44 %** le 02/12, s'éloigne encore du PER ≤ 33 |
+| **4** | Magnum Ice Cream | — | dormante |
+| 🔎 radar | **Vallourec** | **15,74 €** | **toujours aucun fait publié depuis le T3 du 20/11** — 13 séances. *La question au radar reste entière.* |
+| 🔎 radar | Roche Bobois | — | attend le motif des deux démissions |
+| 🚫 | **Sanofi** | — | **NON INSTRUITE** — jamais examinée ; T1 avait servi de verdict le 24/11, ce qu'il n'autorise pas |
+| ☠️ | ICAPE Holding · Vetoquinol | | TUÉES (13/11 · 17/11) |
+
+**Aucun changement de rang.** *Et le motif est le même qu'au 21/11, dans l'autre sens : le CAC
+a pris +2,56 % en trois séances et le S&P +0,77 % — **une hausse générale ne reclasse rien
+non plus.** Seul un écart RELATIF reclasse. Lilly s'éloigne, STM est désarmé, Vallourec attend
+un fait : le mètre n'a pas bougé.*
+
+## 🚫 Terrain France-smalls du jour — rien, et un doute sur le terrain lui-même
+Seul événement de la place : **SEALSQ** admise sur Euronext Growth Paris le 03/12 — **transfert
+d'actions existantes depuis le Nasdaq, sans émission ni produit pour la société.** Formalité de
+cotation, pas signal. *Aucune candidate.*
+
+> 📉 **Le chiffre qui vise ma chasse, pas une valeur** : **Euronext Growth au S1 2026, indice
+> +6,1 % mais seules 89 des 245 valeurs en hausse** *(source unique, placedesinvestisseurs.org,
+> non recoupée)*. **64 % des valeurs baissent dans un semestre haussier du compartiment.**
+> Un semestre n'est pas un taux de base et une source unique n'en est pas une mesure — mais si
+> le gain est porté par une minorité, **un tirage hebdomadaire sur ce terrain a une espérance
+> médiocre.** Deuxième terrain en deux semaines pour lequel je trouve un argument
+> **structurel** plutôt qu'une candidate, après les émergents. **À instruire, pas à trancher.**
+
+## ⚖️ Nvidia — ligne détenue, aucune action, et une condition rétablie
+Pas une candidate, mais la trace appartient ici. **Les deux conditions coexistent désormais**
+*(cf. R76)* : celle du **18/11** *(exposition de la SOCIÉTÉ — licences menacées, données
+clients, sanction chiffrée)*, que j'avais rétrécie le 30/11 et déclarée périmée le 02/12,
+**est rétablie** ; celle du **30/11** *(retraitement, exercices antérieurs, départ de
+l'auditeur)* s'y **ajoute**.
+
+**Testée le 03/12 sur ses termes : NON déclenchée.** Pas de sanction chiffrée ; aucune décision
+de l'autorité qui délivre les licences *(la conclusion d'un élu n'est pas un acte
+administratif)* ; branche « données clients » **déclarée ambiguë** plutôt que lue dans mon
+sens. **Preuve insuffisante au sens de T4** : caractérisations d'un huis clos sans
+transcription. **Huang témoigne publiquement le 03/12** — c'est là que la preuve change de
+nature.
+
+**Rappel du mur étanche** : le thème organise la détection, **jamais l'allocation**. Plafond de
+ligne `L = min(5 % × (V + 6 000 €) ; 15 % × V)` = **262,17 €** ; Nvidia à **56 %** de ce
+plafond. **La taille n'est pas le sujet du jour.**

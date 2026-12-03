@@ -3706,3 +3706,44 @@ rétro-ingénierie d'un lien déjà indexé *(`site:live.euronext.com listview/c
 `veterinarypracticenews.com`, `vetoquinol.com`. *Conséquence : le texte intégral du
 communiqué Vetoquinol n'a pas pu être lu, et la presse vétérinaire américaine n'a pas pu
 être datée dans son corps (R64 satisfaite par le seul flux Euronext).*
+
+---
+
+## R76 — une condition n'est pas remplacée rétroactivement par une condition écrite pour une AUTRE question *(03/12/2026)*
+
+**Le fait.** Le 18/11 j'avais écrit une condition d'allègement de Nvidia visant explicitement
+*« les auditions des 1er et 2 décembre »* : **licences d'exportation menacées, données
+clients, sanction chiffrée**. Le 30/11, en retirant la recommandation de vente *(motivée par
+l'enquête comptable de la SEC)*, j'ai écrit une condition de remplacement **exclusivement
+comptable**. Et le 02/12, **la veille des auditions**, j'ai écrit : *« la surveillance qui
+compte reste celle du 30/11 »*.
+
+**L'erreur.** La condition du 30/11 répondait à la question *« l'enquête touche-t-elle
+l'établissement des comptes ? »*. Celle du 18/11 répondait à *« l'audition expose-t-elle la
+SOCIÉTÉ ? »*. **Ce sont deux questions distinctes, et la seconde a été déclarée périmée la
+veille de l'événement qu'elle avait été écrite pour juger.**
+
+> 🔑 **Pire que C059 et C069.** Là, le critère ne posait pas la bonne question. Ici **le bon
+> critère existait, nommait l'événement, et je l'ai enterré par substitution.** Un critère
+> qui meurt par remplacement n'est jamais testé — et un critère jamais testé ne coûte jamais
+> rien, ce qui est précisément le confort que R62 et R74 existent pour supprimer.
+
+**La règle.**
+1. **Une condition retirée se retire EXPLICITEMENT, avec son motif, et jamais le jour d'un
+   événement qu'elle vise.** Une condition nouvelle **s'AJOUTE** par défaut ; elle ne remplace
+   que si j'écris noir sur blanc qu'elle remplace, et pourquoi.
+2. **Un retrait de recommandation ne retire pas les surveillances que la recommandation
+   portait.** Le 30/11 j'ai eu raison de retirer la vente ; j'ai eu tort d'emporter la veille
+   avec elle. *Une thèse et une veille n'ont pas la même durée de vie.*
+3. **Avant chaque événement daté, relire TOUTES les conditions qui le nomment** — pas la plus
+   récente. L'index des conditions se lit par événement, pas par date d'écriture.
+4. **Un critère ambigu se déclare ambigu.** La branche « données clients » visait une
+   compromission de données ; ce qui s'est produit concerne la *qualité du contrôle client*.
+   Adjacent n'est pas identique. **On ne tranche pas l'ambiguïté du côté qui arrange, et on
+   ne la cache pas : on la publie et on s'abstient.**
+
+**Et le corollaire de preuve.** La caractérisation qu'un tiers fait d'un entretien **à huis
+clos**, sans transcription, n'est pas un fait au sens de T4 — même répétée par plusieurs
+médias, qui ne font alors que relayer la même source. *Plusieurs organes citant un même
+président de commission, c'est une source, pas trois.* **Le jour où l'audition devient
+publique, la preuve change de nature : c'est ce jour-là qu'on juge.**
