@@ -622,3 +622,23 @@ horodatée CET de tous les communiqués réglementés de Paris, sans code émett
 `live.euronext.com/en/listview/company-press-release/<code 6 chiffres>`. **C'est désormais ma
 seule source primaire sur Paris** — une seule source, donc plus aucune redondance : à dire
 plutôt qu'à masquer quand un fait ne repose que sur elle.
+
+## 04/12/2026 — deux hôtes primaires perdus, dont un qui compte vraiment
+```
+banking.senate.gov    ENOTFOUND   déclarations écrites et documents des auditions du Sénat US
+techpolicy.press      ENOTFOUND   transcriptions intégrales d'auditions
+```
+**Signalés, non contournés.** `banking.senate.gov` est la **source primaire** de toute audition
+de commission sénatoriale : ce n'est pas un site d'actualité substituable. *Conséquence mesurée
+le jour même : j'avais désigné le témoignage public du 03/12 comme l'événement qui ferait changer
+la preuve de nature, et je n'ai pu lire ni la déclaration écrite ni la transcription — seulement
+six comptes rendus de presse, qui se contredisaient sur ce que le témoin avait dit.*
+
+> 🔑 **Leçon de méthode utile au-delà du cas** : un critère **binaire et factuel** reste
+> décidable sur une preuve dégradée *(les trois branches de ma condition sont des faits publics
+> que six comptes rendus n'auraient pas tous omis)*, là où une appréciation générale ne l'est pas.
+> **Ce que la source bloquée enlève, c'est la MESURE de la distance au déclencheur, pas le
+> verdict.** Argument de plus pour écrire des conditions en faits et jamais en impressions.
+
+**Rappel de l'état du canal** : `abcbourse.com` ne résout plus depuis le 21/11 ;
+`live.euronext.com/en/markets/paris/company-news` reste ma seule source primaire sur Paris.

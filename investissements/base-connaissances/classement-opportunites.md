@@ -3680,3 +3680,53 @@ nature.
 **Rappel du mur étanche** : le thème organise la détection, **jamais l'allocation**. Plafond de
 ligne `L = min(5 % × (V + 6 000 €) ; 15 % × V)` = **262,17 €** ; Nvidia à **56 %** de ce
 plafond. **La taille n'est pas le sujet du jour.**
+
+---
+
+# 📅 04/12/2026 — vendredi · un seul changement, et il est défavorable *(clôtures du 03/12)*
+
+| Rang | Candidate | Cours | État |
+|---|---|---|---|
+| **1** | **Cœur World (WPEA)** | **7,17 €** *(record)* | 🔔 **ACHAT — 42 parts = 301,14 €, frais 0 €** · R 28,95 % → **23,95 %** · 69 parts si les 500 € sont arrivés → **21,56 %** |
+| **2** | **STMicroelectronics** | **41,23 €** *(+5,50 %)* | ⏸️ **SUSPENDU — et à 1,83 % du seuil de 42 €** *(6,95 % hier)* · **+15,3 % en six séances** · **aucun fait émetteur daté** → la suspension tient |
+| **3** | Eli Lilly | 1 390,95 $ | dormante — −1,39 % |
+| **4** | Magnum Ice Cream | — | dormante |
+| 🔎 radar | Vallourec | 15,88 € | **14 séances** sans aucun fait publié depuis le T3 du 20/11 |
+| 🔎 radar | Roche Bobois | — | attend le motif des deux démissions |
+| 🚫 | Sanofi | — | **NON INSTRUITE** |
+| ☠️ | ICAPE Holding · Vetoquinol | | TUÉES (13/11 · 17/11) |
+
+**Aucun changement de rang.** Le seul mouvement du classement est **l'état du rang 2**, et il va
+dans le mauvais sens pour une acheteuse : *le prix remonte vers le seuil sans que la condition
+de réarmement soit remplie.*
+
+## ⏳ Le cas qui mérite d'être écrit : un déclencheur qui va expirer PAR LE PRIX
+Le 01/12 j'ai suspendu le déclencheur STM en écrivant qu'il ne se réarmerait que sur **une thèse
+écrite ou un fait émetteur daté**. Le 03/12, STM prend **+5,50 %** et ASML **+4,65 %** — mouvement
+réel *(deux titres du même secteur : ce n'est pas une erreur de cotation)*, mais **aucun fait
+émetteur daté n'existe.**
+
+> ⚖️ **Donc rien ne change, et la fenêtre se referme toute seule.** Si STM franchit 42 €, le
+> déclencheur **expire par le prix**, pas par décision — et la loi 1 de ce fichier ne permet
+> alors qu'**un renouvellement, UNE fois, motivé**.
+>
+> 🔑 *Je préfère perdre une fenêtre que réarmer un achat sur une hausse.* Une hausse de 15 % rend
+> une thèse plus séduisante sans la rendre plus vraie ; si j'achetais aujourd'hui, le motif réel
+> serait le mouvement et pas le dossier. **C'est exactement ce que la suspension du 01/12 visait
+> à empêcher — et une règle ne vaut que le jour où elle coûte quelque chose.**
+
+## ⚖️ Nvidia — condition testée sur la preuve publique, NON déclenchée
+Audition publique tenue le 03/12 *(commission bancaire du Sénat, « Oversight of US Export
+Controls », 3 h)*. **Les deux sources primaires sont hors réseau** — `banking.senate.gov` et
+`techpolicy.press` — **signalées, non contournées**, et la presse se contredit sur ce que Huang a
+dit de MegaSpeed. **Condition du 18/11 NON déclenchée sur ses trois branches** : aucune décision
+de l'autorité des licences, rien sur les données clients, aucun montant — *trois absences
+concordantes sur six comptes rendus, ce qui suffit à décider un critère binaire.*
+**La source bloquée n'enlève pas le verdict, elle enlève la mesure de la distance au déclencheur.**
+
+## 🌍 Terrain émergents — rien, et une nuance contre mon propre argument
+Le 29/11 j'ai proposé de retirer ce créneau parce qu'**une action émergente n'est pas éligible au
+PEA**. Exact, et cela condamne la chasse au titre. **Mais `PAEEM` (Amundi PEA Marchés Émergents)
+est éligible et a pris +8,4 % en six séances** *(32,10 → 34,80)*. **Retirer le terrain n'est donc
+pas renoncer à la classe d'actifs** — *mon argument était juste, ma formulation le faisait sonner
+plus large, et la version large m'arrangeait puisqu'elle supprimait du travail.*
