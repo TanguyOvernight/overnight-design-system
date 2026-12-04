@@ -1,6 +1,6 @@
 {
  "_doc": "Source de vérité du job board artifact. Chaque run quotidien : ajouter les NOUVELLES offres publiées au brief, mettre à jour st (ouverte/fermee/incertaine) et jours des suivies, puis python3 state/build_board.py et republier l'artifact (même URL). Champs : d=date publication brief, b=n° brief, s=cible|solide|avoir, st=ouverte|fermee|incertaine, t=titre, c=entreprise, l=lieu, tx=taux, ct=contrat, xp=expérience exigée, u=lien verbatim (null=à retrouver), n=note/accroche, g=GenAI, cl=mention Claude, dl=deadline, suivi=pin re-checké quotidiennement, depuis=date première apparition pour les suivies",
- "maj": "2026-12-03",
+ "maj": "2026-12-04",
  "offres": [
   {
    "d": "2026-10-03",
@@ -7072,6 +7072,109 @@
     "Anglais natif ou quasi"
    ],
    "at": "Même équipe que le Staff Brand Designer déjà épinglé."
+  },
+  {
+   "d": "2026-12-04",
+   "b": 94,
+   "st": "ouverte",
+   "cl": false,
+   "dl": null,
+   "s": "cible",
+   "t": "Creative (Motion Design) — cite Claude",
+   "c": "Jobgether (client non nommé)",
+   "l": "Remote Suisse",
+   "dist": "Remote",
+   "tx": "100%",
+   "ct": "n.p.",
+   "xp": "non chiffrée (portfolio)",
+   "lg": "EN",
+   "g": true,
+   "u": "https://ch.linkedin.com/jobs/view/creative-motion-design-at-jobgether-4497139142",
+   "n": "Motion design pour de grandes marques : animations publicitaires, contenus interactifs Lottie et Rive ; explorer et intégrer les outils d'IA pour la vidéo, l'image et l'animation.",
+   "fit": {
+    "m": 1,
+    "da": 3,
+    "ia": 3,
+    "pct": 76
+   },
+   "ms": [
+    "IA générative au quotidien (Flora, Krea, Figma AI, Claude…)",
+    "After Effects, Illustrator, Photoshop",
+    "Lottie / Rive"
+   ],
+   "inf": [
+    "Lottie et Rive demandés",
+    "Client non nommé"
+   ],
+   "at": "L'annonce cite Claude parmi les outils du quotidien."
+  },
+  {
+   "d": "2026-12-04",
+   "b": 94,
+   "st": "ouverte",
+   "cl": false,
+   "dl": null,
+   "s": "solide",
+   "t": "Senior SMM Specialist (employer brand)",
+   "c": "Jobgether (client tech non nommé)",
+   "l": "Remote Suisse",
+   "dist": "Remote",
+   "tx": "100%",
+   "ct": "n.p.",
+   "xp": "3+ ans",
+   "lg": "EN",
+   "g": true,
+   "u": "https://ch.linkedin.com/jobs/view/senior-smm-specialist-at-jobgether-4497112876",
+   "n": "Stratégie social media et marque employeur d'une entreprise tech internationale : contenus, tournage et montage vidéo, outils d'IA pour la création et l'organisation.",
+   "fit": {
+    "m": 2,
+    "da": 2,
+    "ia": 2,
+    "pct": 64
+   },
+   "ms": [
+    "Social media et marque employeur",
+    "Vidéo",
+    "Outils IA de création"
+   ],
+   "inf": [
+    "Client non nommé (hubs mentionnés à Kyiv)"
+   ],
+   "at": ""
+  },
+  {
+   "d": "2026-12-04",
+   "b": 94,
+   "st": "ouverte",
+   "cl": false,
+   "dl": null,
+   "s": "solide",
+   "t": "SMM Manager (multi-produits tech)",
+   "c": "Jobgether (client non nommé)",
+   "l": "Remote Suisse",
+   "dist": "Remote",
+   "tx": "100%",
+   "ct": "n.p.",
+   "xp": "non chiffrée",
+   "lg": "EN",
+   "g": false,
+   "u": "https://ch.linkedin.com/jobs/view/smm-manager-at-jobgether-4497128368",
+   "n": "Stratégies social media pour plusieurs produits tech aux identités différentes : concepts, planning, publications, campagnes ciblées, analyse des performances.",
+   "fit": {
+    "m": 2,
+    "da": 1,
+    "ia": 0,
+    "pct": 56
+   },
+   "ms": [
+    "Social media multi-marques",
+    "Concepts de campagnes",
+    "Publicité ciblée"
+   ],
+   "inf": [
+    "Client non nommé"
+   ],
+   "at": ""
   }
  ]
 }

@@ -1,7 +1,7 @@
 {
  "_doc": "État persistant de déduplication. vus = liens/ids déjà rencontrés par source. postees = offres envoyées dans Slack. La clé primaire est toujours le lien/id, jamais la date.",
  "maj": "2026-11-27",
- "dernier_brief": 93,
+ "dernier_brief": 94,
  "vus": {
   "jobup": [
    "https://www.jobup.ch/fr/emplois/detail/e0d84c8f-749d-4fc8-bfe4-c2d090384441/",
@@ -1621,7 +1621,9 @@
    "89d07a52-fba1-42de-8471-6153c25b78b6",
    "8b301132-575f-4cbf-809e-25395e266b65",
    "47778f2e-dd92-45dc-877d-7a7604e8e02a",
-   "f529311a-2c53-43bf-a015-6abfdafa1d1e"
+   "f529311a-2c53-43bf-a015-6abfdafa1d1e",
+   "1f9e232f-470e-4805-8077-b9c55e685106",
+   "32bcaa7d-46c2-4c7e-be1e-a3d40816c5b2"
   ],
   "ats_employeurs": [
    "https://recrutement.eben-hezer.ch/jobs/7602918-responsable-communication-et-recherche-de-fonds",
@@ -5605,7 +5607,46 @@
    "4494831539",
    "4495191532",
    "4496642405",
-   "4496975624"
+   "4496975624",
+   "4498291795",
+   "4495478316",
+   "4497346831",
+   "4498120729",
+   "4495477341",
+   "4497310284",
+   "4497135517",
+   "4497126763",
+   "4497311526",
+   "4498145229",
+   "4496619126",
+   "4498135028",
+   "4498205672",
+   "4492011085",
+   "4498286465",
+   "4497895603",
+   "4498248912",
+   "4495403213",
+   "4498161003",
+   "4495434037",
+   "4497192889",
+   "4497166115",
+   "4498112389",
+   "4497326035",
+   "4498134976",
+   "4498144129",
+   "4498166742",
+   "4498137882",
+   "4498130599",
+   "4497126706",
+   "4498274789",
+   "4495489018",
+   "4498166685",
+   "4497139142",
+   "4497333230",
+   "4497128368",
+   "4497112876",
+   "4498176416",
+   "4498166657"
   ],
   "chuv": [
    "https://recrutement.chuv.ch/vacancy/motion-designer-videaste-au-sein-du-service-de-communication-316433.html"
@@ -5776,7 +5817,9 @@
    "ace52b00a8ec79aa",
    "965f31f64ad05802",
    "c51ce2ec21d9fc92",
-   "2eabf90499000f88"
+   "2eabf90499000f88",
+   "638c7a6bd4ca477a",
+   "081d8650b8d331f1"
   ],
   "jobroom": [
    "6ce0fade-e7cd-41e3-9327-208a9b3f763d",
@@ -7726,7 +7769,27 @@
    "e8cb9fa7-6fc7-45a0-b678-57a7d25bfc95",
    "89aa8dcf-134b-4023-851e-eda594628665",
    "41d9f66d-c41a-4ddb-ada7-01a52d1fb1c4",
-   "688c22b5-0e67-4c5c-b330-3c78895f4e1f"
+   "688c22b5-0e67-4c5c-b330-3c78895f4e1f",
+   "2394f51a-c3ee-4bb6-bfe4-5a375311ebaa",
+   "eb7137f2-d153-4535-b0b6-6101ed52e17c",
+   "5d06824b-2051-46ff-a969-1aef25b310d8",
+   "9060b278-c435-4231-8f2e-add3459db5d1",
+   "026a5c23-7c40-4453-b239-52a9490926d4",
+   "5031e323-c5fd-4c4d-9c7a-2cf49facad8a",
+   "290293a3-ab88-4aba-b5db-01c2b27863de",
+   "b9848e21-9cb5-4f07-b105-7a0c75062015",
+   "3e37a102-6b19-481e-9f9e-e7b641e15fec",
+   "e82b3bde-a758-4125-9700-ba6754bd59ae",
+   "0880ad1d-ee6f-4a5d-b1ba-a4fd73a3ff11",
+   "1910decb-ebd2-4053-83d3-766ef0836637",
+   "2d265400-359d-4e2b-b6f9-8c02bf6ad2b0",
+   "efa4802c-4c26-4136-9645-e93a81ee8ff1",
+   "5d650c03-538e-420a-b6c2-d83757f47d80",
+   "222f7b10-0df8-4202-b202-625acbc4c18c",
+   "65f14b2a-9fbb-48e5-b906-0787cddf4127",
+   "11fb402a-5c8e-4951-b1d2-04c579b1fef5",
+   "f7f5435b-d62f-438b-9691-3afc62b0f2bb",
+   "3af711e2-b786-495f-82a6-f6efe3a0efaa"
   ]
  },
  "postees": [
@@ -10322,6 +10385,30 @@
    "titre": "Creative Strategist & Copywriter — Consumer",
    "entreprise": "Kraken",
    "lien": "https://jobs.ashbyhq.com/kraken.com/e0230515-9bbe-4fbd-a183-9444bcd8c56f"
+  },
+  {
+   "brief": 94,
+   "date": "2026-12-04",
+   "score": "🎯",
+   "titre": "Creative (Motion Design) — cite Claude",
+   "entreprise": "Jobgether (client non nommé)",
+   "lien": "https://ch.linkedin.com/jobs/view/creative-motion-design-at-jobgether-4497139142"
+  },
+  {
+   "brief": 94,
+   "date": "2026-12-04",
+   "score": "✅",
+   "titre": "Senior SMM Specialist (employer brand)",
+   "entreprise": "Jobgether (client tech non nommé)",
+   "lien": "https://ch.linkedin.com/jobs/view/senior-smm-specialist-at-jobgether-4497112876"
+  },
+  {
+   "brief": 94,
+   "date": "2026-12-04",
+   "score": "✅",
+   "titre": "SMM Manager (multi-produits tech)",
+   "entreprise": "Jobgether (client non nommé)",
+   "lien": "https://ch.linkedin.com/jobs/view/smm-manager-at-jobgether-4497128368"
   }
  ]
 }

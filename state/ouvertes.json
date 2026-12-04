@@ -375,6 +375,17 @@
    "premiere_apparition": "2026-11-25",
    "dernier_check": "2026-12-03",
    "statut": "en ligne (API guest 200 ✔ 03.12)"
+  },
+  {
+   "id": "jobgether-motion-claude",
+   "titre": "Creative (Motion Design) — cite Claude",
+   "entreprise": "Jobgether (client non nommé)",
+   "lieu": "Remote Suisse",
+   "score": "🎯",
+   "lien": "https://ch.linkedin.com/jobs/view/creative-motion-design-at-jobgether-4497139142",
+   "premiere_apparition": "2026-12-04",
+   "dernier_check": "2026-12-04",
+   "statut": "en ligne (API guest 200 ✔ 04.12)"
   }
  ]
 }
