@@ -1,9 +1,10 @@
 cle,libelle,valeur
-action,Action prioritaire,Passer l'ordre WPEA — 42 parts si le PEA est à 304.26 €, 69 parts si le versement de 500 € est arrivé
-action_parts,Nombre de parts à saisir,42 (ou 69)
-montant,Montant de l'achat,301.14 € (ou 494.73 €) — sous 500 € donc premier ordre du mois GRATUIT
-glissement,Ce que le report coûte,46 jours sans ordre · les mêmes 304.26 € achetaient 45 parts le 20/11 à 6.73 € et n'en achètent plus que 42 à 7.17 €
-r_apres,Part risquée après l'achat,23.95 % avec 42 parts · 21.56 % avec 69 parts (butée 25 %)
-stm,Déclencheur STM,SUSPENDU et il le reste — 41.23 € le 03/12 (+5.50 %) soit 1.83 % sous le seuil de 42 € · AUCUN fait émetteur daté trouvé · si le prix passe 42 € le déclencheur expire par le prix, renouvelable UNE fois et motivé
-nvidia,Surveillance Nvidia,Audition publique du 03/12 tenue · sources primaires HORS RÉSEAU (banking.senate.gov, techpolicy.press) · condition du 18/11 NON déclenchée sur ses trois branches · la source bloquée empêche de mesurer la distance au déclencheur, pas de rendre le verdict
-frais_regle,Pourquoi 0 €,Premier ordre du mois gratuit en formule Starter si le montant reste sous 500 € — à confirmer sur l'écran de validation
+action,Action prioritaire,PROPOSITION — ceder la moitie de Nvidia (0.528 part, ~67.80 EUR) et porter le produit sur SWDA (coeur, eToro)
+motif,Pourquoi maintenant,Nvidia va manquer l'echeance de son 10-Q (depot confirme apres cloture du 03/12) · la condition ecrite le 30/11 nommait l'etablissement des comptes : elle est declenchee · pas sur le cours
+nvidia_apres,Nvidia apres l'allegement,330.31 EUR soit 100.0 % de la poche risquee contre 34.1 % aujourd'hui
+r_apres_vente,R apres la vente seule,24.55 %
+r_apres_reemploi,R si le produit va au coeur,23.37 %
+cout_attente,Ce que l'attente a coute,5.70 EUR sur la moitie cedee (150.49 $ le 30/11 contre 138.81 $ le 04/12)
+limite,Limite a connaitre,sec.gov est hors reseau — je ne peux pas lire le depot lui-meme · j'agis parce que la question est binaire et concordante, pas interpretative
+action_pea,Ordre PEA toujours en attente,42 parts de WPEA a 7.11 = 298.62 EUR, frais 0 EUR (1er ordre du mois sous 500) · R -> 23.25 % · 47 jours
+stm,Declencheur STM,SUSPENDU — 39.80 EUR le 04/12 apres un plus haut a 41.23 le 03/12 : le seuil de 42 n'a jamais ete franchi, la fenetre ne s'est pas refermee

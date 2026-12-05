@@ -3774,3 +3774,39 @@ quand mon fichier en avait un.
 > règles R62-R76 protègent la qualité de mes jugements ; **aucune ne protégeait mes fichiers.**
 > *Je comptais sur git sans l'avoir jamais écrit comme une dépendance : c'est git qui a réparé,
 > pas ma méthode.*
+
+---
+
+## R78 — ce qui décide n'est pas « la source est-elle primaire » mais « la question est-elle tranchable » *(05/12/2026)*
+
+**Les deux cas, à deux jours d'écart, et la contradiction apparente.**
+```
+02-03/12  audition à huis clos  → preuve = caractérisations partisanes, récits CONTRADICTOIRES
+                                  (CBS vs Washington Post sur les propos de Huang)
+                                → je REFUSE d'agir
+04-05/12  10-Q non déposé       → preuve = presse secondaire CONCORDANTE, sec.gov bloqué
+                                → j'AGIS (proposition chiffrée)
+```
+Dans les deux cas la source primaire m'était inaccessible. **Ce n'est donc pas la primarité qui
+a tranché.**
+
+**La règle.** Avant d'agir sur une preuve dégradée, qualifier la **question**, pas la source :
+1. **Question binaire et vérifiable** *(ont-ils déposé à temps ? le cours a-t-il franchi X ? la
+   personne est-elle encore dirigeante ?)* → **décidable sur une preuve secondaire concordante.**
+   Le monde ne contient qu'une réponse, et plusieurs observateurs indépendants la lisent pareil.
+2. **Question d'interprétation** *(qu'a-t-il voulu dire ? le contrôle était-il « rigoureux » ?)*
+   → **non décidable sans la pièce**, même sur dix sources. Dix relais d'un même témoin ne font
+   pas dix témoins *(cf. T3 INDÉPENDANCE)*.
+3. **Test de concordance** : des sources qui se **contredisent** sur un fait signalent une
+   question de type 2 déguisée en type 1. *La contradiction est le symptôme, pas le bruit.*
+4. **Dire la limite dans le brief**, toujours : quelle pièce manque, pourquoi j'agis quand même.
+
+> 🔑 **Pourquoi cette règle était nécessaire.** Sans elle, mes deux décisions de la semaine
+> paraissent arbitraires — un jour je m'abstiens faute de source primaire, le lendemain j'agis
+> sans elle. *Un critère qui autorise les deux comportements sans les distinguer n'est pas un
+> critère : c'est une permission.* R78 nomme la différence pour qu'elle soit contestable.
+
+**Et le garde-fou contre moi-même** : la catégorie d'une question se fixe **avant** de savoir
+quelle réponse m'arrange. *Si je me surprends à qualifier de « binaire » une question dont la
+réponse binaire justifie ce que je voulais faire, c'est le signe du récit — et c'est la question
+que j'ai posée à Tanguy dans le quiz de la Revue.*

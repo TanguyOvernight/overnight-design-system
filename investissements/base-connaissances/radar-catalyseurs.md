@@ -2879,3 +2879,15 @@ trancherait. Déclencheur secondaire : une guidance annuelle 2027 explicite.
   entière. 15,74 €.
 - **Roche Bobois** : toujours sans motif publié pour les deux démissions.
 - **STM** : déclencheur **désarmé** le 01/12 (39,08 €, 6,95 % sous le seuil de 42 €).
+
+## 05/12/2026 — mise à jour (Revue)
+- 🔴 **Nvidia : 10-Q NON DÉPOSÉ dans les délais** *(confirmé par un dépôt après clôture du 03/12)*.
+  **Condition du 30/11 DÉCLENCHÉE** → proposition du 05/12 : céder la moitié de la ligne
+  (~67,80 €), produit vers SWDA. `sec.gov` hors réseau : le dépôt lui-même n'a pas pu être lu.
+- **OpenAI : CA annualisé plat à 50 Md$ de septembre à novembre** *(WSJ via la presse, non
+  vérifié en primaire)*. **Touche le cœur autant que le satellite** — non traité par choix.
+- **STM** : plus haut à **41,23 €** le 03/12 puis retour à **39,80 €**. **Le seuil de 42 € n'a
+  jamais été franchi** ; déclencheur toujours **SUSPENDU**, faute de fait émetteur daté.
+- **Vallourec** : **15 séances** sans aucun fait publié depuis le T3 du 20/11. 15,67 €.
+- **31/12/2026** : butées de **C056**, **C061** *(il faut −6,87 %)* et **C069**. *Aucun
+  déclencheur programmé pour les relire — dette ouverte.*

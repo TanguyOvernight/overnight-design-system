@@ -1,8 +1,8 @@
 rang,candidat,cours,devise,seuil,statut
-1,Cœur World (WPEA),7.17,€,,ACHAT — 42 parts = 301.14 € (ordre gratuit de décembre) · R passe de 28.95 % à 23.95 % · 69 parts si les 500 € sont arrivés → 21.56 %
-2,STMicroelectronics,41.23,€,42 (SUSPENDU),SUSPENDU — +5.50 % le 03/12 et +15.3 % en six séances, à 1.83 % du seuil · aucun fait émetteur daté : la suspension tient et la fenêtre se referme par le prix
-3,Eli Lilly,1390.95,$,PER 33,DORMANTE — -1.39 % le 03/12
+1,Cœur World (WPEA),7.11,€,,ACHAT — 42 parts = 298.62 € (ordre gratuit de décembre) · R 28.17 % → 23.25 % · 47 jours sans ordre
+2,STMicroelectronics,39.80,€,42 (SUSPENDU),SUSPENDU — plus haut a 41.23 le 03/12 puis retour a 39.80 : le seuil n'a jamais ete franchi · vendredi-a-vendredi +7.13 % contre ASML +3.09 %
+3,Eli Lilly,1424.07,$,PER 33,DORMANTE — +2.38 % le 04/12, seule hausse de la seance
 4,Magnum Ice Cream,,€,,Dormant
-radar,Vallourec,15.88,€,,RADAR — 14 séances sans aucun fait publié depuis le T3 du 20/11
-non instruite,Sanofi,,€,,NON INSTRUITE — T1 n'est pas un verdict · le dossier n'est pas ouvert
+radar,Vallourec,15.67,€,,RADAR — 15 séances sans aucun fait publié depuis le T3 du 20/11
+non instruite,Sanofi,,€,,NON INSTRUITE — T1 n'est pas un verdict
 tuée,ICAPE Holding,,€,,TUÉE le 13/11

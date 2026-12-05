@@ -4982,3 +4982,47 @@ de mesure *(aujourd'hui)* — parce que son motif réel est **la thèse non réi
 
 > ⚖️ **R74 m'a coûté quatre résolutions flatteuses en cinq jours** — C070 le 25, C068 le 26
 > puis le 28, et le maintien de C069 rouvert. **Une règle qui ne coûte rien ne protège rien.**
+
+---
+
+# 📅 05/12/2026 — REVUE · C068 entre au registre, et la meilleure moyenne jamais atteinte
+
+## ✅ C068 — résolu FAUX le 02/12
+**Énoncé** : *« WPEA clôture ≤ 6,80 € le 01/12/2026 »*, **P = 28 %**.
+**Issue** : clôture à **7,12 €**. **FAUX.** → **Brier = 0,28² = 0,0784.**
+
+```
+Avant :  20 résolus · somme 5,2820 · Brier moyen 0,2641 · BSS −0,056
+Après :  21 résolus · somme 5,3604 · Brier moyen 0,2553
+```
+**Meilleure moyenne jamais atteinte.**
+
+> ⚖️ **Et R74 se chiffre dans les deux sens, ce qui est l'essentiel.** Le seuil de 6,80 € avait
+> été **franchi deux fois en route** — 6,73 € le 20/11 et 6,71 € le 25/11. Résolu à la première
+> traversée, l'appel aurait été **VRAI** et m'aurait coûté **(1 − 0,28)² = 0,5184** au lieu de
+> 0,0784, soit **0,4400 économisés** par la seule discipline d'attendre la butée.
+> *C'est l'exact miroir de C069, où la résolution anticipée m'avait fait inscrire un score que
+> j'ai dû retirer. **Une règle qui coûte dans un cas et rapporte dans l'autre est une vraie
+> règle, pas une préférence.***
+
+## 📊 État du registre au 05/12/2026
+**21 résolus · Brier moyen 0,2553.** **13 ouverts** : C011 · C014 · C015 · C017 · C054 ·
+**C056** *(31/12)* · **C061** *(10 %, 31/12)* · C065 · C067 · **C069** *(78 %, 31/12, ROUVERT)* ·
+C070 · C071 · C072. **VOID réouvrables** : C013 · C059.
+
+### Les deux appels qui bougent, et ce que je ne fais pas
+- **C061** — *« S&P 500 ≤ 6 795,99 au 31/12 »*, **P = 10 %**. Le S&P a reculé de 7 405,98 à
+  **7 297,07** vendredi : il faut désormais **−6,87 %** contre **−8,18 %** jeudi.
+  > ⚖️ **Je ne touche pas la probabilité enregistrée.** *C'est précisément la faute que j'ai
+  > retirée le 28/11 : un indice qui se rapproche d'un seuil puis s'en éloigne est le cas
+  > central d'une probabilité basse, et réviser à chaque oscillation transforme le registre en
+  > commentaire de marché. Il reste 19 séances.*
+- **C069** — *« Huang est encore DG le 31/12/2026 »*, **P = 78 %**, **ROUVERT**. Il est DG.
+  **L'appel vit jusqu'à sa butée**, malgré une semaine d'audition publique, de contradiction
+  interne et d'un 10-Q non déposé. *R74 interdit de le résoudre sur une pression, même forte :
+  c'est l'erreur du 18/11 à l'identique.*
+
+## 🧾 Dette de méthode, non réglée
+**13 appels ouverts, zéro déclencheur programmé pour leur relecture.** *Je le réécris chaque
+semaine sans le corriger : trois butées tombent le 31/12 et rien dans mon outillage ne me
+réveillera ce jour-là. C'est la plus vieille dette du registre.*
