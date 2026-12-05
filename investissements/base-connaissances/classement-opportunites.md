@@ -3730,3 +3730,41 @@ PEA**. Exact, et cela condamne la chasse au titre. **Mais `PAEEM` (Amundi PEA Ma
 est éligible et a pris +8,4 % en six séances** *(32,10 → 34,80)*. **Retirer le terrain n'est donc
 pas renoncer à la classe d'actifs** — *mon argument était juste, ma formulation le faisait sonner
 plus large, et la version large m'arrangeait puisqu'elle supprimait du travail.*
+
+---
+
+# 📅 05/12/2026 — REVUE · aucun changement de rang, et le mur étanche travaille *(clôtures du 04/12)*
+
+| Rang | Candidate | Cours | État |
+|---|---|---|---|
+| **1** | **Cœur World (WPEA)** | **7,11 €** | 🔔 **ACHAT — 42 parts = 298,62 €, frais 0 €** · R 28,17 % → **23,25 %** · **47 jours sans ordre** |
+| **2** | **STMicroelectronics** | **39,80 €** | ⏸️ **SUSPENDU** — plus haut à **41,23 €** le 03/12 puis retour : **le seuil de 42 € n'a jamais été franchi** · vendredi-à-vendredi **+7,13 %** vs ASML +3,09 % |
+| **3** | Eli Lilly | 1 424,07 $ | dormante — **+2,38 %**, seule hausse de la séance de vendredi |
+| **4** | Magnum Ice Cream | — | dormante |
+| 🔎 radar | Vallourec | 15,67 € | **15 séances** sans fait publié depuis le T3 du 20/11 |
+| 🔎 radar | Roche Bobois | — | attend le motif des deux démissions |
+| 🚫 | Sanofi | — | **NON INSTRUITE** |
+| ☠️ | ICAPE Holding · Vetoquinol | | TUÉES (13/11 · 17/11) |
+
+**Aucun changement de rang.** *Le cœur reste le rang 1 et la semaine le confirme sans que j'aie
+rien à plaider : WPEA +2,01 %, SWDA +1,78 % contre NVDA −7,90 % et MSFT −8,69 %. **Le rang de
+référence n'a pas gagné parce qu'il est malin, mais parce qu'il est diversifié** — et c'est
+exactement l'argument qui le met au rang 1 depuis le début.*
+
+## 🧱 Le mur étanche mis à l'épreuve pour de bon
+La proposition du jour **vend** du Nvidia *(condition comptable déclenchée)* le même week-end où
+STM affiche **+7,13 % vendredi-à-vendredi** et flirte avec son seuil. **Le produit ne va pas à
+STM.** Il va au **cœur (SWDA)**.
+
+> 🔑 *C'est la troisième fois que j'écris cette phrase et la première où elle coûte quelque
+> chose : le thème « semi-conducteurs » organiserait volontiers un transfert de Nvidia vers STM,
+> et ce serait une rotation sectorielle déguisée en discipline. **Une vente motivée par un risque
+> comptable ne finance pas un achat motivé par un déclencheur de prix** — sinon le motif de la
+> vente n'était pas le risque comptable.*
+
+## 📉 Et une observation qui vise mon classement, pas une candidate
+**MSFT a perdu 8,69 % sur la semaine, plus que Nvidia (−7,90 %), et n'apparaît nulle part dans
+mes cinq derniers briefs.** *Ce fichier suit les candidates à l'achat et les déclencheurs ; il
+ne surveille pas les lignes détenues qui ne déclenchent rien. **C'est un trou : une position
+peut se dégrader sans jamais croiser un critère écrit**, et mon attention va là où j'ai écrit un
+critère — donc là où j'ai déjà un récit. À instruire.*
