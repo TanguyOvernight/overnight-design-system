@@ -1,6 +1,6 @@
 {
  "_doc": "Source de vérité du job board artifact. Chaque run quotidien : ajouter les NOUVELLES offres publiées au brief, mettre à jour st (ouverte/fermee/incertaine) et jours des suivies, puis python3 state/build_board.py et republier l'artifact (même URL). Champs : d=date publication brief, b=n° brief, s=cible|solide|avoir, st=ouverte|fermee|incertaine, t=titre, c=entreprise, l=lieu, tx=taux, ct=contrat, xp=expérience exigée, u=lien verbatim (null=à retrouver), n=note/accroche, g=GenAI, cl=mention Claude, dl=deadline, suivi=pin re-checké quotidiennement, depuis=date première apparition pour les suivies",
- "maj": "2026-12-04",
+ "maj": "2026-12-05",
  "offres": [
   {
    "d": "2026-10-03",
@@ -7175,6 +7175,40 @@
     "Client non nommé"
    ],
    "at": ""
+  },
+  {
+   "d": "2026-12-05",
+   "b": 95,
+   "st": "ouverte",
+   "cl": false,
+   "dl": null,
+   "s": "solide",
+   "t": "Coordinateur·rice communication éditoriale (80-100%)",
+   "c": "CCHE (architecture)",
+   "l": "Lausanne",
+   "dist": "Lausanne",
+   "tx": "80-100%",
+   "ct": "n.p.",
+   "xp": "première expérience réussie",
+   "lg": "FR + EN parfaits",
+   "g": false,
+   "u": "https://ch.talent.com/view?id=645907223322761536&utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
+   "n": "Chef·fe d'orchestre des contenus éditoriaux d'un groupe d'architecture (plusieurs centaines de projets publiés par an) : coordination des informations, suivi des publications, qualité des textes sur le site et les canaux de communication.",
+   "fit": {
+    "m": 2,
+    "da": 1,
+    "ia": 0,
+    "pct": 62
+   },
+   "ms": [
+    "Coordination éditoriale",
+    "Rédaction",
+    "Adobe InDesign/Photoshop, Notion"
+   ],
+   "inf": [
+    "Lien d'agrégateur (talent.com)"
+   ],
+   "at": "Architecture et construction : ton expérience 3D et visualisation peut parler."
   }
  ]
 }

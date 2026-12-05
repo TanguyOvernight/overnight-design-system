@@ -1,7 +1,7 @@
 {
  "_doc": "État persistant de déduplication. vus = liens/ids déjà rencontrés par source. postees = offres envoyées dans Slack. La clé primaire est toujours le lien/id, jamais la date.",
  "maj": "2026-11-27",
- "dernier_brief": 94,
+ "dernier_brief": 95,
  "vus": {
   "jobup": [
    "https://www.jobup.ch/fr/emplois/detail/e0d84c8f-749d-4fc8-bfe4-c2d090384441/",
@@ -1623,7 +1623,9 @@
    "47778f2e-dd92-45dc-877d-7a7604e8e02a",
    "f529311a-2c53-43bf-a015-6abfdafa1d1e",
    "1f9e232f-470e-4805-8077-b9c55e685106",
-   "32bcaa7d-46c2-4c7e-be1e-a3d40816c5b2"
+   "32bcaa7d-46c2-4c7e-be1e-a3d40816c5b2",
+   "24d843f3-c686-4065-999d-c03dcfea9d2f",
+   "8430a720-2583-4111-8b75-4f921cc80410"
   ],
   "ats_employeurs": [
    "https://recrutement.eben-hezer.ch/jobs/7602918-responsable-communication-et-recherche-de-fonds",
@@ -5646,7 +5648,69 @@
    "4497128368",
    "4497112876",
    "4498176416",
-   "4498166657"
+   "4498166657",
+   "4498571596",
+   "4495786771",
+   "4495467477",
+   "4498567712",
+   "4497387347",
+   "4498510344",
+   "4495491635",
+   "4497519250",
+   "4498162829",
+   "4497307678",
+   "4495736931",
+   "4498566093",
+   "4495782668",
+   "4498254697",
+   "4496120079",
+   "4498220850",
+   "4498125660",
+   "4497362131",
+   "4498563323",
+   "4498556164",
+   "4498821452",
+   "4497136088",
+   "4498866379",
+   "4498178369",
+   "4497522343",
+   "4498260330",
+   "4498517195",
+   "4498567723",
+   "4498531607",
+   "4497500583",
+   "4497514026",
+   "4498558492",
+   "4497194464",
+   "4496138036",
+   "4497505657",
+   "4498173496",
+   "4498535937",
+   "4497554347",
+   "4496114477",
+   "4498523559",
+   "4495785644",
+   "4497581400",
+   "4497548778",
+   "4496121593",
+   "4498846762",
+   "4498564357",
+   "4497553090",
+   "4498577782",
+   "4496130727",
+   "4498143147",
+   "4497162800",
+   "4498570633",
+   "4498542006",
+   "4497140602",
+   "4498558209",
+   "4498209183",
+   "4498205514",
+   "4498161636",
+   "4498505377",
+   "4498837428",
+   "4496136005",
+   "4489202289"
   ],
   "chuv": [
    "https://recrutement.chuv.ch/vacancy/motion-designer-videaste-au-sein-du-service-de-communication-316433.html"
@@ -5656,7 +5720,8 @@
    "https://ch.talent.com/view?id=2415865893ec",
    "https://ch.talent.com/view?id=644900733183926280&utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
    "https://ch.talent.com/view?id=642846354439082422&utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
-   "https://ch.talent.com/view?id=646216519803410752&utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+   "https://ch.talent.com/view?id=646216519803410752&utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
+   "645907223322761536"
   ],
   "albedis": [
    "https://www.albedis.com/emploi/4267277496-marketing-b2b-specialist-h-f-100-7-months-assignment-fr/"
@@ -5819,7 +5884,9 @@
    "c51ce2ec21d9fc92",
    "2eabf90499000f88",
    "638c7a6bd4ca477a",
-   "081d8650b8d331f1"
+   "081d8650b8d331f1",
+   "7ce43774dcb36283",
+   "689331a8a3a8b77e"
   ],
   "jobroom": [
    "6ce0fade-e7cd-41e3-9327-208a9b3f763d",
@@ -7789,7 +7856,35 @@
    "65f14b2a-9fbb-48e5-b906-0787cddf4127",
    "11fb402a-5c8e-4951-b1d2-04c579b1fef5",
    "f7f5435b-d62f-438b-9691-3afc62b0f2bb",
-   "3af711e2-b786-495f-82a6-f6efe3a0efaa"
+   "3af711e2-b786-495f-82a6-f6efe3a0efaa",
+   "5fcae6fc-74f1-4dec-a6e2-861e3a688c0f",
+   "b86c46bb-a6f0-46a2-9981-df0757237945",
+   "46c8a25e-4e4f-408a-b52c-2a7c48c87ce5",
+   "d9034699-0a23-418c-a61a-3fd86e02abb7",
+   "7afb9808-450e-432d-b5db-8aeb044b52e4",
+   "450283be-e1b4-478c-812e-a652addb7831",
+   "b60f5832-0b9f-4343-8af7-75e6af3bbab5",
+   "c6a70bed-e297-4cc3-98f7-b8843137272a",
+   "43f6e8e3-66e6-47c3-81e0-7cfbdd37628e",
+   "5c0e55fd-57a2-4710-a596-28d2b98c34a4",
+   "3b0cee81-8e2b-4276-b697-73aa46ec1ea5",
+   "7c6f5e29-c2e1-4d31-b1e1-2d4d0f290140",
+   "1ed0b7a8-917c-45e3-a9a2-914858374d27",
+   "13137977-50ac-4bf3-9b2a-5c67b1aba247",
+   "a2963853-e3a4-42a4-b104-36700bf766fd",
+   "b5d21f94-9ba0-434e-bc00-327d7df91571",
+   "5a14c37b-0fed-4296-8fdf-12b8d1ef8d61",
+   "5a839372-01ed-4aed-95ad-ef911ccb2cb1",
+   "b945c3ea-0f0a-4353-984f-5dc56e121e2f",
+   "9e112470-4c26-40a3-9219-52154c35d49b",
+   "ce153579-8b08-4b71-b707-8b91fb8dd881",
+   "aaf7a30d-cc2f-4ae5-9dd3-d33558596bc1",
+   "ccdc93cc-5215-425a-9686-fdd0b37a6eb1",
+   "4a8c2612-867a-47ce-a62d-6396c874054e",
+   "3a640368-bd92-424b-b9fd-b5b63e1bb26d",
+   "e18ceb41-228a-460a-8d2e-99fafaacbc58",
+   "dcb538ab-e111-4e8b-9afa-f50934723bd0",
+   "2cc6d2bf-8c3e-48da-9f21-031418d888d6"
   ]
  },
  "postees": [
@@ -10409,6 +10504,14 @@
    "titre": "SMM Manager (multi-produits tech)",
    "entreprise": "Jobgether (client non nommé)",
    "lien": "https://ch.linkedin.com/jobs/view/smm-manager-at-jobgether-4497128368"
+  },
+  {
+   "brief": 95,
+   "date": "2026-12-05",
+   "score": "✅",
+   "titre": "Coordinateur·rice communication éditoriale (80-100%)",
+   "entreprise": "CCHE (architecture)",
+   "lien": "https://ch.talent.com/view?id=645907223322761536&utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
   }
  ]
 }
