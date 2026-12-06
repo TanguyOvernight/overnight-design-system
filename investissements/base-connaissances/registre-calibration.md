@@ -5026,3 +5026,51 @@ C070 · C071 · C072. **VOID réouvrables** : C013 · C059.
 **13 appels ouverts, zéro déclencheur programmé pour leur relecture.** *Je le réécris chaque
 semaine sans le corriger : trois butées tombent le 31/12 et rien dans mon outillage ne me
 réveillera ce jour-là. C'est la plus vieille dette du registre.*
+
+---
+
+# 📅 06/12/2026 — PRÉPA · deux appels nouveaux sur un fait binaire et daté
+
+## 📝 C073 — le dépôt du 10-Q
+**Énoncé** : *« Nvidia dépose son rapport 10-Q du trimestre clos le 25/10/2026 au plus tard le
+09/12/2026 (23 h 59 ET). »*
+**P = 55 %** · **butée 09/12/2026** · résolution : présence du 10-Q au dossier EDGAR de Nvidia
+à cette date, à défaut par deux sources secondaires concordantes *(`sec.gov` étant hors réseau)*.
+
+> ⚖️ **Pourquoi 55 % et pas 85 %.** Nvidia **déclare l'intention** de déposer dans le délai de
+> cinq jours que donne le formulaire. *R74 existe parce que j'ai déjà converti une intention
+> déclarée en fait — « le conseil n'a pas l'intention de le réintégrer » — et payé 0,6084 pour
+> l'avoir fait.* **Une intention annoncée par la partie intéressée n'est pas une probabilité.**
+>
+> Et je n'ai **aucun taux de base** pour la classe pertinente : *« NT 10-Q accompagné de
+> faiblesses significatives déclarées et d'une enquête indépendante active, déposé dans le délai
+> de cinq jours »*. **Mon 55 % est une probabilité d'ignorance, et je préfère l'écrire que de
+> maquiller l'ignorance en modération.** *Si l'appel tombe à 55 %, le Brier sera médiocre quelle
+> que soit l'issue — c'est le prix honnête de ne pas savoir.*
+
+## 📝 C074 — le retraitement
+**Énoncé** : *« Nvidia annonce un retraitement (restatement) de comptes déjà publiés d'ici le
+31/01/2027. »*
+**P = 20 %** · **butée 31/01/2027**.
+
+> ⚖️ **Pourquoi bas.** La cause déclarée est un **défaut de déclaration de conflits d'intérêts**,
+> pas une erreur de mesure. Un dirigeant qui ne déclare pas une relation invalide l'attestation
+> de contrôle **sans nécessairement fausser le chiffre d'affaires**. *Une faiblesse significative
+> du contrôle interne est une faiblesse du dispositif, pas la preuve d'un chiffre faux.*
+>
+> **Et le chemin par lequel je me tromperai, nommé d'avance** : *le défaut de déclaration cachait
+> une transaction mal comptabilisée* — par exemple une vente à une partie liée non identifiée
+> comme telle. **C'est exactement ce que guette le contrat de surveillance sur la seconde moitié
+> de la ligne.** *Nommer d'avance le chemin de l'erreur est ce qui distingue une probabilité
+> d'une opinion.*
+
+## 📊 État du registre au 06/12/2026
+**21 résolus · Brier moyen 0,2553.** **15 ouverts** : C011 · C014 · C015 · C017 · C054 ·
+**C056** *(31/12)* · **C061** *(10 %, 31/12 — il faut −6,87 %)* · C065 · C067 ·
+**C069** *(78 %, 31/12, ROUVERT)* · C070 · C071 · C072 · **C073** *(55 %, 09/12)* ·
+**C074** *(20 %, 31/01/2027)*. **VOID réouvrables** : C013 · C059.
+
+> 🧾 **Dette de méthode, septième semaine** : **15 appels ouverts, zéro déclencheur programmé.**
+> *Quatre butées tombent dans les 25 jours — C073 mercredi, puis C056, C061 et C069 le 31/12 —
+> et rien dans mon outillage ne me réveillera ces jours-là. C073 me donne une occasion de tester
+> si je sais seulement relire un appel à l'heure.*

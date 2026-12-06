@@ -3810,3 +3810,42 @@ a tranché.**
 quelle réponse m'arrange. *Si je me surprends à qualifier de « binaire » une question dont la
 réponse binaire justifie ce que je voulais faire, c'est le signe du récit — et c'est la question
 que j'ai posée à Tanguy dans le quiz de la Revue.*
+
+---
+
+## R79 — un déclencheur armé OUVRE l'enquête, il ne la clôt pas *(06/12/2026)*
+
+**Le fait.** Le 04/12 je cherche pourquoi Nvidia a perdu 7,81 %. Je trouve : *10-Q en retard*.
+Ma condition du 30/11 nomme « l'établissement des comptes » : **déclenchée**. J'écris le 05/12
+une proposition chiffrée — **sans avoir cherché ce que le dépôt disait.**
+
+Le lendemain, en vérifiant, le dépôt dit : **faiblesses significatives du contrôle interne**,
+**attestation de l'exercice précédent déclarée non fiable**, **opinion d'audit de PwC retirée**
+*(une source)*, **enquête d'un cabinet externe pour les administrateurs indépendants**, **revue
+de possibles violations du contrôle des exportations**.
+
+**Conséquence double, et c'est ce qui rend la faute instructive :**
+1. J'avais plaidé l'**analogie** *(« mes trois exemples ne contiennent pas littéralement le
+   retard de dépôt, je juge le fait dans la catégorie »)* **alors que j'avais l'identité** : deux
+   des trois branches nommées étaient littéralement touchées.
+2. **Et le dimensionnement s'est fait sur une information incomplète** — par chance dans le bon
+   sens, ce qui est la pire façon d'avoir raison.
+
+**La règle.**
+1. **Un déclencheur armé est le DÉBUT de l'enquête.** La question suivante n'est pas *« dois-je
+   agir »* mais **« à quel point »** — et c'est elle qui dimensionne.
+2. **Avant toute proposition chiffrée, lire la pièce qui a armé le déclencheur**, pas le récit
+   qui l'a signalée. Un titre de presse signale ; il ne documente pas.
+3. **Si la pièce est inaccessible** *(hôte bloqué)*, le dire **et** chercher au moins ce que des
+   sources secondaires rapportent **du contenu** de la pièce, pas seulement de son existence.
+   *C'est précisément l'étape que j'ai sautée : `sec.gov` était bloqué, et je n'ai pas cherché
+   ce que la presse disait du dépôt lui-même.*
+4. **Relire son propre critère avant de plaider l'analogie.** *Plaider l'analogie quand on a
+   l'identité est un signe qu'on n'a pas relu — et le même geste, fait dans l'autre sens,
+   fabrique une identité là où il n'y a qu'une ressemblance.*
+
+> 🔑 **L'ironie à garder.** J'ai consacré cette semaine trois règles à la qualité de la preuve —
+> R76 *(ne pas remplacer un critère)*, R78 *(question tranchable plutôt que source primaire)* —
+> et signalé chaque hôte bloqué. **Toute cette rigueur portait sur les preuves hors d'atteinte,
+> et aucune sur celle qui était à portée de main.** *La vigilance se dépense volontiers là où
+> elle est spectaculaire.*

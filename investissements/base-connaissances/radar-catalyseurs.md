@@ -2891,3 +2891,18 @@ trancherait. Déclencheur secondaire : une guidance annuelle 2027 explicite.
 - **Vallourec** : **15 séances** sans aucun fait publié depuis le T3 du 20/11. 15,67 €.
 - **31/12/2026** : butées de **C056**, **C061** *(il faut −6,87 %)* et **C069**. *Aucun
   déclencheur programmé pour les relire — dette ouverte.*
+
+## 06/12/2026 — PRÉPA
+- 🔴 **MERCREDI 09/12 : l'échéance qui décide.** Délai de cinq jours du NT 10-Q de Nvidia.
+  **Butée de C073.** Le dépôt dit : faiblesses significatives du contrôle interne · attestation
+  de l'exercice précédent **déclarée non fiable** · opinion d'audit PwC retirée *(une source)* ·
+  enquête d'un cabinet externe pour les administrateurs indépendants · **revue de possibles
+  violations du contrôle des exportations** · cause nommée : conflits d'intérêts non déclarés.
+  *Premier trimestriel en retard depuis septembre 2006.*
+- **Contrat de surveillance sur la seconde moitié de la ligne** *(écrit le 06/12)* : solder si
+  retraitement · 10-Q non déposé au 09/12 · PwC se retire · périmètre atteignant les chiffres.
+  Garder si déposé le 09/12 avec faiblesse circonscrite aux conflits et sans retraitement.
+- **Condition du 18/11 (licences d'exportation)** : la revue annoncée porte sur de possibles
+  violations du contrôle des exportations — *toujours pas une décision de l'autorité qui délivre
+  les licences, donc toujours NON déclenchée, mais le périmètre s'en rapproche par l'intérieur.*
+- **31/12/2026** : butées de C056, C061 *(−6,87 %)* et C069 *(Huang DG)*.
