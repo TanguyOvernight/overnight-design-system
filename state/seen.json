@@ -1,7 +1,7 @@
 {
  "_doc": "État persistant de déduplication. vus = liens/ids déjà rencontrés par source. postees = offres envoyées dans Slack. La clé primaire est toujours le lien/id, jamais la date.",
  "maj": "2026-11-27",
- "dernier_brief": 95,
+ "dernier_brief": 96,
  "vus": {
   "jobup": [
    "https://www.jobup.ch/fr/emplois/detail/e0d84c8f-749d-4fc8-bfe4-c2d090384441/",
@@ -5710,7 +5710,48 @@
    "4498505377",
    "4498837428",
    "4496136005",
-   "4489202289"
+   "4489202289",
+   "4498585639",
+   "4498874868",
+   "4498926454",
+   "4498560202",
+   "4496130763",
+   "4498507327",
+   "4498555067",
+   "4498571085",
+   "4498518504",
+   "4498528355",
+   "4498816596",
+   "4498802929",
+   "4498563386",
+   "4498814683",
+   "4498560505",
+   "4497783186",
+   "4498935373",
+   "4498573029",
+   "4498581117",
+   "4498937429",
+   "4496177650",
+   "4498913009",
+   "4496143027",
+   "4498518418",
+   "4497521449",
+   "4497618732",
+   "4495799629",
+   "4497771124",
+   "4472681935",
+   "4497532934",
+   "4498513738",
+   "4489813065",
+   "4482886682",
+   "4496187817",
+   "4496130544",
+   "4495799178",
+   "4497520410",
+   "4498848580",
+   "4495793471",
+   "4496122152",
+   "4488515738"
   ],
   "chuv": [
    "https://recrutement.chuv.ch/vacancy/motion-designer-videaste-au-sein-du-service-de-communication-316433.html"
@@ -5760,7 +5801,10 @@
    "BAT — Brand Marketing Executive Vuse (16.11, 👀 sans lien)",
    "Atinary — Marketing & Social Media Associate (20.11, 👀 sans lien)",
    "EBU — Communications & Content Officer EBU Sport (27.11, 👀 sans lien)",
-   "Communications and Branding Consultancy | Nonviolent Peaceforce"
+   "Communications and Branding Consultancy | Nonviolent Peaceforce",
+   "CDI : Web Designer ! H/F - 100% | Academic Work Switzerland",
+   "Graphiste - Webmaster | Université de Lausanne",
+   "ZIP.ch | Digital Marketing Consultant (H/F) Suisse romande | ZIP.ch SA"
   ],
   "lever": [
    "3d1597a7-4535-4f22-8554-9a4a5df242b9",
@@ -5886,7 +5930,8 @@
    "638c7a6bd4ca477a",
    "081d8650b8d331f1",
    "7ce43774dcb36283",
-   "689331a8a3a8b77e"
+   "689331a8a3a8b77e",
+   "9f5ef1b9f4b6798e"
   ],
   "jobroom": [
    "6ce0fade-e7cd-41e3-9327-208a9b3f763d",
@@ -7884,7 +7929,26 @@
    "3a640368-bd92-424b-b9fd-b5b63e1bb26d",
    "e18ceb41-228a-460a-8d2e-99fafaacbc58",
    "dcb538ab-e111-4e8b-9afa-f50934723bd0",
-   "2cc6d2bf-8c3e-48da-9f21-031418d888d6"
+   "2cc6d2bf-8c3e-48da-9f21-031418d888d6",
+   "49e94f28-a316-4dd0-a3f4-838287969100",
+   "69f0bf0e-b7c2-4160-a204-b36a6e2ea911",
+   "98186e59-5fc7-4b43-9072-67cbfa77e8bf",
+   "068f5479-5bff-46f6-83af-a2920375d6dc",
+   "cf7aa0e3-4cd9-48f7-91be-3d1b7084e842",
+   "e07cf4d5-6e9c-42f2-b823-78a2fe0b9b6d",
+   "cbbc22ca-8c1e-4234-bb3f-9ee6b2fb760f",
+   "f0d848cf-588a-4908-ae3b-89fdcc8c7925",
+   "d6e5e5c6-54fa-4781-980e-4cc1be0a4f1a",
+   "e3641979-a5df-4371-9eb1-f994ef1c13fd",
+   "72e847b5-8216-4716-a83c-0773536e9ed4",
+   "19d121a2-fe68-4e7e-a4b4-ffbd38aa2b05",
+   "164ff360-23c0-4c1b-ac06-660e42a87e75",
+   "4e30e73c-352f-4844-8cea-5f60cd6b9d33",
+   "578c481b-560d-40e9-8fc6-11af83bed83c",
+   "66c92bc9-da0f-4fad-a7f9-d93d38e93802",
+   "4c3e2b33-9c7b-42a0-88a0-294ff23e2147",
+   "40f2f9c0-b4fa-47a1-8eb7-ed05285da867",
+   "230ec4b2-ea8e-4783-b726-10057ffc2d3a"
   ]
  },
  "postees": [
@@ -10512,6 +10576,14 @@
    "titre": "Coordinateur·rice communication éditoriale (80-100%)",
    "entreprise": "CCHE (architecture)",
    "lien": "https://ch.talent.com/view?id=645907223322761536&utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic"
+  },
+  {
+   "brief": 96,
+   "date": "2026-12-06",
+   "score": "👀",
+   "titre": "Web Designer (CDI, 100%)",
+   "entreprise": "Academic Work Switzerland (client non nommé)",
+   "lien": ""
   }
  ]
 }

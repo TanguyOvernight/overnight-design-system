@@ -202,6 +202,12 @@
    "source": "jobup",
    "statut": "résolu",
    "note": "HTML de recherche jobup sans ItemList JSON-LD depuis le 26.11 ; collecte via l'API jobup.ch/api/v1/public/search (jobsch_api.py 3 jobup)."
+  },
+  {
+   "date": "2026-12-06",
+   "source": "serpapi",
+   "statut": "résolu",
+   "note": "chips date_posted:3days ne renvoie plus rien (Google passe par des jetons uds par requête) ; filtre remplacé par detected_extensions.posted_at ≤ 4 jours."
   }
  ]
 }

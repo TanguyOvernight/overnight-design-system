@@ -1,6 +1,6 @@
 {
  "_doc": "Source de vérité du job board artifact. Chaque run quotidien : ajouter les NOUVELLES offres publiées au brief, mettre à jour st (ouverte/fermee/incertaine) et jours des suivies, puis python3 state/build_board.py et republier l'artifact (même URL). Champs : d=date publication brief, b=n° brief, s=cible|solide|avoir, st=ouverte|fermee|incertaine, t=titre, c=entreprise, l=lieu, tx=taux, ct=contrat, xp=expérience exigée, u=lien verbatim (null=à retrouver), n=note/accroche, g=GenAI, cl=mention Claude, dl=deadline, suivi=pin re-checké quotidiennement, depuis=date première apparition pour les suivies",
- "maj": "2026-12-05",
+ "maj": "2026-12-06",
  "offres": [
   {
    "d": "2026-10-03",
@@ -7209,6 +7209,38 @@
     "Lien d'agrégateur (talent.com)"
    ],
    "at": "Architecture et construction : ton expérience 3D et visualisation peut parler."
+  },
+  {
+   "d": "2026-12-06",
+   "b": 96,
+   "st": "ouverte",
+   "cl": false,
+   "dl": null,
+   "s": "avoir",
+   "t": "Web Designer (CDI, 100%)",
+   "c": "Academic Work Switzerland (client non nommé)",
+   "l": "Lausanne",
+   "dist": "Lausanne",
+   "tx": "100%",
+   "ct": "CDI",
+   "xp": "non connue",
+   "lg": "n.c.",
+   "g": false,
+   "u": "",
+   "n": "Poste de web designer en CDI à 100 % à Lausanne, placé par le cabinet Academic Work ; détail de l'annonce inaccessible (page bloquée).",
+   "fit": {
+    "m": 1,
+    "da": 2,
+    "ia": 0,
+    "pct": 45
+   },
+   "ms": [
+    "Web design"
+   ],
+   "inf": [
+    "Non vérifiée : page adway.ai bloquée, absente de jobs.ch/jobup"
+   ],
+   "at": "🔎 cherche « Web Designer CDI Lausanne » sur le site d'Academic Work ou LinkedIn."
   }
  ]
 }

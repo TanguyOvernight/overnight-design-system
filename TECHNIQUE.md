@@ -203,3 +203,7 @@ Le 20.11, 13 des 15 pages publiques `/jobs/view/` épinglées ont renvoyé 404 d
 
 ## Addendum 28.11 — jobup
 La page HTML de recherche jobup ne contient plus d'ItemList JSON-LD (0 item depuis le 26.11). Collecte jobup : `python3 state/collecte/jobsch_api.py 3 jobup` (même API que jobs.ch sur l'hôte www.jobup.ch, résultats distincts). parse_jobup.py est conservé, mais il ne remonte plus rien.
+
+## Addendum 06.12 — SerpAPI Google Jobs
+Le paramètre `chips=date_posted:3days` renvoie « Google hasn't returned any results » sur toutes les requêtes ; le filtre de date passe désormais par des jetons `uds` propres à chaque requête.
+serpapi_jobs.py ne l'utilise plus. Il filtre sur `detected_extensions.posted_at` : on garde ≤ 4 jours, et les offres sans date ; « semaine » et « mois » sont exclus.
