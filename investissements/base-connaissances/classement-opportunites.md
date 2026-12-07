@@ -3768,3 +3768,38 @@ mes cinq derniers briefs.** *Ce fichier suit les candidates à l'achat et les d�
 ne surveille pas les lignes détenues qui ne déclenchent rien. **C'est un trou : une position
 peut se dégrader sans jamais croiser un critère écrit**, et mon attention va là où j'ai écrit un
 critère — donc là où j'ai déjà un récit. À instruire.*
+
+---
+
+# 📅 07/12/2026 — lundi · la proposition sur Nvidia est RETIRÉE *(clôtures du 04/12, inchangées)*
+
+**Aucun changement de rang, aucune clôture nouvelle.** Le classement du 05/12 reste valide ligne
+pour ligne. **Le changement du jour est une décision retirée, pas un rang.**
+
+## ⚠️ Nvidia — proposition retirée, condition maintenue armée
+Le dépôt nomme **deux faiblesses significatives de GOUVERNANCE** : *« ton au sommet »* défaillant
+et **relations non déclarées**. **Aucun retraitement.** L'opinion PwC devenue non fiable est celle
+**sur le contrôle interne**, pas celle sur les états financiers *(sources contradictoires sur ce
+point, `sec.gov` bloqué → je ne tranche pas)*.
+
+Ma condition du 30/11 exigeait de **sortir du cadre « divulgation »**. *Ce qui a échoué EST le
+cadre « divulgation ».* → **NON déclenchée.**
+
+> 🔑 **Et la raison pour laquelle cette entrée appartient au classement, pas seulement au
+> journal** : la ligne Nvidia n'est pas une candidate, mais **une décision retirée doit laisser
+> la même trace qu'une candidate tuée**, sinon le fichier n'enregistre que les idées et jamais
+> les renoncements. *Un classement qui ne garde que ce qu'on a voulu faire ne sert à rien pour
+> juger celui qui le tient.*
+
+**Ce qui est maintenu** : le contrat de surveillance du 06/12, mot pour mot — *retraitement · 10-Q
+non déposé au 09/12 · PwC démissionne · périmètre atteignant les chiffres*. **Mercredi 09/12
+tranche** *(butée de C073, P = 55 %)*.
+
+**Ce qui est refusé** : sauver l'action par la concentration *(34,1 % de la poche risquée)* ou par
+R *(28,17 %, au-dessus de la butée)*. **L'ordre PEA seul ramène R à 23,25 % sans vendre un
+titre** — *donc R n'a jamais été un motif de vente, seulement une raison disponible.*
+
+## 💶 Rang 1 inchangé et toujours la seule décision non révisée
+**WPEA 7,11 € · 42 parts = 298,62 €, frais 0 € · 49 jours.** *C'est la seule recommandation de la
+semaine qui n'ait jamais eu besoin d'être corrigée — et elle est restée au rang 1 pendant que je
+révisais trois fois un dossier satellite. Le mètre commun avait raison sans que j'aie à plaider.*

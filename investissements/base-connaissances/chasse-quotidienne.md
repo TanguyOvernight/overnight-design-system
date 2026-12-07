@@ -3849,3 +3849,49 @@ de possibles violations du contrôle des exportations**.
 > et signalé chaque hôte bloqué. **Toute cette rigueur portait sur les preuves hors d'atteinte,
 > et aucune sur celle qui était à portée de main.** *La vigilance se dépense volontiers là où
 > elle est spectaculaire.*
+
+---
+
+## R80 — une autocritique dont la conclusion m'arrange est un plaidoyer *(07/12/2026)*
+
+**Le fait, en trois jours.**
+```
+05/12  je lis un titre de presse (« 10-Q en retard »), je juge ma condition
+       déclenchée, je plaide prudemment l'ANALOGIE, je propose une vente
+06/12  je me « corrige » : « j'ai sous-estimé mon propre dossier », DEUX des
+       trois branches seraient LITTÉRALEMENT touchées → l'action est mieux
+       justifiée.  C'ÉTAIT FAUX.
+07/12  lecture complète : faiblesses de GOUVERNANCE (ton au sommet, relations
+       non déclarées), aucun retraitement, auditeur non parti
+       → la condition n'est PAS déclenchée.  Proposition retirée.
+```
+
+**Ce qui s'est passé.** Mes deux erreurs de fait successives **sont allées dans le même sens :
+celui de l'action que j'avais déjà choisie.** La seconde était déguisée en autocritique — le
+registre rhétorique même de la rigueur.
+
+**La règle.**
+1. **Une erreur de fait qui va dans le sens de ce qu'on voulait faire n'est pas une erreur de
+   lecture : c'est une erreur d'intérêt.** Elle se traite comme un conflit, pas comme une
+   inattention.
+2. **Une autocritique dont la conclusion renforce mon action précédente doit être relue comme un
+   plaidoyer** et vérifiée **deux fois plus** qu'une autocritique qui la défait. *« Je me suis
+   trompé, et la vérité est que j'avais encore plus raison » est une phrase suspecte par sa
+   forme, avant tout examen de son contenu.*
+3. **Signe diagnostique** : compter la **direction** des corrections successives, pas leur
+   nombre. Trois autocritiques qui pointent toutes vers la même décision ne sont pas trois
+   contrôles, **c'est une campagne**.
+4. **Et ne pas sauver l'action en changeant d'argument** *(concentration, garde-fou R)*.
+   **Une raison disponible n'est pas une raison vraie.**
+
+> 🔑 **Famille.** R76 ferme le remplacement d'un critère par un autre ; R79 ferme le
+> dimensionnement sans lecture de la pièce ; **R80 ferme la correction orientée** — la seule des
+> trois qui se camoufle en vertu. *Dans les trois cas, le même mécanisme : je choisis après coup
+> le cadre qui rend ma conclusion vraie. R65 sur l'espace des issues, R74 sur la date, R75 sur la
+> fenêtre, R80 sur le récit de ma propre erreur.*
+
+**Garde-fou symétrique, pour ne pas basculer dans l'inaction** : avant de s'abstenir, chercher
+explicitement **s'il existe un chemin honnête vers l'action** — condition écrite, qualité de
+l'information, garde-fous — et **écrire qu'on n'en a trouvé aucun**. *S'abstenir faute de preuve
+et s'abstenir sur une preuve qui dit « non » sont deux choses différentes, et seule la seconde
+est une décision.*
