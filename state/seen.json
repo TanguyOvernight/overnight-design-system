@@ -1,7 +1,7 @@
 {
  "_doc": "État persistant de déduplication. vus = liens/ids déjà rencontrés par source. postees = offres envoyées dans Slack. La clé primaire est toujours le lien/id, jamais la date.",
  "maj": "2026-11-27",
- "dernier_brief": 96,
+ "dernier_brief": 97,
  "vus": {
   "jobup": [
    "https://www.jobup.ch/fr/emplois/detail/e0d84c8f-749d-4fc8-bfe4-c2d090384441/",
@@ -5751,7 +5751,11 @@
    "4498848580",
    "4495793471",
    "4496122152",
-   "4488515738"
+   "4488515738",
+   "4498988305",
+   "4498990254",
+   "4495791428",
+   "4496197973"
   ],
   "chuv": [
    "https://recrutement.chuv.ch/vacancy/motion-designer-videaste-au-sein-du-service-de-communication-316433.html"
@@ -5823,7 +5827,9 @@
    "jobscout24:a49f4ab0 Medicalis « Marketing, auteur/autrice » (09.11, ❌ annonce = texte de blog)",
    "talent.com 645908192600065277 : UNIL HEC Alumni (brief 27, fermée) recyclée par agrégateur — ignorée 15.11",
    "ashby:kraken.com/9cdd4c99-0f19-4886-aa13-ca0327cec800",
-   "ashby:kraken.com/e0230515-9bbe-4fbd-a183-9444bcd8c56f"
+   "ashby:kraken.com/e0230515-9bbe-4fbd-a183-9444bcd8c56f",
+   "jobscout24:f2fee45f-1b7a-4bd6-a76e-fe163a6da1db",
+   "jobscout24:33c64f10-a9e3-42dd-b360-76589c3d213f"
   ],
   "ashby": [
    "adaptyv:5a44f0eb",
@@ -7948,7 +7954,16 @@
    "66c92bc9-da0f-4fad-a7f9-d93d38e93802",
    "4c3e2b33-9c7b-42a0-88a0-294ff23e2147",
    "40f2f9c0-b4fa-47a1-8eb7-ed05285da867",
-   "230ec4b2-ea8e-4783-b726-10057ffc2d3a"
+   "230ec4b2-ea8e-4783-b726-10057ffc2d3a",
+   "3deb56d8-8b1c-41ee-b36b-8330efbc9cb0",
+   "79d1f5ac-d087-45bb-861d-85652707d5fa",
+   "2d6b4a0c-2d6e-4015-9d0b-47bb65162ff8",
+   "07a10b43-ae92-4f47-8a98-258d20816038",
+   "dc3f1d67-4af3-41ed-92a2-1e5589bfcdcf",
+   "76bbe2d8-4b06-41f7-a427-b45bf1e4f479",
+   "3380d37b-06fa-4741-b78e-95330d2e3637",
+   "1d1664db-ba86-45ec-bfe7-d735cf68efa1",
+   "169fcada-e5b1-4f4d-b14b-7da7f003c012"
   ]
  },
  "postees": [
@@ -10584,6 +10599,22 @@
    "titre": "Web Designer (CDI, 100%)",
    "entreprise": "Academic Work Switzerland (client non nommé)",
    "lien": ""
+  },
+  {
+   "brief": 97,
+   "date": "2026-12-07",
+   "score": "✅",
+   "titre": "Chef·fe de projet éditorial (100%, hybride)",
+   "entreprise": "BioSanté Éditions SA",
+   "lien": "https://www.jobscout24.ch/fr/job/f2fee45f-1b7a-4bd6-a76e-fe163a6da1db/"
+  },
+  {
+   "brief": 97,
+   "date": "2026-12-07",
+   "score": "👀",
+   "titre": "Employer Branding Specialist (mission 12 mois)",
+   "entreprise": "Randstad pour Nestlé",
+   "lien": "https://www.jobscout24.ch/fr/job/33c64f10-a9e3-42dd-b360-76589c3d213f/"
   }
  ]
 }

@@ -1,6 +1,6 @@
 {
  "_doc": "Source de vérité du job board artifact. Chaque run quotidien : ajouter les NOUVELLES offres publiées au brief, mettre à jour st (ouverte/fermee/incertaine) et jours des suivies, puis python3 state/build_board.py et republier l'artifact (même URL). Champs : d=date publication brief, b=n° brief, s=cible|solide|avoir, st=ouverte|fermee|incertaine, t=titre, c=entreprise, l=lieu, tx=taux, ct=contrat, xp=expérience exigée, u=lien verbatim (null=à retrouver), n=note/accroche, g=GenAI, cl=mention Claude, dl=deadline, suivi=pin re-checké quotidiennement, depuis=date première apparition pour les suivies",
- "maj": "2026-12-06",
+ "maj": "2026-12-07",
  "offres": [
   {
    "d": "2026-10-03",
@@ -7241,6 +7241,76 @@
     "Non vérifiée : page adway.ai bloquée, absente de jobs.ch/jobup"
    ],
    "at": "🔎 cherche « Web Designer CDI Lausanne » sur le site d'Academic Work ou LinkedIn."
+  },
+  {
+   "d": "2026-12-07",
+   "b": 97,
+   "st": "ouverte",
+   "cl": false,
+   "dl": null,
+   "s": "solide",
+   "t": "Chef·fe de projet éditorial (100%, hybride)",
+   "c": "BioSanté Éditions SA",
+   "l": "Lausanne (Grand-Chêne)",
+   "dist": "Lausanne centre",
+   "tx": "100%",
+   "ct": "CDI, début janvier 2027",
+   "xp": "2+ ans",
+   "lg": "FR C2",
+   "g": false,
+   "u": "https://www.jobscout24.ch/fr/job/f2fee45f-1b7a-4bd6-a76e-fe163a6da1db/",
+   "n": "Piloter des publications de A à Z en conciliant exigence éditoriale et contenus marketing ; coordination avec auteurs et experts ; outils collaboratifs, emailing et IA. Candidature avec 2-3 exemples d'écrits.",
+   "fit": {
+    "m": 2,
+    "da": 0,
+    "ia": 1,
+    "pct": 60
+   },
+   "ms": [
+    "Gestion de projet éditorial",
+    "Rédaction marketing",
+    "Notion, emailing, outils IA"
+   ],
+   "inf": [
+    "Français C2 exigé",
+    "2-3 exemples d'écrits à joindre"
+   ],
+   "at": "Télétravail le mardi et le vendredi. Même maison que Vauban et PureSanté."
+  },
+  {
+   "d": "2026-12-07",
+   "b": 97,
+   "st": "ouverte",
+   "cl": false,
+   "dl": null,
+   "s": "avoir",
+   "t": "Employer Branding Specialist (mission 12 mois)",
+   "c": "Randstad pour Nestlé",
+   "l": "Vevey",
+   "dist": "~15 min en train",
+   "tx": "100%",
+   "ct": "Mission temporaire 12 mois",
+   "xp": "expérience en talent attraction",
+   "lg": "EN courant (FR/DE un plus)",
+   "g": false,
+   "u": "https://www.jobscout24.ch/fr/job/33c64f10-a9e3-42dd-b360-76589c3d213f/",
+   "n": "Concevoir et exécuter les campagnes d'attraction des talents de Nestlé en Suisse : contenus visuels, textes et vidéo (Adobe, Canva), parcours candidat et suivi des KPI.",
+   "fit": {
+    "m": 2,
+    "da": 1,
+    "ia": 0,
+    "pct": 50
+   },
+   "ms": [
+    "Marque employeur",
+    "Contenus visuels et vidéo",
+    "Adobe / Canva"
+   ],
+   "inf": [
+    "Mission temporaire via Randstad",
+    "Publiée il y a 2 semaines"
+   ],
+   "at": ""
   }
  ]
 }
