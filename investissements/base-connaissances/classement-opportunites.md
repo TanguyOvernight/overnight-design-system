@@ -3803,3 +3803,39 @@ titre** — *donc R n'a jamais été un motif de vente, seulement une raison dis
 **WPEA 7,11 € · 42 parts = 298,62 €, frais 0 € · 49 jours.** *C'est la seule recommandation de la
 semaine qui n'ait jamais eu besoin d'être corrigée — et elle est restée au rang 1 pendant que je
 révisais trois fois un dossier satellite. Le mètre commun avait raison sans que j'aie à plaider.*
+
+---
+
+# 📅 08/12/2026 — mardi · un TROU, pas un rang *(clôtures du 07/12)*
+
+**Aucun changement de rang.** Le changement du jour n'est pas un classement : **c'est un trou
+dans ce que ce fichier surveille.**
+
+## ☠️ Tesla — 47,1 % de la poche risquée, zéro ligne de thèse
+Tesla **−10,36 %** le 07/12 : **fin des discussions de rapprochement avec SpaceX** *(dépôt SEC)*.
+```
+Tesla    174,86 €   47,1 % de la poche risquée   69 % de son plafond   ← la plus grosse
+Nvidia   127,75 €   34,4 % de la poche risquée   51 % de son plafond
+```
+**Ce fichier suit les candidates à l'achat et les déclencheurs. Il ne suit pas les lignes
+détenues qui ne déclenchent rien.** *Je l'ai écrit le 05/12 à propos de MSFT, en concluant « à
+instruire » — et je n'ai rien instruit. Trois jours plus tard le trou se referme sur la plus
+grosse ligne du portefeuille.*
+
+> 🔑 **Le défaut structurel, nommé** : **mon attention va là où j'ai écrit un critère, donc là où
+> j'ai déjà un récit.** Une position peut se dégrader pendant des semaines **sans jamais croiser
+> une ligne de ce fichier**, et c'est exactement ce qui s'est produit : cinq semaines de règles
+> sur la gouvernance de Nvidia *(R76 à R80)*, pas une phrase sur Tesla.
+>
+> *Et le contrôle que je me dois : je ne vends pas Tesla aujourd'hui. Agir sur la nouvelle du
+> jour serait m'autoriser sur Tesla ce que je m'interdis sur Nvidia depuis cinq jours — et la
+> seule différence serait que Tesla m'embarrasse.*
+
+**Engagement daté : thèse Tesla + condition de sortie livrées le dimanche 13/12** *(Prépa)*.
+**Réclamable.**
+
+## 🧱 Correctif de structure à instruire avec la thèse
+Ce classement a besoin d'une **section « lignes détenues »** où chaque position porte une thèse
+et une condition de sortie, **même quand elle ne déclenche rien** — faute de quoi le fichier
+n'enregistre que les idées d'achat. *À arbitrer le 13/12 avec la thèse Tesla, pas avant : une
+réforme de structure décidée le jour où elle m'aurait été utile est une réforme de confort.*

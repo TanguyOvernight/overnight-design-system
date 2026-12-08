@@ -1,7 +1,7 @@
 poche,ligne,ticker,valeur_eur,pv_eur,categorie,note
-PEA Fortuneo,iShares MSCI World Swap PEA,WPEA,497.70,+1.96,Cœur,70 parts · PRU 7.082 € · 7.11 € le 04/12
-eToro,Vanguard Total Stock Market,VTI,285.60,+62.37,Cœur,
-eToro,iShares Core MSCI World,SWDA,232.05,+59.32,Cœur,destination du produit si l'allegement Nvidia est execute
-eToro,Nvidia,NVDA,135.59,+1.65,Risqué,PROPOSITION DU 05/12 RETIREE le 07/12 — faiblesses de GOUVERNANCE (ton au sommet, relations non declarees), aucun retraitement : la condition du 30/11 exigeait de sortir du cadre « divulgation » · condition maintenue armee, mercredi 09/12 tranche
-eToro,Tesla,TSLA,195.19,+16.60,Risqué,
-eToro,Microsoft,MSFT.RTH,67.33,+11.08,Risqué,-8.69 % sur la semaine : pire ligne du portefeuille
+PEA Fortuneo,iShares MSCI World Swap PEA,WPEA,490.00,-5.74,Cœur,70 parts · PRU 7.082 € · REPASSEE EN PERTE le 07/12 (7.00 €, plus bas depuis le 30/11)
+eToro,Vanguard Total Stock Market,VTI,282.39,+59.16,Cœur,
+eToro,iShares Core MSCI World,SWDA,229.59,+56.86,Cœur,
+eToro,Nvidia,NVDA,127.75,-6.19,Risqué,EN PERTE · proposition de vente RETIREE le 07/12 (faiblesses de gouvernance et non comptables) · le retrait a deja coute 3.88 EUR sur la moitie · 10-Q attendu le 09/12
+eToro,Tesla,TSLA,174.86,-3.73,Risqué,EN PERTE · -10.36 % le 07/12 : fin des discussions de rapprochement avec SpaceX (depot SEC) · 47.1 % de la poche risquee et 69 % de son plafond : PLUS GROSSE LIGNE RISQUEE, AUCUNE THESE ECRITE — a livrer le 13/12
+eToro,Microsoft,MSFT.RTH,68.57,+12.32,Risqué,+1.90 % le 07/12

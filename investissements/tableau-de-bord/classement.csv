@@ -1,9 +1,10 @@
 rang,candidat,cours,devise,seuil,statut
-1,Cœur World (WPEA),7.11,€,,ACHAT — 42 parts = 298.62 € (ordre gratuit de décembre) · R 28.17 % → 23.25 % · 49 jours sans ordre
-2,STMicroelectronics,39.80,€,42 (SUSPENDU),SUSPENDU — plus haut a 41.23 le 03/12 puis retour a 39.80 : le seuil n'a jamais ete franchi · vendredi-a-vendredi +7.13 % contre ASML +3.09 %
-3,Eli Lilly,1424.07,$,PER 33,DORMANTE — +2.38 % le 04/12, seule hausse de la seance
+1,Cœur World (WPEA),7.00,€,,ACHAT — 43 parts = 301.00 € (ordre gratuit de décembre) · R 27.03 % → 22.17 % · 50 jours sans ordre · plus bas depuis le 30/11
+2,STMicroelectronics,37.85,€,42 (SUSPENDU),SUSPENDU — -4.90 % le 07/12, de nouveau 9.88 % sous le seuil · le seuil de 42 n'a jamais ete franchi
+3,Eli Lilly,1428.54,$,PER 33,DORMANTE — PER 46.37, il manque -28.8 % pour atteindre le seuil
 4,Magnum Ice Cream,,€,,Dormant
-radar,Vallourec,15.67,€,,RADAR — 15 séances sans aucun fait publié depuis le T3 du 20/11
-non instruite,Sanofi,,€,,NON INSTRUITE — T1 n'est pas un verdict
+radar,Vallourec,15.61,€,,RADAR — 16 séances sans aucun fait publié depuis le T3 du 20/11
+non instruite,Sanofi,99.02,€,,NON INSTRUITE — T1 n'est pas un verdict
 tuée,ICAPE Holding,,€,,TUÉE le 13/11
-decision retiree,Nvidia (ligne detenue),138.81,$,,PROPOSITION DU 05/12 RETIREE le 07/12 — faiblesses de gouvernance et non comptables, aucun retraitement : la condition du 30/11 exigeait de sortir du cadre « divulgation » et c'est ce cadre qui a echoue · condition maintenue armee, mercredi 09/12 tranche
+decision retiree,Nvidia (ligne detenue),130.87,$,,PROPOSITION RETIREE le 07/12 · condition maintenue armee · 10-Q attendu le 09/12 (butee de C073)
+these manquante,Tesla (ligne detenue),368.12,$,,TROU IDENTIFIE le 08/12 — 47.1 % de la poche risquee, 69 % de son plafond, AUCUNE THESE NI CONDITION ECRITE · fin des discussions SpaceX le 07/12 (-10.36 %) · these engagee pour le 13/12

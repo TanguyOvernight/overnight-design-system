@@ -2906,3 +2906,16 @@ trancherait. Déclencheur secondaire : une guidance annuelle 2027 explicite.
   violations du contrôle des exportations — *toujours pas une décision de l'autorité qui délivre
   les licences, donc toujours NON déclenchée, mais le périmètre s'en rapproche par l'intérieur.*
 - **31/12/2026** : butées de C056, C061 *(−6,87 %)* et C069 *(Huang DG)*.
+
+## 08/12/2026 — mise à jour
+- 🔴 **DEMAIN 09/12 : dépôt du 10-Q de Nvidia — butée de C073 (P = 55 %).** *Premier appel que je
+  relirai le jour même de sa butée : c'est aussi le test de ma dette de méthode.*
+- ☠️ **Tesla : TROU IDENTIFIÉ.** −10,36 % le 07/12 sur la **fin des discussions de rapprochement
+  avec SpaceX** *(dépôt SEC)*. **47,1 % de la poche risquée, 69 % de son plafond : plus grosse
+  ligne risquée, aucune thèse ni condition écrite.** **Thèse engagée pour le 13/12.**
+- **Nvidia** : 130,87 $, **−13,1 % en deux séances**. Proposition retirée le 07/12, **condition
+  maintenue armée**. *Le retrait a déjà coûté 3,88 € sur la moitié concernée — présenté le 08/12.*
+- **C061** : il ne faut plus que **−5,91 %** *(contre −6,87 % le 04/12)*. Probabilité inchangée.
+- **STM** : 37,85 €, de nouveau **9,88 % sous le seuil**. Déclencheur SUSPENDU.
+- **Vallourec** : **16 séances** sans fait publié. 15,61 €.
+- **31/12** : butées de C056, C061, C069.
