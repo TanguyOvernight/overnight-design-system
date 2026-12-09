@@ -1,6 +1,6 @@
 {
  "_doc": "Suivi des meilleures offres en cours : 🎯 passées + ✅ likées + ✉️, tant que non déclinées ni envoyées. Re-check à CHAQUE run, MÉTHODE STRICTE (règle 04.09) : GET avec suivi de redirections — en ligne seulement si l'URL FINALE contient l'identifiant ET contenu d'offre présent ; 301 vers catégorie = fermée ; 404/410 = fermée. GRANDE PURGE exécutée le 04.09 (egress ouvert) : 10 retirées sur 13, bilan au brief n°8bis et au journal.",
- "maj": "2026-12-03",
+ "maj": "2026-12-09",
  "fermees_recemment": [
   "QoQa Content Manager Brico & Jardin (📌 11.09→24.09) : 410 Gone sur le lien canonique jobup au GET du 24.09 — retirée après 13 j ; QoQa a publié un Social Media Manager 60% le même jour (réorganisation équipe contenu)",
   "CHUV Motion designer-vidéaste (📌 28.08→08.09) : page « Annonce fermée » au GET du 08.09 — retirée ; 1 mois en ligne au total",
@@ -386,6 +386,28 @@
    "premiere_apparition": "2026-12-04",
    "dernier_check": "2026-12-04",
    "statut": "en ligne (API guest 200 ✔ 04.12)"
+  },
+  {
+   "id": "biosante-cpe",
+   "titre": "Chef·fe de projet éditorial (100%, hybride)",
+   "entreprise": "BioSanté Éditions SA",
+   "lieu": "Lausanne",
+   "score": "✅",
+   "lien": "https://www.jobscout24.ch/fr/job/f2fee45f-1b7a-4bd6-a76e-fe163a6da1db/",
+   "premiere_apparition": "2026-12-07",
+   "dernier_check": "2026-12-09",
+   "statut": "en ligne (API jobup 200, fin de publication 04.01.2027)"
+  },
+  {
+   "id": "cche-editorial",
+   "titre": "Coordinateur·rice communication éditoriale (80-100%)",
+   "entreprise": "CCHE",
+   "lieu": "Lausanne",
+   "score": "✅",
+   "lien": "https://ch.talent.com/view?id=645907223322761536&utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
+   "premiere_apparition": "2026-12-05",
+   "dernier_check": "2026-12-09",
+   "statut": "en ligne (talent.com 200, non expirée) — vérif manuelle, hors recheck.py"
   }
  ]
 }

@@ -1,6 +1,6 @@
 {
  "_doc": "Source de vérité du job board artifact. Chaque run quotidien : ajouter les NOUVELLES offres publiées au brief, mettre à jour st (ouverte/fermee/incertaine) et jours des suivies, puis python3 state/build_board.py et republier l'artifact (même URL). Champs : d=date publication brief, b=n° brief, s=cible|solide|avoir, st=ouverte|fermee|incertaine, t=titre, c=entreprise, l=lieu, tx=taux, ct=contrat, xp=expérience exigée, u=lien verbatim (null=à retrouver), n=note/accroche, g=GenAI, cl=mention Claude, dl=deadline, suivi=pin re-checké quotidiennement, depuis=date première apparition pour les suivies",
- "maj": "2026-12-08",
+ "maj": "2026-12-09",
  "offres": [
   {
    "d": "2026-10-03",
@@ -7311,6 +7311,110 @@
     "Publiée il y a 2 semaines"
    ],
    "at": ""
+  },
+  {
+   "d": "2026-12-09",
+   "b": 99,
+   "st": "ouverte",
+   "cl": false,
+   "dl": null,
+   "s": "solide",
+   "t": "Sr. Copywriter — Kraken Pro",
+   "c": "Jobgether pour Kraken",
+   "l": "Remote Suisse",
+   "dist": "Remote",
+   "tx": "100%",
+   "ct": "n.p.",
+   "xp": "4+ ans",
+   "lg": "EN",
+   "g": true,
+   "u": "https://ch.linkedin.com/jobs/view/sr-copywriter-kraken-pro-at-jobgether-4499075601",
+   "n": "Façonner la voix et la direction créative des contenus de Kraken Pro pour une audience de traders : copy vidéo, social, publicité ; outils d'IA pour l'idéation, la rédaction et l'adaptation des contenus.",
+   "fit": {
+    "m": 2,
+    "da": 1,
+    "ia": 2,
+    "pct": 63
+   },
+   "ms": [
+    "Copywriting multi-format",
+    "Outils IA de rédaction",
+    "Direction créative"
+   ],
+   "inf": [
+    "Univers trading/crypto",
+    "4 ans minimum"
+   ],
+   "at": "Même équipe Kraken que les offres déjà épinglées."
+  },
+  {
+   "d": "2026-12-09",
+   "b": 99,
+   "st": "ouverte",
+   "cl": false,
+   "dl": null,
+   "s": "solide",
+   "t": "Content & Partnerships Lead (gaming)",
+   "c": "Jobgether (client gaming non nommé)",
+   "l": "Remote Suisse",
+   "dist": "Remote",
+   "tx": "100%",
+   "ct": "n.p.",
+   "xp": "non chiffrée",
+   "lg": "EN",
+   "g": false,
+   "u": "https://ch.linkedin.com/jobs/view/content-partnerships-lead-at-jobgether-4498687463",
+   "n": "Piloter le calendrier de contenus social et la production (créateurs, monteurs, designers, partenaires) et développer des partenariats créateurs, esports et marques dans le jeu vidéo.",
+   "fit": {
+    "m": 2,
+    "da": 2,
+    "ia": 0,
+    "pct": 58
+   },
+   "ms": [
+    "Production de contenus",
+    "Partenariats créateurs",
+    "Culture gaming"
+   ],
+   "inf": [
+    "Part de partenariats et d'événements esports"
+   ],
+   "at": "Ton expérience studio 3D gaming (Overnight Entertainment) peut parler."
+  },
+  {
+   "d": "2026-12-09",
+   "b": 99,
+   "st": "ouverte",
+   "cl": false,
+   "dl": null,
+   "s": "avoir",
+   "t": "Global Content Lead",
+   "c": "Nestlé",
+   "l": "Vevey",
+   "dist": "~15 min en train",
+   "tx": "100%",
+   "ct": "CDI, hybride",
+   "xp": "leadership confirmé (niveau Executive)",
+   "lg": "EN",
+   "g": true,
+   "u": "https://ch.linkedin.com/jobs/view/global-content-lead-at-nestl%C3%A9-4500034380",
+   "n": "Élever la qualité et l'efficacité des contenus des grandes marques mondiales : écosystème d'agences et de studios, standards de contenu, planification annuelle, données de performance ; promouvoir les outils de contenu modernes, IA comprise.",
+   "fit": {
+    "m": 3,
+    "da": 2,
+    "ia": 2,
+    "pct": 58
+   },
+   "ms": [
+    "Stratégie et production de contenu",
+    "Gestion d'agences",
+    "IA appliquée au contenu"
+   ],
+   "inf": [
+    "Poste de direction (Executive)",
+    "Vevey, hors corridor"
+   ],
+   "at": "Le poste demande de « champion » les outils IA de contenu."
   }
  ]
 }
