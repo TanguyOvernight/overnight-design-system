@@ -2919,3 +2919,17 @@ trancherait. Déclencheur secondaire : une guidance annuelle 2027 explicite.
 - **STM** : 37,85 €, de nouveau **9,88 % sous le seuil**. Déclencheur SUSPENDU.
 - **Vallourec** : **16 séances** sans fait publié. 15,61 €.
 - **31/12** : butées de C056, C061, C069.
+
+## 09/12/2026 — mise à jour
+- ⏳ **C073 NON RÉSOLU** : butée le 09/12 à 23 h 59 ET, non échue au moment du brief. *Aucune
+  trace du dépôt du 10-Q trouvée, mais l'absence de trace à 2 h du matin n'est pas un fait.*
+  **Résolution demain matin.** *(`sec.gov` hors réseau : je n'interroge pas EDGAR directement.)*
+- 🚫 **Thales ÉLIMINÉE sur T7** : 1 action = 262,20 € = **104 % du plafond de ligne**. Deuxième
+  terrain dont le problème est l'enveloppe et non le flair, après les émergents.
+- **Vallourec** : **17ᵉ séance** sans fait publié depuis le T3 du 20/11.
+- **STM** : 37,28 €, **11,24 % sous le seuil**, quatre séances de baisse depuis le plus haut du
+  03/12 à 41,23 €. Déclencheur SUSPENDU.
+- **C061** : il faut **−6,35 %** *(contre −5,91 % hier)* — l'indice s'éloigne après s'être
+  rapproché. Probabilité inchangée.
+- **Dimanche 13/12** : **thèse Tesla + condition de sortie**, engagement daté.
+- **31/12** : butées de C056, C061, C069.

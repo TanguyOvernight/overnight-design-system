@@ -3839,3 +3839,37 @@ Ce classement a besoin d'une **section « lignes détenues »** où chaque posit
 et une condition de sortie, **même quand elle ne déclenche rien** — faute de quoi le fichier
 n'enregistre que les idées d'achat. *À arbitrer le 13/12 avec la thèse Tesla, pas avant : une
 réforme de structure décidée le jour où elle m'aurait été utile est une réforme de confort.*
+
+---
+
+# 📅 09/12/2026 — mercredi · Thales ÉLIMINÉE sur l'enveloppe, pas sur la thèse *(clôtures du 08/12)*
+
+**Aucun changement de rang.** Une sortie de liste par une porte peu utilisée : **l'acheteabilité.**
+
+## 🚫 Thales — éliminée sur T7, et c'est un fait de structure
+**262,20 €, +6,3 % en cinq séances.** Le secteur de la défense travaille.
+```
+1 action Thales       262,20 €
+plafond de ligne L    251,36 €   →  104 % du plafond  ← une seule action le viole
+budget mensuel       ~300,57 €   →   87 % du budget
+```
+**ÉLIMINÉE sur T7 ACHETABILITÉ**, exactement comme ASML.
+
+> 🔑 **Ce n'est pas un échec de chasse : c'est l'enveloppe qui parle, pas le flair.** *Et c'est
+> le **deuxième terrain** dont le problème est structurel et non conjoncturel — après les
+> émergents (non-éligibilité PEA de l'action émergente). **La défense française n'est pas
+> accessible à l'action unitaire avant plusieurs milliers d'euros**, et l'écrire ici évite de la
+> redécouvrir chaque mercredi.*
+>
+> *À verser au dossier ouvert le 29/11 sur la rotation des terrains : trois des sept créneaux
+> hebdomadaires butent sur l'enveloppe ou la taille plutôt que sur l'absence d'idées. Le
+> problème n'est pas que je chasse mal, c'est que je chasse là où ce portefeuille ne peut pas
+> acheter.*
+
+## ⏳ Et ce que le classement NE fait pas aujourd'hui
+**C073 n'est pas résolu** : la butée court jusqu'à 23 h 59 heure de New York. *Un dépôt déjà
+effectué serait irréversible et résoluble VRAI ; une absence constatée à 2 h du matin n'est rien.*
+**R74 appliquée au prix de ne rien avoir à raconter.**
+
+**Vallourec** : **17ᵉ séance** sans fait publié. La question au radar reste entière, ce qui est
+elle-même l'information.

@@ -642,3 +642,22 @@ six comptes rendus de presse, qui se contredisaient sur ce que le témoin avait 
 
 **Rappel de l'état du canal** : `abcbourse.com` ne résout plus depuis le 21/11 ;
 `live.euronext.com/en/markets/paris/company-news` reste ma seule source primaire sur Paris.
+
+## 09/12/2026 — décomposer cours / change, à faire systématiquement
+Quatre lignes sur six cotent en devise *(VTI, NVDA, TSLA, MSFT en USD ; SWDA en GBX)*, et **je
+n'avais jamais isolé l'effet de change en six semaines de briefs.** Sur la séance du 08/12,
+l'euro prend **0,46 %** :
+```
+VTI    +0,01 €  =  +1,32 de cours  −1,31 de change   ← parait plat, ne l'est pas
+MSFT   +2,41 €  =  +2,74 de cours  −0,33 de change
+TSLA   −2,42 €  =  −1,62 de cours  −0,80 de change
+NVDA   −1,57 €  =  −0,99 de cours  −0,58 de change
+```
+> 🔑 **Une ligne plate en euros n'est pas un marché plat.** Sur une séance calme, le change
+> explique l'essentiel du mouvement — et un brief qui ne le sépare pas raconte un marché
+> immobile là où le marché a bougé. **Règle pratique : décomposer dès que la variation de change
+> dépasse ~0,3 % sur la séance.**
+
+**Recette** : `valeur = quantité × cours ÷ FX`. Effet de cours = `q × (cours_j − cours_j-1) ÷
+FX_j-1` ; effet de change = le reste. *Et rappel du décalage : les séries de change cotent le
+week-end, les actions non — on prend le dernier change **antérieur ou égal** à la séance.*
