@@ -1,6 +1,6 @@
 {
  "_doc": "Source de vérité du job board artifact. Chaque run quotidien : ajouter les NOUVELLES offres publiées au brief, mettre à jour st (ouverte/fermee/incertaine) et jours des suivies, puis python3 state/build_board.py et republier l'artifact (même URL). Champs : d=date publication brief, b=n° brief, s=cible|solide|avoir, st=ouverte|fermee|incertaine, t=titre, c=entreprise, l=lieu, tx=taux, ct=contrat, xp=expérience exigée, u=lien verbatim (null=à retrouver), n=note/accroche, g=GenAI, cl=mention Claude, dl=deadline, suivi=pin re-checké quotidiennement, depuis=date première apparition pour les suivies",
- "maj": "2026-12-09",
+ "maj": "2026-12-10",
  "offres": [
   {
    "d": "2026-10-03",
@@ -7415,6 +7415,40 @@
     "Vevey, hors corridor"
    ],
    "at": "Le poste demande de « champion » les outils IA de contenu."
+  },
+  {
+   "d": "2026-12-10",
+   "b": 100,
+   "st": "ouverte",
+   "cl": false,
+   "dl": null,
+   "s": "avoir",
+   "t": "Rédacteur·rice – Chargé·e de communication",
+   "c": "Institut et Haute École de la Santé La Source",
+   "l": "Lausanne",
+   "dist": "Lausanne",
+   "tx": "n.c.",
+   "ct": "n.c.",
+   "xp": "solide expérience en rédaction",
+   "lg": "FR",
+   "g": false,
+   "u": "",
+   "n": "Élaborer et mettre en œuvre la stratégie de communication de l'institution (recherche et innovation en santé) et assurer la rédaction du Journal La Source ; rendre l'information scientifique accessible au grand public.",
+   "fit": {
+    "m": 2,
+    "da": 0,
+    "ia": 0,
+    "pct": 52
+   },
+   "ms": [
+    "Rédaction",
+    "Stratégie de communication",
+    "Vulgarisation"
+   ],
+   "inf": [
+    "Non vérifiée : site de La Source et bebee bloqués ; date et taux inconnus"
+   ],
+   "at": "🔎 cherche « Rédactrice Chargée de communication » sur le site emplois de La Source (ecolelasource.ch)."
   }
  ]
 }

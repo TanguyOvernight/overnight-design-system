@@ -30,6 +30,9 @@ for it in items:
         except Exception as e:
             closed=getattr(e,'code',None) in (404,410)
     else:
-        closed=bool(re.search(r'no longer accepting|n.est plus disponible|plus accepter|expired',b,re.I))
+        if 'talent.com' in u:  # 10.12 : page talent.com contient 'system_date_expired' vide -> lire la valeur
+            mx=re.search(r'system_date_expired\\?":\\?"([^"\\]*)',b); closed=bool(mx and mx.group(1))
+        else:
+            closed=bool(re.search(r'no longer accepting|n.est plus disponible|plus accepter|expired',b,re.I))
     print(f"{it['id']:16} {c} idok={idok} closed={closed} | {t}")
     time.sleep(2)

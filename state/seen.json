@@ -1,7 +1,7 @@
 {
  "_doc": "État persistant de déduplication. vus = liens/ids déjà rencontrés par source. postees = offres envoyées dans Slack. La clé primaire est toujours le lien/id, jamais la date.",
  "maj": "2026-11-27",
- "dernier_brief": 99,
+ "dernier_brief": 100,
  "vus": {
   "jobup": [
    "https://www.jobup.ch/fr/emplois/detail/e0d84c8f-749d-4fc8-bfe4-c2d090384441/",
@@ -1625,7 +1625,9 @@
    "1f9e232f-470e-4805-8077-b9c55e685106",
    "32bcaa7d-46c2-4c7e-be1e-a3d40816c5b2",
    "24d843f3-c686-4065-999d-c03dcfea9d2f",
-   "8430a720-2583-4111-8b75-4f921cc80410"
+   "8430a720-2583-4111-8b75-4f921cc80410",
+   "344d5063-26b8-4158-85db-8ec6073f61f4",
+   "37217d37-392c-4eda-837e-c5fa8b1a8dcd"
   ],
   "ats_employeurs": [
    "https://recrutement.eben-hezer.ch/jobs/7602918-responsable-communication-et-recherche-de-fonds",
@@ -5889,7 +5891,32 @@
    "4499062685",
    "4499076058",
    "4500227810",
-   "4499819993"
+   "4499819993",
+   "4497994998",
+   "4500415924",
+   "4500468655",
+   "4499600004",
+   "4500440414",
+   "4500292469",
+   "4499610110",
+   "4500490177",
+   "4499372200",
+   "4497471402",
+   "4499372327",
+   "4499840000",
+   "4500404940",
+   "4497929445",
+   "4499639713",
+   "4499633082",
+   "4500404200",
+   "4500281279",
+   "4497986989",
+   "4500655498",
+   "4500264011",
+   "4500261927",
+   "4500261593",
+   "4499356941",
+   "4500275397"
   ],
   "chuv": [
    "https://recrutement.chuv.ch/vacancy/motion-designer-videaste-au-sein-du-service-de-communication-316433.html"
@@ -5942,7 +5969,9 @@
    "Communications and Branding Consultancy | Nonviolent Peaceforce",
    "CDI : Web Designer ! H/F - 100% | Academic Work Switzerland",
    "Graphiste - Webmaster | Université de Lausanne",
-   "ZIP.ch | Digital Marketing Consultant (H/F) Suisse romande | ZIP.ch SA"
+   "ZIP.ch | Digital Marketing Consultant (H/F) Suisse romande | ZIP.ch SA",
+   "Rédactrice·eur – Chargé·e de communication | Institut et Haute Ecole de la Santé La Source",
+   "Copywriter Marketing Financier - Campagnes à Fort Impact | Jobup"
   ],
   "lever": [
    "3d1597a7-4535-4f22-8554-9a4a5df242b9",
@@ -6075,7 +6104,13 @@
    "32ebb77be0c65b17",
    "a5f0ed39bc0b5514",
    "248a68b7725776bf",
-   "6939e1c4a397f421"
+   "6939e1c4a397f421",
+   "383829e58277c60c",
+   "1b8e6a7f0f3195a6",
+   "564c7e65accc026d",
+   "7f465679dbebf3c9",
+   "6a48321d374ecfcf",
+   "a7919bdc023b1f18"
   ],
   "jobroom": [
    "6ce0fade-e7cd-41e3-9327-208a9b3f763d",
@@ -8138,7 +8173,29 @@
    "353e2307-346e-43d8-bba7-09839752dfe4",
    "b7d0017c-cc83-4fb7-884d-db5076b9770c",
    "4d823d95-cd04-493b-bba2-359c08b8d43f",
-   "e18866a4-b4a6-46af-8427-09db1e8fbde8"
+   "e18866a4-b4a6-46af-8427-09db1e8fbde8",
+   "80a23f9b-d241-4d2a-9afe-8aac303defdf",
+   "6c5cd888-f201-4272-8cda-3bc77d9c3896",
+   "bbeb13a6-86f6-4f6c-895c-2671470919c9",
+   "a4d29257-c511-4569-af6e-7a1dff12e315",
+   "07a3c210-0244-4944-a9f7-f0a7a302ee10",
+   "13b6394d-21ac-4eb9-aa72-b14b666193e4",
+   "06608808-2b7c-4739-a627-41f57d7a1a59",
+   "a0979b04-ebed-4d37-ab5e-b01a6e7270cf",
+   "8adb5c3d-c2c6-4506-be23-a2173ca2723e",
+   "5f3325ad-0775-4a2b-8a09-692f65c5d35a",
+   "bf0680d0-69e3-4425-bd50-c3f520951914",
+   "c03ac977-39aa-4825-a56a-de5a018512bb",
+   "5804878a-0585-48f7-a257-a2b6c3f9e7cc",
+   "6f6fdf73-cc8c-4bdb-a1b7-a1feeced5bef",
+   "8cb46f3f-c3b9-4b6c-95cb-d3869f47b247",
+   "5c35171f-83de-43f4-9a12-a401bc78f45f",
+   "10163ad1-3b97-4c4b-aaa0-f441d5608ea9",
+   "bd724e67-20b6-4d9d-8121-399fce7a59b3",
+   "391ea025-dce3-4ecf-83b3-f982b28e3623",
+   "ac04fe5e-5eb2-4950-b22e-d201a4b6d9a7",
+   "38f67a24-7edf-4e62-823d-b4cbab7684e4",
+   "3a269f2f-fa65-449f-ac7d-bceb47e9d6d4"
   ]
  },
  "postees": [
@@ -10814,6 +10871,14 @@
    "titre": "Global Content Lead",
    "entreprise": "Nestlé",
    "lien": "https://ch.linkedin.com/jobs/view/global-content-lead-at-nestl%C3%A9-4500034380"
+  },
+  {
+   "brief": 100,
+   "date": "2026-12-10",
+   "score": "👀",
+   "titre": "Rédacteur·rice – Chargé·e de communication",
+   "entreprise": "Institut et Haute École de la Santé La Source",
+   "lien": ""
   }
  ]
 }
