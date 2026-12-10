@@ -1,7 +1,7 @@
 poche,ligne,ticker,valeur_eur,pv_eur,categorie,note
-PEA Fortuneo,iShares MSCI World Swap PEA,WPEA,489.30,-6.44,Cœur,70 parts · PRU 7.082 € · en perte depuis le 07/12
-eToro,Vanguard Total Stock Market,VTI,282.40,+59.17,Cœur,quasi plat en euros mais +1.32 EUR de cours et -1.31 EUR de change : un marche americain en hausse mange par l'euro
-eToro,iShares Core MSCI World,SWDA,228.34,+55.61,Cœur,
-eToro,Nvidia,NVDA,126.18,-7.76,Risqué,EN PERTE · proposition retiree le 07/12, condition maintenue armee · 10-Q attendu au plus tard le 09/12 (C073 NON resolu : butee non echue)
-eToro,Tesla,TSLA,172.44,-6.15,Risqué,EN PERTE · 46.7 % de la poche risquee et 69 % de son plafond : PLUS GROSSE LIGNE RISQUEE, AUCUNE THESE ECRITE — a livrer le 13/12
-eToro,Microsoft,MSFT.RTH,70.98,+14.73,Risqué,+3.99 % le 08/12 : a tout recupere · pire ligne de la semaine du 05/12, meilleure quatre seances plus tard
+PEA Fortuneo,iShares MSCI World Swap PEA,WPEA,492.10,-3.64,Cœur,70 parts · PRU 7.082 € · en perte
+eToro,Vanguard Total Stock Market,VTI,282.73,+59.50,Cœur,
+eToro,iShares Core MSCI World,SWDA,229.50,+56.77,Cœur,DESTINATION du produit si l'allegement Nvidia est execute
+eToro,Nvidia,NVDA,129.13,-4.81,Risqué,PROPOSITION DU 10/12 — ceder la moitie (0.5282 part, 64.56 EUR) · le 10-Q depose le 09/12 declare des enquetes SEC + DOJ + ministere du COMMERCE (autorite des licences d'exportation) et que la societe NE PEUT PAS estimer la perte · condition du 18/11 DECLENCHEE (celle du 30/11 ne l'est toujours pas : aucun retraitement)
+eToro,Tesla,TSLA,165.12,-13.47,Risqué,PIRE LIGNE · -4.30 % le 09/12 · 45.6 % de la poche risquee et 66 % de son plafond · passerait a 55.4 % si l'allegement Nvidia est execute · AUCUNE THESE ECRITE, a livrer le 13/12
+eToro,Microsoft,MSFT.RTH,68.19,+11.94,Risqué,-3.98 % le 09/12

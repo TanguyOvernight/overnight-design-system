@@ -1,11 +1,11 @@
 rang,candidat,cours,devise,seuil,statut
-1,Cœur World (WPEA),6.99,€,,ACHAT — 43 parts = 300.57 € (ordre gratuit de décembre) · R 26.99 % → 22.13 % · 51 jours sans ordre
-2,STMicroelectronics,37.28,€,42 (SUSPENDU),SUSPENDU — 11.24 % sous le seuil · quatre seances de baisse depuis le plus haut du 03/12 a 41.23
-3,Eli Lilly,1424.10,$,PER 33,DORMANTE — PER 46.37
+1,Cœur World (WPEA),7.03,€,,ACHAT — 43 parts = 302.29 € (ordre gratuit de décembre) · R 26.52 % → 21.72 % · 52 jours sans ordre
+2,STMicroelectronics,37.82,€,42 (SUSPENDU),SUSPENDU — 9.95 % sous le seuil, aucun fait emetteur date
+3,Eli Lilly,1407.69,$,PER 33,DORMANTE — PER 46.37
 4,Magnum Ice Cream,,€,,Dormant
-radar,Vallourec,15.66,€,,RADAR — 17 séances sans aucun fait publié depuis le T3 du 20/11
+radar,Vallourec,16.15,€,,RADAR — +3.13 % le 09/12 et +11.0 % depuis le point bas, mais 19e séance sans aucun fait publié : du flux, pas de l'information
 non instruite,Sanofi,,€,,NON INSTRUITE — T1 n'est pas un verdict
-eliminee T7,Thales,262.20,€,,ELIMINEE le 09/12 sur ACHETABILITE — 1 action = 262.20 € soit 104 % du plafond de ligne (251.36 €) et 87 % du budget mensuel · +6.3 % en cinq seances, inaccessible a l'action unitaire
+eliminee T7,Thales,,€,,ELIMINEE le 09/12 sur ACHETABILITE — 1 action = 104 % du plafond de ligne
 tuée,ICAPE Holding,,€,,TUÉE le 13/11
-decision retiree,Nvidia (ligne detenue),129.86,$,,PROPOSITION RETIREE le 07/12 · condition armee · C073 NON resolu le 09/12 : butee a 23h59 ET non echue
-these manquante,Tesla (ligne detenue),364.70,$,,TROU — 46.7 % de la poche risquee, 69 % de son plafond, AUCUNE THESE ECRITE · these engagee pour le 13/12
+proposition,Nvidia (ligne detenue),132.82,$,,PROPOSITION DU 10/12 — ceder la moitie (64.56 €) · condition du 18/11 DECLENCHEE par l'enquete du ministere du Commerce declaree au 10-Q · produit vers SWDA
+these manquante,Tesla (ligne detenue),349.02,$,,PIRE LIGNE · 45.6 % de la poche risquee (55.4 % apres l'allegement Nvidia) · AUCUNE THESE ECRITE · these engagee pour le 13/12

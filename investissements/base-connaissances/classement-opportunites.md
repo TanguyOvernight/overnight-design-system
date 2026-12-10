@@ -3873,3 +3873,49 @@ effectué serait irréversible et résoluble VRAI ; une absence constatée à 2 
 
 **Vallourec** : **17ᵉ séance** sans fait publié. La question au radar reste entière, ce qui est
 elle-même l'information.
+
+---
+
+# 📅 10/12/2026 — jeudi · la proposition revient par l'AUTRE condition *(clôtures du 09/12)*
+
+**Aucun changement de rang.** Le mouvement du jour est une **décision**, et elle vient d'une
+condition différente de celle que j'ai retirée lundi.
+
+## 🔔 Nvidia — céder la moitié, 0,528 part, 64,57 €
+Le **10-Q déposé le 09/12** déclare des enquêtes de la **SEC**, du **DOJ** et du **ministère du
+COMMERCE**, plus une troisième défaillance de contrôle *(absence de remontée des signalements de
+la ligne d'alerte)*, et cette phrase : *« nous ne pouvons pas estimer une perte raisonnablement
+possible ni une fourchette »*.
+
+```
+30/11 (COMPTES)   retraitement · exercices antérieurs · auditeur
+   → PAS déclenchée. Le dépôt le confirme : aucun retraitement.
+     Ce que j'ai écrit le 07/12 tient mot pour mot.
+18/11 (SOCIÉTÉ)   licences menacées · données clients · sanction chiffrée
+   → DÉCLENCHÉE. Le ministère du Commerce DÉLIVRE les licences d'exportation ;
+     qu'il enquête sur des violations met ces licences en question.
+```
+> ⚖️ **Ce n'est pas un revirement : c'est l'autre condition, maintenue armée explicitement.**
+> *Lundi : une revue interne par les avocats du conseil. Aujourd'hui : l'agence de licences.
+> **Nommer laquelle se déclenche est ce qui m'empêche de me contredire sans le voir** — exactement
+> la fonction que R76 assignait à la coexistence des conditions.*
+
+**L'argument décisif est le leur** : la société ne peut pas borner la perte. *Si l'émetteur ne
+dimensionne pas sa queue de risque, moi non plus.*
+
+**Produit → SWDA** *(cœur)*. **Pas STM.** Mur étanche.
+**Coût des hésitations : −2,91 €** depuis le 05/12 ; *le retrait du 07/12 a rapporté +0,95 € — la
+partie chère fut la première proposition, bâtie sur un titre de presse (R79, chiffrée).*
+
+## ⚠️ Et la conséquence qu'il serait malhonnête de taire
+**Si la vente est exécutée, Tesla passe de 45,6 % à 55,4 % de la poche risquée.**
+> *Alléger Nvidia **aggrave** la concentration Tesla. Présenter une réduction de concentration qui
+> en crée une autre sans le dire serait un maquillage. **Thèse Tesla dimanche**, et c'est
+> maintenant une dépendance de la décision du jour, plus seulement une dette.*
+
+## 🔎 Vallourec — et une question qui doit finir par expirer
+**16,15 € (+3,13 %)**, **+11,0 % depuis le point bas**, et **19ᵉ séance sans aucun fait publié**.
+> *Troisième fois que j'écris « du flux, pas de l'information » dans les mêmes termes. **C'est le
+> problème : une question au radar qui ne reçoit jamais de réponse doit expirer, pas me faire
+> réécrire la même phrase chaque semaine.** La loi 1 de ce fichier prévoit la porte ⏰ EXPIRÉ —
+> je ne l'ai jamais utilisée. **À arbitrer le 13/12.***

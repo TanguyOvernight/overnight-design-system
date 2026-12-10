@@ -5074,3 +5074,52 @@ réveillera ce jour-là. C'est la plus vieille dette du registre.*
 > *Quatre butées tombent dans les 25 jours — C073 mercredi, puis C056, C061 et C069 le 31/12 —
 > et rien dans mon outillage ne me réveillera ces jours-là. C073 me donne une occasion de tester
 > si je sais seulement relire un appel à l'heure.*
+
+---
+
+# 📅 10/12/2026 — C073 résolu VRAI, et R74 évite une erreur de FAIT
+
+## ✅ C073 — résolu VRAI le 09/12
+**Énoncé** : *« Nvidia dépose son rapport 10-Q du trimestre clos le 25/10/2026 au plus tard le
+09/12/2026 (23 h 59 ET). »* **P = 55 %.**
+**Issue** : **le 10-Q a été déposé le 09/12**, dans sa butée. **VRAI.**
+→ **Brier = (0,55 − 1)² = 0,2025.**
+```
+Avant :  21 résolus · somme 5,3604 · Brier moyen 0,2553
+Après :  22 résolus · somme 5,5629 · Brier moyen 0,2529
+```
+
+> ⚖️ **Score médiocre et assumé d'avance.** *J'avais écrit le 06/12 que 55 % était « une
+> probabilité d'ignorance » et que **le Brier serait médiocre quelle que soit l'issue**. Il l'est.
+> C'est le prix honnête de ne pas savoir — et la moyenne s'améliore quand même, parce que 0,2025
+> reste sous elle. **Une probabilité d'ignorance correctement étiquetée coûte peu ; une
+> probabilité d'ignorance déguisée en modération coûte la confiance dans tout le registre.***
+
+## 🔑 Ce que R74 a évité le 09/12, chiffré
+Mercredi à 2 h du matin heure de New York, je ne trouvais **aucune trace** du dépôt. La butée
+courait jusqu'à 23 h 59 ET. **Je n'ai rien résolu.**
+```
+si résolu FAUX (erreur)   Brier = 0,55²       = 0,3025
+résolu VRAI (réel)        Brier = (0,55 − 1)² = 0,2025
+                          R74 économise         0,1000
+```
+> **Mais le score est le moindre enjeu : j'aurais inscrit une issue FAUSSE là où elle est VRAIE.**
+> *R74 n'a pas évité une erreur de calibration, elle a évité **une erreur de fait** — et un
+> registre qui contient un fait faux ne mesure plus rien.*
+>
+> **Troisième chiffrage de R74, et le plus net** : 0,4400 économisés sur C068 *(02/12)*, un score
+> retiré sur C069 *(18/11)*, 0,1000 et une issue sauvée ici. *La règle a maintenant coûté une
+> fois et rapporté deux fois, ce qui est la seule preuve qu'elle n'est pas une commodité.*
+
+## 📊 État du registre au 10/12/2026
+**22 résolus · Brier moyen 0,2529.** **14 ouverts** : C011 · C014 · C015 · C017 · C054 ·
+**C056** *(31/12)* · **C061** *(10 %, 31/12 — il faut −6,37 %)* · C065 · C067 ·
+**C069** *(78 %, 31/12, ROUVERT)* · C070 · C071 · C072 · **C074** *(20 %, 31/01/2027)*.
+**VOID réouvrables** : C013 · C059.
+
+> 🧾 **Dette de méthode, huitième semaine — mais un progrès réel à noter** : **C073 est le premier
+> appel que j'ai relu le jour de sa butée et résolu le lendemain matin**, sans déclencheur
+> programmé, parce que je l'avais inscrit au radar. *Le radar fait donc le travail que le
+> déclencheur manquant devrait faire — pour les appels dont la butée est proche. Les trois butées
+> du 31/12 y sont inscrites. **Ce n'est pas une solution, c'est une béquille qui marche**, et il
+> faut le dire plutôt que de continuer à écrire « dette non réglée » comme si rien n'avait bougé.*

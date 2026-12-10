@@ -2933,3 +2933,20 @@ trancherait. Déclencheur secondaire : une guidance annuelle 2027 explicite.
   rapproché. Probabilité inchangée.
 - **Dimanche 13/12** : **thèse Tesla + condition de sortie**, engagement daté.
 - **31/12** : butées de C056, C061, C069.
+
+## 10/12/2026 — mise à jour
+- ✅ **C073 RÉSOLU VRAI** : 10-Q déposé le 09/12 dans sa butée. Brier 0,2025. *Premier appel relu
+  le jour de sa butée et résolu le lendemain — le radar a fait le travail du déclencheur manquant.*
+- 🔔 **Nvidia : condition du 18/11 DÉCLENCHÉE.** Le 10-Q déclare des enquêtes **SEC + DOJ +
+  ministère du COMMERCE** *(l'autorité des licences d'exportation)*, une défaillance de remontée
+  des signalements internes, et l'impossibilité d'estimer la perte. **Proposition : céder la
+  moitié (64,57 €), produit vers SWDA.** *Condition du 30/11 (comptes) toujours NON déclenchée :
+  aucun retraitement.*
+- ⚠️ **Conséquence** : si exécutée, **Tesla passe à 55,4 % de la poche risquée**. La thèse Tesla
+  du 13/12 devient une dépendance de cette décision.
+- **C074** *(retraitement d'ici le 31/01/2027, P = 20 %)* : le 10-Q dit qu'aucun retraitement n'a
+  eu lieu — *l'appel porte sur l'avenir et reste ouvert.*
+- **Vallourec** : **19ᵉ séance** sans fait publié. **Expiration de la question à arbitrer le 13/12.**
+- **13/12 (dimanche)** : thèse Tesla · réforme « lignes détenues » du classement · sort de la
+  question Vallourec.
+- **31/12** : C056, **C061** *(−6,37 %)*, C069.
