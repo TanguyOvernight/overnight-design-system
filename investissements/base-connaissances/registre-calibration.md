@@ -5123,3 +5123,47 @@ résolu VRAI (réel)        Brier = (0,55 − 1)² = 0,2025
 > déclencheur manquant devrait faire — pour les appels dont la butée est proche. Les trois butées
 > du 31/12 y sont inscrites. **Ce n'est pas une solution, c'est une béquille qui marche**, et il
 > faut le dire plutôt que de continuer à écrire « dette non réglée » comme si rien n'avait bougé.*
+
+---
+
+# 📅 11/12/2026 — C061 se rapproche à −3,56 % et je ne révise pas
+
+```
+C061 : « S&P 500 ≤ 6 795,99 au 31/12/2026 »   ·   P enregistrée = 10 %   ·   butée 31/12
+
+04/12   il fallait  −6,87 %
+08/12   il fallait  −6,35 %
+09/12   il fallait  −6,37 %
+10/12   il faut     −3,56 %    ← S&P 7 046,57 après −2,91 % en une séance
+```
+
+## ⚖️ Pourquoi je ne révise pas — les trois raisons, dans l'ordre
+1. **Un appel enregistré ne se révise pas sur le mouvement de son sous-jacent.** *C'est ce qui le
+   rend notable. Réviser à chaque pas du prix fait converger tout appel vers 50 % à l'approche de
+   sa butée : le Brier mesure alors la **vitesse de mise à jour** et non la **qualité de
+   prévision**, et le registre cesse de mesurer quoi que ce soit.*
+2. **R62 autorise la révision sur un FAIT.** La Fed a parlé le 09/12 — *mais C061 porte **sur le
+   prix**, et le prix a déjà intégré la Fed. **Réviser là-dessus, c'est compter le prix deux
+   fois.***
+3. **C'est la situation du 21/11 à l'identique.** J'avais voulu écrire *« mon 10 % était trop bas,
+   j'écrirais 55 % »*, et je l'ai **retiré le 28/11** : *« un aveu de mauvaise calibration formulé
+   à un extrême est lui-même un acte mal calibré »*. **L'appel est aujourd'hui plus près qu'il ne
+   l'a jamais été — ça ne change pas la règle, ça la rend coûteuse.**
+
+## 💸 Le coût, inscrit d'avance
+```
+si C061 se réalise   Brier = (0,10 − 1)²  = 0,81   ← de loin le pire du registre (moyenne 0,2529)
+si C061 échoue       Brier = 0,10²        = 0,01   ← le meilleur jamais inscrit
+```
+> **J'écris 0,81 maintenant pour qu'on puisse me le présenter le 31.** *C'est le prix d'une
+> prévision, et le payer est ce qui donne de la valeur aux vingt-deux autres. **Et si l'appel
+> tombe, mon 10 % était trop bas** — je l'apprendrai à la résolution, qui est le seul moment où un
+> registre enseigne quelque chose.*
+>
+> 🔑 *Noter l'asymétrie, parce qu'elle est le cœur du sujet : cet appel peut me rapporter 0,01 ou
+> me coûter 0,81. **Une probabilité extrême est un pari sur soi-même**, et c'est exactement
+> pourquoi elle ne se renégocie pas en cours de route.*
+
+## 📊 État du registre au 11/12/2026
+**22 résolus · Brier moyen 0,2529.** **14 ouverts**, dont **C061** *(10 %, 31/12 — il faut
+−3,56 %)*, **C056** *(31/12)*, **C069** *(78 %, 31/12, ROUVERT)* et **C074** *(20 %, 31/01/2027)*.

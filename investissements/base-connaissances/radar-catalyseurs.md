@@ -2950,3 +2950,18 @@ trancherait. Déclencheur secondaire : une guidance annuelle 2027 explicite.
 - **13/12 (dimanche)** : thèse Tesla · réforme « lignes détenues » du classement · sort de la
   question Vallourec.
 - **31/12** : C056, **C061** *(−6,37 %)*, C069.
+
+## 11/12/2026 — mise à jour
+- 🎯 **C061 : il ne faut plus que −3,56 %** *(S&P 7 046,57 après −2,91 %)*, contre −6,37 % la
+  veille. **Probabilité enregistrée inchangée à 10 %** — *un appel ne se révise pas sur le
+  mouvement de son sous-jacent.* **Coût inscrit d'avance : 0,81 de Brier s'il se réalise.**
+- 🔔 **Nvidia : proposition maintenue.** Moitié = **60,89 €** *(125,57 $)*. Retard cumulé depuis le
+  05/12 : **6,43 €**. Condition du 18/11, pas celle du 30/11.
+- ⚠️ **Tesla passerait à 56,5 % de la poche risquée** après l'allègement. **Thèse le 13/12.**
+- **Vallourec** : **20ᵉ séance** sans fait publié. ⏰ **Expiration de la question à arbitrer le 13/12.**
+- **Cause de la séance** : craintes de hausse de taux après la Fed du 09/12 + financement de l'IA.
+  *Les prix à la consommation US ont reculé de 0,1 % en novembre — c'est un repricing de taux, pas
+  un choc d'inflation.*
+- **13/12 (dimanche)** : trois engagements datés — thèse Tesla · réforme « lignes détenues » ·
+  sort de Vallourec.
+- **31/12** : C056, **C061**, C069.

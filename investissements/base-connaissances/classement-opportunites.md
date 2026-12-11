@@ -3919,3 +3919,33 @@ partie chère fut la première proposition, bâtie sur un titre de presse (R79, 
 > problème : une question au radar qui ne reçoit jamais de réponse doit expirer, pas me faire
 > réécrire la même phrase chaque semaine.** La loi 1 de ce fichier prévoit la porte ⏰ EXPIRÉ —
 > je ne l'ai jamais utilisée. **À arbitrer le 13/12.***
+
+---
+
+# 📅 11/12/2026 — vendredi · baisse générale, aucun reclassement *(clôtures du 10/12)*
+
+**S&P −2,91 %, CAC −1,37 %.** Toutes les lignes et toutes les candidates baissent.
+
+> ⚖️ **Aucun reclassement, et il faut le dire explicitement :** *si tout baisse ensemble, l'ordre
+> sur le mètre commun est inchangé — **seul un écart RELATIF reclasse**. Je l'ai écrit le 21/11
+> dans le sens de la baisse, le 05/12 dans celui de la hausse, et aujourd'hui de nouveau à la
+> baisse. **Une règle doit coûter dans les deux sens ou elle ne vaut rien.***
+
+| Rang | Candidate | Cours | État |
+|---|---|---|---|
+| **1** | **Cœur World (WPEA)** | **6,96 €** *(plus bas depuis le 27/11)* | 🔔 **ACHAT — 43 parts = 299,28 €, frais 0 €** · R 26,24 % → **21,45 %** · **53 jours** |
+| **2** | STMicroelectronics | 37,46 € | ⏸️ **SUSPENDU** — 10,81 % sous le seuil, aucun fait émetteur |
+| **3** | Eli Lilly | 1 369,98 $ | dormante — −2,68 % |
+| **4** | Magnum Ice Cream | — | dormante |
+| 🔎 radar | **Vallourec** | **16,00 €** | **20ᵉ séance sans fait publié** — ⏰ **expiration à arbitrer le 13/12** |
+| 🚫 | Sanofi | — | NON INSTRUITE |
+| 🚫 T7 | Thales | — | ÉLIMINÉE le 09/12 sur l'acheteabilité |
+| 🔔 | **Nvidia** *(ligne détenue)* | 125,57 $ | **proposition maintenue** — moitié = **60,89 €** · retard cumulé **6,43 €** |
+| ☠️ trou | **Tesla** *(ligne détenue)* | 347,87 $ | **46,7 % du risque**, **56,5 % après l'allègement** · **thèse le 13/12** |
+
+## 🌍 Terrain émergents — deuxième semaine sans autre résultat que son impraticabilité
+**PAEEM 33,19 €, −4,6 % depuis le 03/12.** Aucune candidate.
+> *Deuxième vendredi consécutif où ce terrain ne produit qu'un rappel de sa propre
+> impraticabilité : **la classe d'actifs est atteignable par l'ETF, la chasse au titre ne l'est
+> pas**. Avec Thales mercredi, ça fait **trois des sept créneaux** dont le problème est
+> l'enveloppe. **À arbitrer dimanche**, et cette fois avec un relevé, pas une impression.*

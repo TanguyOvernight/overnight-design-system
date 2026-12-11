@@ -1,7 +1,7 @@
 ligne,ticker,valeur_depart,valeur_oct,gain_eur,perf_pct,devise_cotation,depart
-Vanguard Total Stock Market,VTI,246.09,282.73,+36.64,14.89,USD,02/01/2026
-iShares Core MSCI World,SWDA,172.73,229.50,+56.77,32.87,GBX,02/01/2026
-Nvidia,NVDA,133.94,129.13,-4.81,-3.59,USD,02/01/2026
-Tesla,TSLA,192.01,165.12,-26.89,-14.00,USD,02/01/2026
-Microsoft,MSFT,65.25,68.19,+2.94,4.51,USD,02/01/2026
-iShares MSCI World Swap PEA,WPEA,495.74,492.10,-3.64,-0.73,EUR,01/10/2026 (ton achat)
+Vanguard Total Stock Market,VTI,246.09,273.79,+27.70,11.26,USD,02/01/2026
+iShares Core MSCI World,SWDA,172.73,227.32,+54.59,31.60,GBX,02/01/2026
+Nvidia,NVDA,133.94,121.79,-12.15,-9.07,USD,02/01/2026
+Tesla,TSLA,192.01,164.18,-27.83,-14.49,USD,02/01/2026
+Microsoft,MSFT,65.25,65.61,+0.36,0.55,USD,02/01/2026
+iShares MSCI World Swap PEA,WPEA,495.74,487.20,-8.54,-1.72,EUR,01/10/2026 (ton achat)
