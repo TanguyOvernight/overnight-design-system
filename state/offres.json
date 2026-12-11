@@ -1,6 +1,6 @@
 {
  "_doc": "Source de vérité du job board artifact. Chaque run quotidien : ajouter les NOUVELLES offres publiées au brief, mettre à jour st (ouverte/fermee/incertaine) et jours des suivies, puis python3 state/build_board.py et republier l'artifact (même URL). Champs : d=date publication brief, b=n° brief, s=cible|solide|avoir, st=ouverte|fermee|incertaine, t=titre, c=entreprise, l=lieu, tx=taux, ct=contrat, xp=expérience exigée, u=lien verbatim (null=à retrouver), n=note/accroche, g=GenAI, cl=mention Claude, dl=deadline, suivi=pin re-checké quotidiennement, depuis=date première apparition pour les suivies",
- "maj": "2026-12-10",
+ "maj": "2026-12-11",
  "offres": [
   {
    "d": "2026-10-03",
@@ -7449,6 +7449,40 @@
     "Non vérifiée : site de La Source et bebee bloqués ; date et taux inconnus"
    ],
    "at": "🔎 cherche « Rédactrice Chargée de communication » sur le site emplois de La Source (ecolelasource.ch)."
+  },
+  {
+   "d": "2026-12-11",
+   "b": 101,
+   "st": "ouverte",
+   "cl": false,
+   "dl": null,
+   "s": "avoir",
+   "t": "Digital Asset Coordinator (Librarian)",
+   "c": "Nestlé SA",
+   "l": "Vevey",
+   "dist": "~15 min en train",
+   "tx": "100%",
+   "ct": "n.c.",
+   "xp": "n.c.",
+   "lg": "EN",
+   "g": false,
+   "u": "https://jobdetails.nestle.com/job/Vevey-Digital-Asset-Coordinator-%28Librarian%29/1464806133/",
+   "n": "Gérer la bibliothèque d'actifs digitaux (visuels, packaging, contenus de marque) en lien avec les Category Leaders, Brand Managers, packaging, juridique, réglementaire et agences.",
+   "fit": {
+    "m": 1,
+    "da": 2,
+    "ia": 0,
+    "pct": 45
+   },
+   "ms": [
+    "Gestion d'actifs digitaux (DAM)",
+    "Coordination marques et agences"
+   ],
+   "inf": [
+    "Non vérifiée : site carrières Nestlé bloqué (lien issu de Job-Room)",
+    "Rôle de coordination plus que de création"
+   ],
+   "at": ""
   }
  ]
 }
