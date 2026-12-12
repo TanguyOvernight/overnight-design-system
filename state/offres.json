@@ -1,6 +1,6 @@
 {
  "_doc": "Source de vérité du job board artifact. Chaque run quotidien : ajouter les NOUVELLES offres publiées au brief, mettre à jour st (ouverte/fermee/incertaine) et jours des suivies, puis python3 state/build_board.py et republier l'artifact (même URL). Champs : d=date publication brief, b=n° brief, s=cible|solide|avoir, st=ouverte|fermee|incertaine, t=titre, c=entreprise, l=lieu, tx=taux, ct=contrat, xp=expérience exigée, u=lien verbatim (null=à retrouver), n=note/accroche, g=GenAI, cl=mention Claude, dl=deadline, suivi=pin re-checké quotidiennement, depuis=date première apparition pour les suivies",
- "maj": "2026-12-11",
+ "maj": "2026-12-12",
  "offres": [
   {
    "d": "2026-10-03",
@@ -7481,6 +7481,142 @@
    "inf": [
     "Non vérifiée : site carrières Nestlé bloqué (lien issu de Job-Room)",
     "Rôle de coordination plus que de création"
+   ],
+   "at": ""
+  },
+  {
+   "d": "2026-12-12",
+   "b": 102,
+   "st": "ouverte",
+   "cl": false,
+   "dl": null,
+   "s": "solide",
+   "t": "Social Media & Video Content Manager",
+   "c": "Jobgether (client non nommé)",
+   "l": "Remote Suisse",
+   "dist": "Remote",
+   "tx": "100%",
+   "ct": "n.p.",
+   "xp": "non chiffrée",
+   "lg": "EN",
+   "g": true,
+   "u": "https://ch.linkedin.com/jobs/view/social-media-video-content-manager-at-jobgether-4500149574",
+   "n": "Développer la présence LinkedIn et YouTube : stratégie, montage de vidéos courtes, production de contenus, expérimentation avec avatars, animation et outils créatifs IA.",
+   "fit": {
+    "m": 2,
+    "da": 2,
+    "ia": 2,
+    "pct": 66
+   },
+   "ms": [
+    "Vidéo courte et montage",
+    "LinkedIn / YouTube",
+    "Avatars et outils IA"
+   ],
+   "inf": [
+    "Client non nommé"
+   ],
+   "at": "Expérimentation IA (avatars, animation) au programme."
+  },
+  {
+   "d": "2026-12-12",
+   "b": 102,
+   "st": "ouverte",
+   "cl": false,
+   "dl": null,
+   "s": "avoir",
+   "t": "Product Marketing Manager",
+   "c": "Neural Concept",
+   "l": "Lausanne (Ecublens)",
+   "dist": "~5 km",
+   "tx": "100%",
+   "ct": "n.p.",
+   "xp": "3-5 ans",
+   "lg": "EN",
+   "g": true,
+   "u": "https://ch.linkedin.com/jobs/view/product-marketing-manager-at-neural-concept-4499160995",
+   "n": "Product marketing d'une plateforme d'IA pour l'ingénierie : positionnement, messages, contenus techniques produits et déclinés avec des outils d'IA.",
+   "fit": {
+    "m": 2,
+    "da": 1,
+    "ia": 2,
+    "pct": 52
+   },
+   "ms": [
+    "Product marketing B2B",
+    "Contenus avec outils IA"
+   ],
+   "inf": [
+    "Connaissances ML/simulation et Python demandées",
+    "Profil très technique"
+   ],
+   "at": "Même entreprise que le Technical Marketing Engineer épinglé."
+  },
+  {
+   "d": "2026-12-12",
+   "b": 102,
+   "st": "ouverte",
+   "cl": false,
+   "dl": null,
+   "s": "avoir",
+   "t": "Head of Media Creation",
+   "c": "Ringier Médias Suisse (L'illustré, PME)",
+   "l": "Lausanne",
+   "dist": "<1 km",
+   "tx": "80-100%",
+   "ct": "dès janvier 2027",
+   "xp": "expérience confirmée en production éditoriale",
+   "lg": "FR + DE ou EN B2",
+   "g": true,
+   "u": "https://www.jobs.ch/fr/offres-emplois/detail/accece68-3910-4464-823b-b70c1c891070/",
+   "n": "Piloter la production éditoriale print et digitale de L'illustré, PME et des projets spéciaux ; fédérer les équipes ; intégrer automatisation et outils d'IA dans les workflows de production.",
+   "fit": {
+    "m": 2,
+    "da": 2,
+    "ia": 2,
+    "pct": 56
+   },
+   "ms": [
+    "Production éditoriale print/digital",
+    "Management",
+    "IA dans les workflows"
+   ],
+   "inf": [
+    "Poste de management",
+    "Expérience presse/médias attendue"
+   ],
+   "at": "Transformation des modes de production avec l'IA au cœur du poste."
+  },
+  {
+   "d": "2026-12-12",
+   "b": 102,
+   "st": "ouverte",
+   "cl": false,
+   "dl": null,
+   "s": "avoir",
+   "t": "Senior Creative Specialist",
+   "c": "Jobgether (client non nommé)",
+   "l": "Remote Suisse",
+   "dist": "Remote",
+   "tx": "100%",
+   "ct": "n.p.",
+   "xp": "5+ ans",
+   "lg": "EN",
+   "g": false,
+   "u": "https://ch.linkedin.com/jobs/view/senior-creative-specialist-at-jobgether-4500147911",
+   "n": "Développer concepts visuels et assets créatifs sur plusieurs canaux marketing (design, direction artistique).",
+   "fit": {
+    "m": 1,
+    "da": 3,
+    "ia": 0,
+    "pct": 50
+   },
+   "ms": [
+    "Direction artistique",
+    "Design multicanal"
+   ],
+   "inf": [
+    "5 ans minimum"
    ],
    "at": ""
   }

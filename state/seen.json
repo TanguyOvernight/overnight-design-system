@@ -1,7 +1,7 @@
 {
  "_doc": "État persistant de déduplication. vus = liens/ids déjà rencontrés par source. postees = offres envoyées dans Slack. La clé primaire est toujours le lien/id, jamais la date.",
  "maj": "2026-11-27",
- "dernier_brief": 101,
+ "dernier_brief": 102,
  "vus": {
   "jobup": [
    "https://www.jobup.ch/fr/emplois/detail/e0d84c8f-749d-4fc8-bfe4-c2d090384441/",
@@ -1631,7 +1631,9 @@
    "a17110f1-0dc9-43cf-9784-2e12445fee04",
    "fb22df22-eb86-4005-9f84-ab36d4f2815c",
    "a535f032-607c-4614-b7f0-ebedddac111e",
-   "18ac8f97-f965-4d12-a4fa-648f3fb26313"
+   "18ac8f97-f965-4d12-a4fa-648f3fb26313",
+   "accece68-3910-4464-823b-b70c1c891070",
+   "0318742a-993e-4a71-9e4f-15087a395cbe"
   ],
   "ats_employeurs": [
    "https://recrutement.eben-hezer.ch/jobs/7602918-responsable-communication-et-recherche-de-fonds",
@@ -5977,7 +5979,44 @@
    "4476345568",
    "4498776377",
    "4500861440",
-   "4500678957"
+   "4500678957",
+   "4499160995",
+   "4501374933",
+   "4501370688",
+   "4501399303",
+   "4499132251",
+   "4489454782",
+   "4501359117",
+   "4501334707",
+   "4501384871",
+   "4501391324",
+   "4501369637",
+   "4500675795",
+   "4499165733",
+   "4501581657",
+   "4500147911",
+   "4500103709",
+   "4500149574",
+   "4501371455",
+   "4501586505",
+   "4499130737",
+   "4499050384",
+   "4500523335",
+   "4501391542",
+   "4499731052",
+   "4501373224",
+   "4500815842",
+   "4499731509",
+   "4499143143",
+   "4499653324",
+   "4500822605",
+   "4500839410",
+   "4499186299",
+   "4498744527",
+   "4498704566",
+   "4498766704",
+   "4501385912",
+   "4500838648"
   ],
   "chuv": [
    "https://recrutement.chuv.ch/vacancy/motion-designer-videaste-au-sein-du-service-de-communication-316433.html"
@@ -6174,7 +6213,8 @@
    "a7919bdc023b1f18",
    "529ac2b4c34260e6",
    "81d224576adab02a",
-   "bf96e90182981d92"
+   "bf96e90182981d92",
+   "1d3e44923a04c2d5"
   ],
   "jobroom": [
    "6ce0fade-e7cd-41e3-9327-208a9b3f763d",
@@ -8289,7 +8329,25 @@
    "b97659be-e689-4b2c-b09c-34662e7b7074",
    "fbf1bf76-db7c-4ceb-8357-70c3d14da43a",
    "e8481e75-1850-45af-862b-f3463c6366ba",
-   "eb5f640a-446a-4c12-9944-b25d6cb2f386"
+   "eb5f640a-446a-4c12-9944-b25d6cb2f386",
+   "618cff06-ba04-4c79-99b3-0c2f046ad5d4",
+   "e1282a4c-8a06-471d-9fe7-9681f72ba275",
+   "45f5427e-d061-4c2f-bacd-3500dbb135f3",
+   "f4fcfe2b-8dc0-4b37-ae06-26adcac7fa08",
+   "97b9bcb8-8cba-463d-ac55-86edc573e4c0",
+   "8f62919f-e2b0-4816-84ae-305c60e7f302",
+   "63031e1a-e09c-4c9d-9c1f-d7905704575f",
+   "c120b781-8c94-4d61-8488-5d6fa19aa48c",
+   "12487ac7-6ca7-412f-9cc6-6a4869c19ab8",
+   "7d3c2576-204a-49c2-82b3-8ec8ae7c6c20",
+   "c6301787-8d4a-4822-b3d0-6eff25f5c0f0",
+   "6cb4df66-e5db-4ecd-9c34-fea6a29ad724",
+   "8d9a6d7e-66d4-4ce9-b224-eb0f33fefed3",
+   "005088cd-52d8-4de3-a86a-db3ef991f264",
+   "9f19664f-e98a-4cf1-abe9-433413e1c458",
+   "4e2c9045-04e0-4541-8edd-235b97594140",
+   "5d6d4e5b-61a4-409c-a135-bd1df719b49d",
+   "43c0c05a-3477-43bc-a560-0b692c1f0366"
   ]
  },
  "postees": [
@@ -10981,6 +11039,38 @@
    "titre": "Digital Asset Coordinator (Librarian)",
    "entreprise": "Nestlé SA",
    "lien": "https://jobdetails.nestle.com/job/Vevey-Digital-Asset-Coordinator-%28Librarian%29/1464806133/"
+  },
+  {
+   "brief": 102,
+   "date": "2026-12-12",
+   "score": "✅",
+   "titre": "Social Media & Video Content Manager",
+   "entreprise": "Jobgether (client non nommé)",
+   "lien": "https://ch.linkedin.com/jobs/view/social-media-video-content-manager-at-jobgether-4500149574"
+  },
+  {
+   "brief": 102,
+   "date": "2026-12-12",
+   "score": "👀",
+   "titre": "Product Marketing Manager",
+   "entreprise": "Neural Concept",
+   "lien": "https://ch.linkedin.com/jobs/view/product-marketing-manager-at-neural-concept-4499160995"
+  },
+  {
+   "brief": 102,
+   "date": "2026-12-12",
+   "score": "👀",
+   "titre": "Head of Media Creation",
+   "entreprise": "Ringier Médias Suisse (L'illustré, PME)",
+   "lien": "https://www.jobs.ch/fr/offres-emplois/detail/accece68-3910-4464-823b-b70c1c891070/"
+  },
+  {
+   "brief": 102,
+   "date": "2026-12-12",
+   "score": "👀",
+   "titre": "Senior Creative Specialist",
+   "entreprise": "Jobgether (client non nommé)",
+   "lien": "https://ch.linkedin.com/jobs/view/senior-creative-specialist-at-jobgether-4500147911"
   }
  ]
 }
