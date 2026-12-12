@@ -2965,3 +2965,17 @@ trancherait. Déclencheur secondaire : une guidance annuelle 2027 explicite.
 - **13/12 (dimanche)** : trois engagements datés — thèse Tesla · réforme « lignes détenues » ·
   sort de Vallourec.
 - **31/12** : C056, **C061**, C069.
+
+## 12/12/2026 — REVUE
+- 🔴 **Vallourec : ma ligne de radar était fausse.** Il Y AVAIT un communiqué le **10/12**
+  *(revêtement Cleanwell, mer du Nord)*. **La question doit être REMPLACÉE le 13/12**, pas
+  seulement expirer : ce qui bouge le titre est **le Brent et le positionnement vendeur**
+  *(5,76 % du capital short par cinq fonds, en hausse sur 30 jours ; 23,75 % sous la MM200)*,
+  pas « le problème américain ».
+- 🔔 **Nvidia : proposition maintenue.** Moitié = **62,59 €**. Retard cumulé **5,11 €** *(en baisse
+  de 1,32 € cette semaine)*. Condition du 18/11.
+- ⚠️ **Tesla : −14,97 % sur la semaine, pire ligne, 46,6 % du risque.** **Thèse livrée le 13/12.**
+- **C061** : il faut **−3,82 %** *(contre −3,56 % la veille)*. Probabilité inchangée, 0,81 inscrit.
+- **13/12 (demain)** : trois engagements — thèse Tesla · réforme « lignes détenues » · remplacement
+  de la question Vallourec.
+- **31/12** : C056, **C061**, C069.

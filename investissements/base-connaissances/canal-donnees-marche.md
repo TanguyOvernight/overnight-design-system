@@ -661,3 +661,28 @@ NVDA   −1,57 €  =  −0,99 de cours  −0,58 de change
 **Recette** : `valeur = quantité × cours ÷ FX`. Effet de cours = `q × (cours_j − cours_j-1) ÷
 FX_j-1` ; effet de change = le reste. *Et rappel du décalage : les séries de change cotent le
 week-end, les actions non — on prend le dernier change **antérieur ou égal** à la séance.*
+
+## 12/12/2026 — 🔴 panne de canal détectée après vingt séances
+**Cinq éditions durant, j'ai écrit que Vallourec n'avait « publié aucun fait » depuis son T3 du
+20/11.** Il y avait un **communiqué du 10/12** *(revêtement Cleanwell, mer du Nord)*.
+
+**Cause** : j'inférais le silence de mes **propres recherches de presse**, sans jamais interroger
+la source primaire que j'ai moi-même désignée le 21/11 comme *« ma seule source primaire sur
+Paris »* : `live.euronext.com/en/markets/paris/company-news`.
+
+> 🔑 **Le signal d'alarme existait et je ne l'ai pas lu : la répétition.** *Une série de silences
+> identiques est plus probablement une **panne d'instrument** qu'une série d'événements. Cinq fois
+> la même phrase aurait dû déclencher une vérification de canal plutôt qu'une sixième phrase.*
+> → **R81.**
+
+**Procédure désormais obligatoire** avant d'écrire « aucun fait publié » sur un émetteur de Paris :
+1. interroger `live.euronext.com/en/markets/paris/company-news` *(liste datée et horodatée CET de
+   tous les communiqués réglementés d'Euronext Paris, paginée, sans code émetteur requis)* ;
+2. à défaut, écrire **« je n'ai trouvé aucun communiqué »** et **nommer le canal non interrogé** ;
+3. **au deuxième « rien publié » consécutif sur le même émetteur, vérifier le canal avant la
+   phrase.**
+
+**Et ce que la recherche a rendu quand elle a enfin porté sur la bonne question** : la baisse du
+11/12 vient du **Brent** et du compartiment *(SBF 120 −1,23 %)*, pas du titre ; **cinq fonds
+portent 5,76 % du capital en vente à découvert**, en hausse sur 30 jours ; le titre est **23,75 %
+sous sa MM200**. *Trois faits utiles qu'une phrase répétée m'avait coûtés.*

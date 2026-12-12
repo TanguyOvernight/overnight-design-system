@@ -3895,3 +3895,43 @@ explicitement **s'il existe un chemin honnête vers l'action** — condition éc
 l'information, garde-fous — et **écrire qu'on n'en a trouvé aucun**. *S'abstenir faute de preuve
 et s'abstenir sur une preuve qui dit « non » sont deux choses différentes, et seule la seconde
 est une décision.*
+
+---
+
+## R81 — « je n'ai rien trouvé » n'est jamais « rien n'a été publié » *(12/12/2026)*
+
+**Le fait, et sa cruauté.**
+```
+09/12  Nvidia, 2 h du matin : aucune trace du 10-Q.
+       J'écris : « je n'en trouve pas trace n'est pas il n'a pas été déposé »
+       → je NE résous PAS C073.  Rigueur exemplaire.
+20/11 au 11/12  Vallourec : j'écris CINQ FOIS « aucun fait publié »,
+       jusqu'à « 20e séance sans fait ».
+12/12  Il y avait un communiqué le 10/12 (revêtement Cleanwell, mer du Nord).
+```
+**La même absence de trace. Deux traitements opposés. Trois jours d'écart.**
+
+**La règle.**
+1. **Une absence de résultat de recherche est un fait sur MA recherche, pas sur le monde.** La
+   seule formulation admise est *« je n'ai trouvé aucun communiqué »*, jamais *« aucun communiqué
+   n'a été publié »*.
+2. **Un « rien publié » qui dure doit déclencher une vérification de CANAL, pas une répétition.**
+   *Cinq éditions de la même phrase auraient dû m'alerter : une série de silences identiques est
+   plus probablement une panne d'instrument qu'une série d'événements.*
+3. **Pour Paris, la vérification est nommée** : `live.euronext.com/en/markets/paris/company-news`,
+   **ma seule source primaire**. *Je ne l'avais pas consultée ; j'inférais le silence de mes
+   propres recherches de presse.*
+4. **Et si le canal ne peut pas être vérifié, le dire** — comme je le fais pour `sec.gov`.
+
+> 🔑 **Le diagnostic qui compte, et il est inconfortable : la rigueur a suivi l'ENJEU.** *Le 10-Q
+> portait une décision d'argent, donc je suis allé chercher la nuance. Vallourec ne portait qu'une
+> ligne de radar, donc j'ai pris la facilité.* **Une règle qu'on applique parce qu'on y pense est
+> une règle qu'on n'applique pas quand on est distrait** — d'où la nécessité de la rendre
+> procédurale : *vérifier le canal primaire avant d'écrire « rien publié », à chaque fois, quel que
+> soit l'enjeu.*
+>
+> *Famille : R78 disait que ce qui décide est la **tranchabilité** de la question ; R81 ajoute que
+> l'**absence de preuve** n'est une preuve d'absence que si l'instrument a été interrogé. Et R80
+> expliquait pourquoi mes erreurs vont dans le sens de mes intérêts — **ici elles vont dans le
+> sens de mon attention**, ce qui est plus difficile à détecter parce que ça ne ressemble pas à un
+> biais, seulement à de la fatigue.*
