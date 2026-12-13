@@ -1,7 +1,7 @@
 {
  "_doc": "État persistant de déduplication. vus = liens/ids déjà rencontrés par source. postees = offres envoyées dans Slack. La clé primaire est toujours le lien/id, jamais la date.",
  "maj": "2026-11-27",
- "dernier_brief": 102,
+ "dernier_brief": 103,
  "vus": {
   "jobup": [
    "https://www.jobup.ch/fr/emplois/detail/e0d84c8f-749d-4fc8-bfe4-c2d090384441/",
@@ -1633,7 +1633,8 @@
    "a535f032-607c-4614-b7f0-ebedddac111e",
    "18ac8f97-f965-4d12-a4fa-648f3fb26313",
    "accece68-3910-4464-823b-b70c1c891070",
-   "0318742a-993e-4a71-9e4f-15087a395cbe"
+   "0318742a-993e-4a71-9e4f-15087a395cbe",
+   "72138369-4966-43af-8589-d3eba9cb6806"
   ],
   "ats_employeurs": [
    "https://recrutement.eben-hezer.ch/jobs/7602918-responsable-communication-et-recherche-de-fonds",
@@ -6016,7 +6017,23 @@
    "4498704566",
    "4498766704",
    "4501385912",
-   "4500838648"
+   "4500838648",
+   "4499588419",
+   "4499185593",
+   "4499540790",
+   "4499552324",
+   "4500556282",
+   "4500522360",
+   "4500503722",
+   "4500158659",
+   "4499194181",
+   "4500141118",
+   "4499166142",
+   "4500142707",
+   "4500559609",
+   "4499149915",
+   "4499515443",
+   "4501385392"
   ],
   "chuv": [
    "https://recrutement.chuv.ch/vacancy/motion-designer-videaste-au-sein-du-service-de-communication-316433.html"
@@ -6214,7 +6231,9 @@
    "529ac2b4c34260e6",
    "81d224576adab02a",
    "bf96e90182981d92",
-   "1d3e44923a04c2d5"
+   "1d3e44923a04c2d5",
+   "b7c8b0452b4e957e",
+   "2d13ab2cb53e7251"
   ],
   "jobroom": [
    "6ce0fade-e7cd-41e3-9327-208a9b3f763d",
@@ -8347,7 +8366,32 @@
    "9f19664f-e98a-4cf1-abe9-433413e1c458",
    "4e2c9045-04e0-4541-8edd-235b97594140",
    "5d6d4e5b-61a4-409c-a135-bd1df719b49d",
-   "43c0c05a-3477-43bc-a560-0b692c1f0366"
+   "43c0c05a-3477-43bc-a560-0b692c1f0366",
+   "8296dd76-1de3-4cbf-b87f-185a213d8258",
+   "9da2455a-5f35-41da-8e87-7f37ac2a466f",
+   "a73ed6ef-95d1-487b-bc3b-26cbe7df3b89",
+   "9996ec72-6c2b-4d0f-a0b3-2e0ae30e388e",
+   "4817d073-c75c-447f-8fad-17d6073ef368",
+   "e8183ca6-2f19-4ba6-b50e-fde2765baa59",
+   "db31cf79-0fdf-469c-adbe-16d30e7e051f",
+   "f7e04f9e-c06c-4319-aa58-55fd9f99a9a7",
+   "c61fd01e-ad39-4d6b-8633-3f98803f8f75",
+   "52485b87-15c2-44be-b302-124b551ef7dc",
+   "4d875da9-0611-433f-abf9-8cede03b3ae8",
+   "b59e9086-54c4-4599-8dcf-d69a07879740",
+   "c8f25338-f2f1-45cf-b0de-664869d3df6a",
+   "aee4b7ed-0b00-49c6-8b45-13fecc460c37",
+   "4531a524-b5d0-4283-8e62-1604cf89c24d",
+   "6d2bd880-4e27-4730-9693-c2a232557e50",
+   "21280e44-1419-4eba-8445-2a39db80dc0c",
+   "c760790d-0b9e-436d-b391-6196461a9190",
+   "607a14e2-2f2f-4575-bb03-22e8f246f260",
+   "7e7fea7e-1f84-4977-b673-300cf34f8835",
+   "12e5e5b0-837e-469d-b7d7-e6f3b81bb7a2",
+   "6d2cd6b7-8c69-4426-994e-715d256e492e",
+   "ed0e3cd5-2459-4ed1-836e-41f1b478c205",
+   "25db0068-2c6d-4fa4-8ae3-a8c815bb9290",
+   "80902c08-29ac-4211-b1c9-47814b6cbc94"
   ]
  },
  "postees": [
@@ -11071,6 +11115,14 @@
    "titre": "Senior Creative Specialist",
    "entreprise": "Jobgether (client non nommé)",
    "lien": "https://ch.linkedin.com/jobs/view/senior-creative-specialist-at-jobgether-4500147911"
+  },
+  {
+   "brief": 103,
+   "date": "2026-12-13",
+   "score": "✅",
+   "titre": "Head of Content",
+   "entreprise": "Jobgether (éditeur logiciel non nommé)",
+   "lien": "https://ch.linkedin.com/jobs/view/head-of-content-at-jobgether-4500142707"
   }
  ]
 }

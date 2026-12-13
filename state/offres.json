@@ -1,6 +1,6 @@
 {
  "_doc": "Source de vérité du job board artifact. Chaque run quotidien : ajouter les NOUVELLES offres publiées au brief, mettre à jour st (ouverte/fermee/incertaine) et jours des suivies, puis python3 state/build_board.py et republier l'artifact (même URL). Champs : d=date publication brief, b=n° brief, s=cible|solide|avoir, st=ouverte|fermee|incertaine, t=titre, c=entreprise, l=lieu, tx=taux, ct=contrat, xp=expérience exigée, u=lien verbatim (null=à retrouver), n=note/accroche, g=GenAI, cl=mention Claude, dl=deadline, suivi=pin re-checké quotidiennement, depuis=date première apparition pour les suivies",
- "maj": "2026-12-12",
+ "maj": "2026-12-13",
  "offres": [
   {
    "d": "2026-10-03",
@@ -7619,6 +7619,41 @@
     "5 ans minimum"
    ],
    "at": ""
+  },
+  {
+   "d": "2026-12-13",
+   "b": 103,
+   "st": "ouverte",
+   "cl": false,
+   "dl": null,
+   "s": "solide",
+   "t": "Head of Content",
+   "c": "Jobgether (éditeur logiciel non nommé)",
+   "l": "Remote Suisse",
+   "dist": "Remote",
+   "tx": "100%",
+   "ct": "n.p.",
+   "xp": "leadership en content marketing (années non chiffrées)",
+   "lg": "EN",
+   "g": true,
+   "u": "https://ch.linkedin.com/jobs/view/head-of-content-at-jobgether-4500142707",
+   "n": "Définir et piloter la stratégie de contenu d'un éditeur logiciel international : écriture, SEO et GEO, email, distribution ; outils d'IA pour la recherche, la production et l'optimisation des contenus.",
+   "fit": {
+    "m": 3,
+    "da": 1,
+    "ia": 2,
+    "pct": 66
+   },
+   "ms": [
+    "Stratégie de contenu",
+    "Outils IA de production",
+    "SEO / GEO"
+   ],
+   "inf": [
+    "Poste de lead",
+    "Client non nommé"
+   ],
+   "at": "IA appliquée au contenu et GEO au cœur du rôle."
   }
  ]
 }
