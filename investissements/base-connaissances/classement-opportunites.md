@@ -3949,3 +3949,82 @@ partie chère fut la première proposition, bâtie sur un titre de presse (R79, 
 > impraticabilité : **la classe d'actifs est atteignable par l'ETF, la chasse au titre ne l'est
 > pas**. Avec Thales mercredi, ça fait **trois des sept créneaux** dont le problème est
 > l'enveloppe. **À arbitrer dimanche**, et cette fois avec un relevé, pas une impression.*
+
+---
+
+# 🧱 SECTION NOUVELLE — LIGNES DÉTENUES *(créée le 13/12/2026)*
+
+> **Pourquoi cette section existe.** Jusqu'ici ce fichier ne suivait que **les candidates à l'achat
+> et les déclencheurs**. Conséquence établie par les faits de la quinzaine : **une position pouvait
+> se dégrader pendant des semaines sans jamais croiser une ligne du fichier** — MSFT, pire ligne de
+> la semaine du 05/12 et absente de cinq briefs ; Tesla, plus grosse position risquée et sans une
+> phrase de thèse en six semaines.
+>
+> **Règle : chaque ligne détenue porte ici une thèse et une condition de sortie, même quand elle ne
+> déclenche rien.** *Un classement qui n'enregistre que les idées d'achat ne sert pas à juger celui
+> qui le tient.*
+
+## 🚗 TESLA — *option sur l'autonomie, financée par un constructeur à 2,6 % de marge*
+**Thèse** : Tesla n'est pas un investissement automobile. **C'est une option d'achat sur l'autonomie
+et la robotique**, financée par un constructeur dont la marge opérationnelle est de **2,6 %**. Le
+résultat baisse de 43 % non parce que le métier se dégrade *(marge brute +160 pb à 19,6 %)* mais
+parce que **la R&D (+69 %) achète l'option**. *Sur un résultat annualisé d'environ 3,1 Md$, le cours
+de 349 $ n'est pas justifiable par l'automobile.*
+**Ce que l'émetteur ne donne pas** : aucun engagement ferme de CA, d'unités ni de date sur Optimus
+ou Cybercab. Repères **annoncés** : non-supervisé client ~T2 2027, Optimus externe ~fin 2027.
+
+**Conditions de sortie** *(écrites le 13/12, non déclenchées)* :
+- **A** — marge brute auto hors crédits **< 15 % deux trimestres consécutifs**, **ou** augmentation
+  de capital finançant Optimus/Cybercab. *L'option n'a de valeur que si le métier la paie.*
+- **B** — **report > 2 trimestres**, en communication officielle, du non-supervisé client ou des
+  livraisons Optimus. *Le temps est le coût d'une option ; c'est le mode de défaillance le plus
+  probable.*
+- **C** — un concurrent exploite un service **sans chauffeur, commercial, dans plusieurs métropoles
+  américaines** avant Tesla.
+
+**Taille** : 166,79 € · **46,6 % de la poche risquée** · 10,1 % du total · 67 % du plafond L.
+
+## ⚖️ NVIDIA — *condition du 18/11 déclenchée, proposition en attente*
+**Condition du 18/11 (SOCIÉTÉ)** : DÉCLENCHÉE le 10/12 — enquête du **ministère du Commerce**
+déclarée au 10-Q. **Proposition : céder la moitié (62,59 €), produit vers SWDA.**
+**Condition du 30/11 (COMPTES)** : **non déclenchée** — aucun retraitement.
+**Taille** : 125,19 € · 35,0 % de la poche risquée · 50 % de L.
+
+## 🪟 MICROSOFT — *à instruire*
+**Aucune thèse écrite.** 66,15 € · 18,5 % de la poche risquée · 27 % de L. *Pire ligne de la semaine
+du 05/12 (−8,69 %), meilleure quatre séances plus tard (+3,99 %). **Je ne prétends pas que la
+réforme est achevée : MSFT reste à instruire**, et l'écrire ici est ce qui m'empêchera de l'oublier
+comme je l'ai déjà fait.*
+
+## 🌍 LE CŒUR *(WPEA · VTI · SWDA)*
+**Thèse** : rang de référence du mètre commun — **diversification, pas sélection**. *Condition de
+sortie : aucune. C'est le point fixe contre lequel tout le reste est mesuré, et il n'a eu besoin
+d'aucune révision en six semaines, pendant que je révisais quatre fois un dossier satellite.*
+
+---
+
+## 🚨 TROU DE GARDE-FOU IDENTIFIÉ LE 13/12 — et la règle proposée
+```
+garde-fou R  :  risqué ÷ total   ≤ 25 %        →  mesure la POCHE contre le total
+plafond   L  :  min(5%(V+6000) ; 15%V)         →  mesure la LIGNE contre le total
+                AUCUN                          →  ne mesure une ligne DANS la poche
+```
+**Une poche de trois lignes dont une pèse 47 % est, en résultat, une seule ligne.** Et l'allègement
+Nvidia proposé porterait Tesla à **56,4 %**.
+
+> **Règle proposée : aucune ligne > 40 % de la poche risquée.** Appliquée aujourd'hui, elle
+> imposerait de céder **39,23 € de Tesla**.
+>
+> ⚠️ **Proposée PROSPECTIVEMENT.** *Une règle écrite aujourd'hui et exécutée aujourd'hui est une
+> vente déguisée en discipline. **Test anti-R80** : proposerais-je cette règle si Tesla était la
+> plus petite ligne ? **Oui** — le trou est structurel, deux garde-fous ancrés sur le total et
+> aucun sur la poche. **C'est ce test qui m'autorise à proposer la règle ; c'est l'absence de
+> déclencheur qui m'interdit de l'exécuter.*** Décision de Tanguy.
+
+## 🔎 Vallourec — question REMPLACÉE *(et non expirée)*
+**Ancienne** : « le problème américain est-il temporaire ? » — *attendue au mauvais endroit (R81)*.
+**Nouvelle** : **« la baisse du CA — 956 M$ contre 1 068 M$ — est-elle cyclique (capex pétrolier) ou
+structurelle (perte de parts) ? »** · **Test : la publication annuelle**, *dont je n'inscris pas la
+date tant que je ne l'ai pas vérifiée sur le calendrier Euronext.*
+**Au dossier** : 5,76 % du capital short par cinq fonds *(en hausse sur 30 jours)* · 23,75 % sous la
+MM200 · communiqué du 10/12 *(Cleanwell, mer du Nord)*.

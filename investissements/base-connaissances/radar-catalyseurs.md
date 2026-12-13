@@ -2979,3 +2979,20 @@ trancherait. Déclencheur secondaire : une guidance annuelle 2027 explicite.
 - **13/12 (demain)** : trois engagements — thèse Tesla · réforme « lignes détenues » · remplacement
   de la question Vallourec.
 - **31/12** : C056, **C061**, C069.
+
+## 13/12/2026 — PRÉPA · trois engagements honorés
+- ✅ **Thèse Tesla livrée** *(engagée le 08/12)* : option sur l'autonomie financée par un
+  constructeur à 2,6 % de marge opérationnelle. **Trois conditions de sortie écrites** (A :
+  autofinancement · B : glissement de dates > 2 trimestres · C : préemption par un concurrent).
+  **Aucune déclenchée — pas de vente** : on ne déclenche pas une condition le jour où on l'écrit.
+  **Dates à surveiller : non-supervisé client ~T2 2027 · Optimus externe ~fin 2027.**
+- ✅ **Question Vallourec REMPLACÉE** : « la baisse du CA (956 M$ contre 1 068 M$) est-elle cyclique
+  ou structurelle ? » · **test = publication annuelle**, *date non inscrite tant que non vérifiée
+  sur le calendrier Euronext (R81)*.
+- ✅ **Section « lignes détenues » créée** dans le classement. **MSFT reste à instruire.**
+- 🚨 **Garde-fou proposé** : aucune ligne > 40 % de la poche risquée *(Tesla 46,6 %, 56,4 % après
+  l'allègement Nvidia)*. **Prospectif, pas rétroactif.** Décision de Tanguy.
+- 🔔 **Proposition Nvidia en attente** : moitié = 62,59 €, condition du 18/11.
+- **31/12** : C056, **C061** *(il faut −3,82 % ; même si le seuil est touché avant, l'appel ne se
+  résout qu'à la clôture du 31 — leçon C068)*, C069.
+- **31/01/2027** : C074.
