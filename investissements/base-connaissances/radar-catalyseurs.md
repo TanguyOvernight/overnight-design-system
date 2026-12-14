@@ -2996,3 +2996,18 @@ trancherait. Déclencheur secondaire : une guidance annuelle 2027 explicite.
 - **31/12** : C056, **C061** *(il faut −3,82 % ; même si le seuil est touché avant, l'appel ne se
   résout qu'à la clôture du 31 — leçon C068)*, C069.
 - **31/01/2027** : C074.
+
+## 14/12/2026 — mise à jour
+- 🔴 **Fait DÉFAVORABLE à ma proposition Nvidia** : le procureur général **Todd Blanche** déclare
+  que **le DOJ n'a aucune preuve d'un crime commis par Huang**. Huang s'excuse auprès des élus et
+  annonce une **refonte des ventes de puces** *(remédiation)*. **La queue de risque la plus sévère
+  s'éloigne.** *Mais ma condition du 18/11 porte sur le ministère du COMMERCE, le dirigeant n'est
+  pas la société, et le pénal n'est pas la licence : **la proposition tient**.* ⚠️ *« Aucune preuve
+  à ce jour » n'est PAS « blanchi » — ne pas refaire C069.*
+- 🚗 **Tesla, condition B surveillée** : **annulation rapportée du processeur AI4.5**, report du
+  poids sur AI5/AI6, recrutement d'ingénieurs sur le site Samsung de Taylor *(contrat 16,5 Md$)*.
+  **NON déclenchée** — une annulation rapportée n'est pas un report officiel de date. *Dates de
+  référence : non-supervisé client ~T2 2027 · Optimus externe ~fin 2027.*
+- 🔔 **Proposition Nvidia** : moitié = 62,59 €, produit vers SWDA. **En attente.**
+- 🚨 **Garde-fou proposé** *(13/12)* : aucune ligne > 40 % de la poche risquée. **En attente.**
+- **31/12** : C056, **C061**, C069 · **31/01/2027** : C074.
