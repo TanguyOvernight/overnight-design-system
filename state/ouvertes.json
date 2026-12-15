@@ -408,6 +408,28 @@
    "premiere_apparition": "2026-12-05",
    "dernier_check": "2026-12-09",
    "statut": "en ligne (talent.com 200, non expirée) — vérif manuelle, hors recheck.py"
+  },
+  {
+   "id": "jobgether-aiccprod",
+   "titre": "AI Content Creator & Production Specialist",
+   "entreprise": "Jobgether (client non nommé)",
+   "lieu": "Remote Suisse",
+   "score": "🎯",
+   "lien": "https://ch.linkedin.com/jobs/view/ai-content-creator-production-specialist-at-jobgether-4501246620",
+   "premiere_apparition": "2026-12-15",
+   "dernier_check": "2026-12-15",
+   "statut": "en ligne (API guest 200 ✔ 15.12)"
+  },
+  {
+   "id": "jobgether-headofcontent",
+   "titre": "Head of Content",
+   "entreprise": "Jobgether (éditeur logiciel non nommé)",
+   "lieu": "Remote Suisse",
+   "score": "✅",
+   "lien": "https://ch.linkedin.com/jobs/view/head-of-content-at-jobgether-4500142707",
+   "premiere_apparition": "2026-12-13",
+   "dernier_check": "2026-12-13",
+   "statut": "en ligne (API guest 200 ✔ 13.12)"
   }
  ]
 }

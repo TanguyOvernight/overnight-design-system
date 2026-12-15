@@ -1,6 +1,6 @@
 {
  "_doc": "Source de vérité du job board artifact. Chaque run quotidien : ajouter les NOUVELLES offres publiées au brief, mettre à jour st (ouverte/fermee/incertaine) et jours des suivies, puis python3 state/build_board.py et republier l'artifact (même URL). Champs : d=date publication brief, b=n° brief, s=cible|solide|avoir, st=ouverte|fermee|incertaine, t=titre, c=entreprise, l=lieu, tx=taux, ct=contrat, xp=expérience exigée, u=lien verbatim (null=à retrouver), n=note/accroche, g=GenAI, cl=mention Claude, dl=deadline, suivi=pin re-checké quotidiennement, depuis=date première apparition pour les suivies",
- "maj": "2026-12-14",
+ "maj": "2026-12-15",
  "offres": [
   {
    "d": "2026-10-03",
@@ -7654,6 +7654,107 @@
     "Client non nommé"
    ],
    "at": "IA appliquée au contenu et GEO au cœur du rôle."
+  },
+  {
+   "d": "2026-12-15",
+   "b": 105,
+   "st": "ouverte",
+   "cl": false,
+   "dl": null,
+   "s": "cible",
+   "t": "AI Content Creator & Production Specialist",
+   "c": "Jobgether (client non nommé)",
+   "l": "Remote Suisse",
+   "dist": "Remote",
+   "tx": "100%",
+   "ct": "n.p.",
+   "xp": "3+ ans",
+   "lg": "EN",
+   "g": true,
+   "u": "https://ch.linkedin.com/jobs/view/ai-content-creator-production-specialist-at-jobgether-4501246620",
+   "n": "Piloter la production de contenus de bout en bout avec l'IA générative : vidéo, graphisme et multimédia via ChatGPT, Higgsfield, Runway, Sora, Firefly, Canva, Midjourney ; construire les workflows et templates de production IA ; veille sur les outils créatifs IA.",
+   "fit": {
+    "m": 2,
+    "da": 3,
+    "ia": 3,
+    "pct": 80
+   },
+   "ms": [
+    "Production de contenus par IA générative",
+    "Vidéo et graphisme",
+    "Workflows de production IA"
+   ],
+   "inf": [
+    "Client non nommé"
+   ],
+   "at": "Le cœur de ton profil créa + IA."
+  },
+  {
+   "d": "2026-12-15",
+   "b": 105,
+   "st": "ouverte",
+   "cl": false,
+   "dl": null,
+   "s": "solide",
+   "t": "Performance Marketing Manager (Romandie)",
+   "c": "EVOK - altern8 SA (services IT)",
+   "l": "Renens",
+   "dist": "5 km",
+   "tx": "100%",
+   "ct": "n.p.",
+   "xp": "4+ ans en performance marketing",
+   "lg": "FR",
+   "g": true,
+   "u": "https://ch.linkedin.com/jobs/view/performance-marketing-manager-at-evok-altern8-sa-4501994823",
+   "n": "Générer des leads qualifiés pour des services IT en Suisse romande : campagnes payantes, contenu et organique, marketing automation (Salesforce), visibilité dans les réponses des outils d'IA, lancement d'une nouvelle marque.",
+   "fit": {
+    "m": 2,
+    "da": 1,
+    "ia": 2,
+    "pct": 58
+   },
+   "ms": [
+    "Performance et génération de leads",
+    "Contenu assisté par IA",
+    "Lancement de marque"
+   ],
+   "inf": [
+    "Orienté performance et lead gen B2B"
+   ],
+   "at": "Lancement d'une nouvelle marque et contenu assisté par IA cités."
+  },
+  {
+   "d": "2026-12-15",
+   "b": 105,
+   "st": "ouverte",
+   "cl": false,
+   "dl": null,
+   "s": "avoir",
+   "t": "Assistant·e Administration et Communications",
+   "c": "Collège Champittet (Nord Anglia)",
+   "l": "Pully",
+   "dist": "4 km",
+   "tx": "100%",
+   "ct": "n.p.",
+   "xp": "bachelor EHL/CREA/SAWI",
+   "lg": "FR + EN",
+   "g": false,
+   "u": "https://ch.linkedin.com/jobs/view/assistant-e-administration-et-communications-at-coll%C3%A8ge-champittet-4501242708",
+   "n": "Assister l'administration et la communication d'une école internationale : mise en ligne des informations, communications et articles, base de données, accueil.",
+   "fit": {
+    "m": 1,
+    "da": 0,
+    "ia": 0,
+    "pct": 38
+   },
+   "ms": [
+    "Communication scolaire",
+    "Administration"
+   ],
+   "inf": [
+    "Poste surtout administratif"
+   ],
+   "at": ""
   }
  ]
 }

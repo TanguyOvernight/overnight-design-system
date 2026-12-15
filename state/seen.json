@@ -1,7 +1,7 @@
 {
  "_doc": "État persistant de déduplication. vus = liens/ids déjà rencontrés par source. postees = offres envoyées dans Slack. La clé primaire est toujours le lien/id, jamais la date.",
  "maj": "2026-11-27",
- "dernier_brief": 104,
+ "dernier_brief": 105,
  "vus": {
   "jobup": [
    "https://www.jobup.ch/fr/emplois/detail/e0d84c8f-749d-4fc8-bfe4-c2d090384441/",
@@ -1634,7 +1634,8 @@
    "18ac8f97-f965-4d12-a4fa-648f3fb26313",
    "accece68-3910-4464-823b-b70c1c891070",
    "0318742a-993e-4a71-9e4f-15087a395cbe",
-   "72138369-4966-43af-8589-d3eba9cb6806"
+   "72138369-4966-43af-8589-d3eba9cb6806",
+   "548d753c-2299-4a91-a0fb-0a90e0e1377b"
   ],
   "ats_employeurs": [
    "https://recrutement.eben-hezer.ch/jobs/7602918-responsable-communication-et-recherche-de-fonds",
@@ -6075,7 +6076,59 @@
    "4499178814",
    "4501920899",
    "4499907182",
-   "4500196779"
+   "4500196779",
+   "4501242708",
+   "4499991179",
+   "4501994823",
+   "4501934813",
+   "4500300841",
+   "4501981485",
+   "4501410242",
+   "4501299655",
+   "4501206462",
+   "4501425276",
+   "4500311762",
+   "4501239168",
+   "4501970577",
+   "4500960778",
+   "4502258214",
+   "4502200674",
+   "4501284973",
+   "4501988208",
+   "4501244735",
+   "4500990205",
+   "4501990388",
+   "4501993037",
+   "4502205725",
+   "4501286433",
+   "4501966678",
+   "4500313447",
+   "4501958630",
+   "4501999533",
+   "4499954741",
+   "4502203377",
+   "4501244462",
+   "4500969387",
+   "4502221612",
+   "4501211119",
+   "4501266366",
+   "4499997363",
+   "4499959495",
+   "4500687608",
+   "4500313424",
+   "4501246620",
+   "4499959405",
+   "4502255457",
+   "4501963298",
+   "4500320077",
+   "4501965784",
+   "4501937649",
+   "4499988685",
+   "4501208899",
+   "4501405573",
+   "4501240703",
+   "4502222202",
+   "4501923751"
   ],
   "chuv": [
    "https://recrutement.chuv.ch/vacancy/motion-designer-videaste-au-sein-du-service-de-communication-316433.html"
@@ -8455,7 +8508,23 @@
    "67ed3aa6-0654-4c70-8a18-39628cc6c2e0",
    "e936cea0-9bb0-4759-b8f0-e4b019cc81fc",
    "13984d80-495b-4e92-82c8-7de485a827b3",
-   "e15c5ab2-1979-40c1-b697-a6e9650ffba8"
+   "e15c5ab2-1979-40c1-b697-a6e9650ffba8",
+   "ac3893f4-88ea-42f5-98ec-05e321608067",
+   "0c0ce026-0a63-4f6d-891c-6756b155165b",
+   "f9bdc60f-6f7c-4fbd-b38c-a65c1bf38b19",
+   "82a803c8-d52b-4826-a706-9376eeccd27b",
+   "deeb92a2-79fc-4e1d-ad2d-14bc0f50313b",
+   "fd3acf84-20ba-4f43-a0b5-2a9ef092fc57",
+   "af9a7298-9bc6-4b21-b1d8-c7f54d417f29",
+   "f9aea81b-35b7-4e22-9a05-44124dacb008",
+   "2e9fd1b1-da09-4bad-998c-683f85991fb5",
+   "6826224f-9b25-4874-87a8-0f33b817c531",
+   "0420836a-5ab1-416b-bd26-f015a6eb2278",
+   "d1cfe43f-2c0d-465d-b8d0-f1d13f043c8c",
+   "8cac21aa-11d1-436c-a297-ebab7128510f",
+   "d4c6b089-44c6-4c00-81fe-70c7230d4b3c",
+   "bec52da0-e5bf-4635-b18f-d5cf6629243d",
+   "95e5d6aa-6502-44db-88e7-c5d622165f67"
   ]
  },
  "postees": [
@@ -11187,6 +11256,30 @@
    "titre": "Head of Content",
    "entreprise": "Jobgether (éditeur logiciel non nommé)",
    "lien": "https://ch.linkedin.com/jobs/view/head-of-content-at-jobgether-4500142707"
+  },
+  {
+   "brief": 105,
+   "date": "2026-12-15",
+   "score": "🎯",
+   "titre": "AI Content Creator & Production Specialist",
+   "entreprise": "Jobgether (client non nommé)",
+   "lien": "https://ch.linkedin.com/jobs/view/ai-content-creator-production-specialist-at-jobgether-4501246620"
+  },
+  {
+   "brief": 105,
+   "date": "2026-12-15",
+   "score": "✅",
+   "titre": "Performance Marketing Manager (Romandie)",
+   "entreprise": "EVOK - altern8 SA (services IT)",
+   "lien": "https://ch.linkedin.com/jobs/view/performance-marketing-manager-at-evok-altern8-sa-4501994823"
+  },
+  {
+   "brief": 105,
+   "date": "2026-12-15",
+   "score": "👀",
+   "titre": "Assistant·e Administration et Communications",
+   "entreprise": "Collège Champittet (Nord Anglia)",
+   "lien": "https://ch.linkedin.com/jobs/view/assistant-e-administration-et-communications-at-coll%C3%A8ge-champittet-4501242708"
   }
  ]
 }
