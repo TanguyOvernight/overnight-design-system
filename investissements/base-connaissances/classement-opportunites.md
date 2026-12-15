@@ -4028,3 +4028,35 @@ structurelle (perte de parts) ? »** · **Test : la publication annuelle**, *don
 date tant que je ne l'ai pas vérifiée sur le calendrier Euronext.*
 **Au dossier** : 5,76 % du capital short par cinq fonds *(en hausse sur 30 jours)* · 23,75 % sous la
 MM200 · communiqué du 10/12 *(Cleanwell, mer du Nord)*.
+
+---
+
+# 📅 15/12/2026 — mardi · la concentration s'aggrave PAR LA HAUSSE *(clôtures du 14/12)*
+
+**Aucun changement de rang.** Le mouvement du jour est dans la section « lignes détenues ».
+
+## ⚠️ Tesla — 48,3 % de la poche risquée, et ça monte parce qu'elle monte
+```
+13/12   46,6 % de la poche risquée
+14/12   48,3 %   ·   70 % de son plafond L   ·   58,1 % si l'allègement Nvidia est exécuté
+```
+Tesla **+3,84 %** le 14/12 pendant que Nvidia perdait **3,07 %**.
+> 🔑 **Une concentration peut s'aggraver par la HAUSSE de la ligne concentrée** — et c'est
+> contre-intuitif : *on surveille les concentrations qui font mal, pas celles qui font plaisir.*
+> **Le garde-fou proposé le 13/12 (aucune ligne > 40 % de la poche) gagne en pertinence sans
+> qu'aucun fait défavorable ne soit survenu.** Décision chez Tanguy, règle toujours prospective.
+
+**Les trois conditions de sortie du 13/12 restent NON déclenchées.** *La ligne s'est même améliorée
+de 6 € sur la séance (PV −11,80 € → −5,78 €).*
+
+## 🪟 Microsoft — toujours aucune thèse, et c'est la troisième fois que je l'écris
+**−2,66 % le 14/12**, 18 % de la poche risquée. *Je l'ai notée « à instruire » le 13/12 en créant
+cette section. **Deux jours plus tard c'est encore vrai**, et répéter sans faire est exactement le
+mécanisme décrit le 08/12 à propos de Tesla — qui avait mis six semaines. **À instruire avant la
+fin de la semaine, sans quoi cette section ne vaudra pas mieux que l'ancienne.***
+
+## 💤 Eli Lilly — le multiple se détend, mais par le mauvais côté
+**1 363,35 $ · PER 44,26** contre 46,37 le 08/12 → il manque **−25,4 %** *(contre −28,8 %)*.
+> *Le PER se rapproche **par la baisse du cours**, pas par la hausse des bénéfices. **Ce n'est pas
+> la même chose et ça ne réarme rien** : un multiple qui se détend parce que le marché doute n'est
+> pas un multiple qui se détend parce que l'entreprise gagne plus. **Dormante.***

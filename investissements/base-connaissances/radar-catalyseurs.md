@@ -3011,3 +3011,16 @@ trancherait. Déclencheur secondaire : une guidance annuelle 2027 explicite.
 - 🔔 **Proposition Nvidia** : moitié = 62,59 €, produit vers SWDA. **En attente.**
 - 🚨 **Garde-fou proposé** *(13/12)* : aucune ligne > 40 % de la poche risquée. **En attente.**
 - **31/12** : C056, **C061**, C069 · **31/01/2027** : C074.
+
+## 15/12/2026 — mise à jour
+- 🎯 **C061 : il ne faut plus que −2,70 %** *(S&P 6 984,58, sous 7 000 pour la première fois)*.
+  **Note de référence inchangée à 10 %** ; **croyance courante journalisée à ~40 %** — nouveau
+  dispositif à deux nombres, la note engage et la croyance informe.
+- ⚠️ **Tesla : 48,3 % de la poche risquée** *(46,6 % la veille)*, **58,1 % après l'allègement**.
+  La concentration **s'aggrave par la hausse** : +3,84 % pendant que Nvidia perd 3,07 %.
+  Conditions de sortie du 13/12 **non déclenchées**.
+- 🪟 **Microsoft : toujours aucune thèse.** Troisième mention. **À instruire avant la fin de semaine.**
+- 💤 **Eli Lilly : PER 44,26** *(46,37 le 08/12)* — se rapproche **par la baisse du cours**, ne
+  réarme rien.
+- 🔔 **Proposition Nvidia en attente** · 🚨 **garde-fou « 40 % de la poche » en attente**.
+- **31/12** : C056, **C061**, C069 · **31/01/2027** : C074.

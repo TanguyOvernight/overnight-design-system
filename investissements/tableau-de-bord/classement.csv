@@ -1,11 +1,12 @@
 rang,candidat,cours,devise,seuil,statut
-1,Cœur World (WPEA),6.95,€,,ACHAT — 43 parts = 298.85 € (ordre gratuit de décembre) · R 26.54 % → 21.73 % · 54 jours
-2,STMicroelectronics,38.17,€,42 (SUSPENDU),SUSPENDU — 9.12 % sous le seuil · -4.10 % sur la semaine
-3,Eli Lilly,1374.86,$,PER 33,DORMANTE — -3.46 % sur la semaine
+1,Cœur World (WPEA),6.92,€,,ACHAT — 43 parts = 297.56 € (ordre gratuit de décembre) · R 26.67 % → 21.83 % · 57 jours · plus bas depuis le 24/11
+2,STMicroelectronics,37.96,€,42 (SUSPENDU),SUSPENDU — 9.62 % sous le seuil, aucun fait emetteur date
+3,Eli Lilly,1363.35,$,PER 33,DORMANTE — PER 44.26 contre 46.37 le 08/12 · il manque -25.4 % · le PER se rapproche PAR LA BAISSE DU COURS et non par la hausse des benefices : ne rearme rien
 4,Magnum Ice Cream,,€,,Dormant
-radar,Vallourec,15.25,€,,RADAR CORRIGE — il Y AVAIT un communique le 10/12 (revetement Cleanwell, mer du Nord) : mon « aucun fait publie » etait FAUX · baisse du 11/12 due au Brent et au SBF 120, pas au titre · 5.76 % du capital vendu a decouvert par cinq fonds · question a REMPLACER le 13/12
-non instruite,Sanofi,,€,,NON INSTRUITE — T1 n'est pas un verdict
+radar,Vallourec,15.16,€,,RADAR — question REMPLACEE le 13/12 : la baisse du CA (956 M$ contre 1 068 M$) est-elle cyclique ou structurelle ? · test a la publication annuelle, date non verifiee
+non instruite,Sanofi,98.24,€,,NON INSTRUITE — T1 n'est pas un verdict
 eliminee T7,Thales,,€,,ELIMINEE le 09/12 sur ACHETABILITE
 tuée,ICAPE Holding,,€,,TUÉE le 13/11
-proposition,Nvidia (ligne detenue),127.53,$,,PROPOSITION MAINTENUE — moitie = 62.59 € · condition du 18/11 · produit vers SWDA
-these manquante,Tesla (ligne detenue),349.17,$,,PIRE LIGNE DE LA SEMAINE -14.97 % · 46.6 % du risque (56.4 % apres allegement) · THESE LIVREE LE 13/12
+proposition,Nvidia (ligne detenue),123.62,$,,PROPOSITION MAINTENUE — moitie = 60.54 € · condition du 18/11 · produit vers SWDA
+these ecrite,Tesla (ligne detenue),362.57,$,,48.3 % de la poche risquee (58.1 % apres l'allegement Nvidia) · these et 3 conditions ecrites le 13/12, AUCUNE declenchee · la concentration s'aggrave par la hausse
+these manquante,Microsoft (ligne detenue),428.19,$,,AUCUNE THESE ECRITE — reste a instruire

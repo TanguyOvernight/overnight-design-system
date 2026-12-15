@@ -5167,3 +5167,50 @@ si C061 échoue       Brier = 0,10²        = 0,01   ← le meilleur jamais insc
 ## 📊 État du registre au 11/12/2026
 **22 résolus · Brier moyen 0,2529.** **14 ouverts**, dont **C061** *(10 %, 31/12 — il faut
 −3,56 %)*, **C056** *(31/12)*, **C069** *(78 %, 31/12, ROUVERT)* et **C074** *(20 %, 31/01/2027)*.
+
+---
+
+# 📅 15/12/2026 — 🔴 un défaut de CONCEPTION du registre, nommé
+
+```
+C061 : « S&P 500 ≤ 6 795,99 au 31/12/2026 »   ·   note de référence = 10 %
+04/12  il fallait −6,87 %       11/12  il fallait −3,82 %
+10/12  il fallait −3,56 %       14/12  il faut   −2,70 %   (S&P 6 984,58, sous 7 000)
+```
+
+## Ce que j'ai écrit quatre matins de suite, et ce qu'il manquait
+J'ai défendu « je ne révise pas » comme une vertu. **C'est pour moitié une vertu et pour moitié une
+limite de ce registre.**
+```
+prévision de référence   10 %    ← notée au Brier à la butée · elle engage
+croyance actuelle       ~40 %    ← ce que je pense vraiment · non notée, non dite jusqu'ici
+```
+> ☠️ *Si je changeais la note en route, le Brier mesurerait ma **vitesse de mise à jour** et non ma
+> **qualité de prévision** — cet argument reste vrai. **Mais un prévisionniste qui refuse de bouger
+> quand la variable d'état bouge n'est pas discipliné, il est en retard.** Ce que le registre
+> m'interdit, c'est de changer la note ; **ça ne m'autorise pas à laisser croire que je crois
+> encore 10 %.***
+
+## Le correctif — applicable aux appels enregistrés à partir d'aujourd'hui
+**Deux nombres par appel :**
+1. **Prévision initiale** — fixée à l'ouverture, **notée au Brier à la butée**, jamais modifiable.
+2. **Croyance courante** — journalisée à chaque mouvement significatif de la variable d'état,
+   **jamais notée**, et comparée *a posteriori* à l'initiale pour mesurer si je suis lent ou
+   volage.
+
+> 🔑 **Le défaut n'était pas que je ne révise pas : c'est que ce registre m'oblige à choisir entre
+> être noté et être sincère.** *Et la seconde colonne crée son propre test : si mes croyances
+> courantes battent systématiquement mes prévisions initiales, mes prévisions initiales sont
+> mauvaises ; si elles les suivent docilement, je ne fais que commenter le prix.*
+
+## C061 — ce qui ne change pas
+**Note : 10 %.** **Brier si VRAI : 0,8100** *(le pire du registre, moyenne 0,2529)* ·
+**si FAUX : 0,0100** *(le meilleur jamais inscrit)*.
+> *Et je le mériterai — **non parce que ma règle est mauvaise, mais parce que ma prévision
+> initiale l'était.** Les quatre briefs précédents défendaient la règle en laissant croire que la
+> prévision tenait encore : **c'est cette ambiguïté-là que je corrige, pas la note.***
+
+## 📊 État du registre au 15/12/2026
+**22 résolus · Brier moyen 0,2529.** **14 ouverts**, dont **C061** *(note 10 %, croyance courante
+~40 %, butée 31/12)*, **C056** *(31/12)*, **C069** *(78 %, 31/12, ROUVERT)*, **C074** *(20 %,
+31/01/2027)*.
