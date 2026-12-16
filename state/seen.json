@@ -1,7 +1,7 @@
 {
  "_doc": "État persistant de déduplication. vus = liens/ids déjà rencontrés par source. postees = offres envoyées dans Slack. La clé primaire est toujours le lien/id, jamais la date.",
  "maj": "2026-11-27",
- "dernier_brief": 105,
+ "dernier_brief": 106,
  "vus": {
   "jobup": [
    "https://www.jobup.ch/fr/emplois/detail/e0d84c8f-749d-4fc8-bfe4-c2d090384441/",
@@ -1635,7 +1635,9 @@
    "accece68-3910-4464-823b-b70c1c891070",
    "0318742a-993e-4a71-9e4f-15087a395cbe",
    "72138369-4966-43af-8589-d3eba9cb6806",
-   "548d753c-2299-4a91-a0fb-0a90e0e1377b"
+   "548d753c-2299-4a91-a0fb-0a90e0e1377b",
+   "b2090fa0-3b0f-48ca-8eed-c11fbd5b4fe6",
+   "222fcb0a-1b3d-472f-9b3b-de8ca53b5a5d"
   ],
   "ats_employeurs": [
    "https://recrutement.eben-hezer.ch/jobs/7602918-responsable-communication-et-recherche-de-fonds",
@@ -6128,7 +6130,36 @@
    "4501405573",
    "4501240703",
    "4502222202",
-   "4501923751"
+   "4501923751",
+   "4500751670",
+   "4502697753",
+   "4500738878",
+   "4501876015",
+   "4500390862",
+   "4502696782",
+   "4502703548",
+   "4501485018",
+   "4502647291",
+   "4501490279",
+   "4501476481",
+   "4502637547",
+   "4502648205",
+   "4502724845",
+   "4500745127",
+   "4501458370",
+   "4501885649",
+   "4501444902",
+   "4501807958",
+   "4501862510",
+   "4502648232",
+   "4500381820",
+   "4503053226",
+   "4501456426",
+   "4501445329",
+   "4500777756",
+   "4503055153",
+   "4499960811",
+   "4501254966"
   ],
   "chuv": [
    "https://recrutement.chuv.ch/vacancy/motion-designer-videaste-au-sein-du-service-de-communication-316433.html"
@@ -6328,7 +6359,10 @@
    "bf96e90182981d92",
    "1d3e44923a04c2d5",
    "b7c8b0452b4e957e",
-   "2d13ab2cb53e7251"
+   "2d13ab2cb53e7251",
+   "75f5747bc34f6c27",
+   "c8b7222603d09e4d",
+   "73decb5a4299824b"
   ],
   "jobroom": [
    "6ce0fade-e7cd-41e3-9327-208a9b3f763d",
@@ -8524,7 +8558,34 @@
    "8cac21aa-11d1-436c-a297-ebab7128510f",
    "d4c6b089-44c6-4c00-81fe-70c7230d4b3c",
    "bec52da0-e5bf-4635-b18f-d5cf6629243d",
-   "95e5d6aa-6502-44db-88e7-c5d622165f67"
+   "95e5d6aa-6502-44db-88e7-c5d622165f67",
+   "353d57f0-0b44-4b39-bee3-a82251db0ee2",
+   "8b09ba3d-8c35-4339-930f-07d3c4f1cdc4",
+   "e82850ae-602e-412c-9bfd-8532c646fb7e",
+   "7c49dfe1-7fe2-495a-9a9c-adbf06def5df",
+   "adec2557-8b53-4231-ab0e-fb68dc16d21a",
+   "3d564091-06fa-4c9f-b4cc-03c796802d9b",
+   "00eaac3b-179c-4422-ab1f-4a4ee1f2955b",
+   "58f60823-ef07-4299-89b1-ce57770e672f",
+   "6ce778f9-8345-47e2-b717-05549c56cb7b",
+   "af5b628f-614d-4e40-a9e8-adaaba3db63b",
+   "6944e271-7251-48d5-afb2-80e202d0e33f",
+   "987f4e7f-3f21-442d-964a-eb63c71984b4",
+   "02ccab7c-5076-409d-b6cd-a64ab835e2e4",
+   "407f0537-8183-4f95-8638-eddac0bf87cf",
+   "62288d8b-c6a1-49f8-82ac-b41094630914",
+   "5bb4a0fc-7ffd-4f6a-a34b-ba65597120d3",
+   "55a0fba1-fda0-4dfc-9a22-9660dc8f796c",
+   "89cd40b9-d626-4655-88eb-816f8b253b75",
+   "98c6fc07-4f3e-4bb0-a6eb-52c36d266428",
+   "7eaaf708-e45c-49a2-a3dc-6dd06901fc5a",
+   "3351b62f-0d1c-4b3a-92ff-093081913570",
+   "f028f97e-2c17-4888-a09b-a620276c658d",
+   "60618751-f627-4008-9e87-c49e4c4e0fab",
+   "926770ae-0031-4c22-acc2-8da3ab94a6f9",
+   "41622ad9-4c4c-4185-b602-4959aed6f194",
+   "2abe1417-9bd2-4fdb-82ca-203c99fe8807",
+   "8319c455-3836-48a4-a8bd-28068b6673fc"
   ]
  },
  "postees": [
@@ -11280,6 +11341,30 @@
    "titre": "Assistant·e Administration et Communications",
    "entreprise": "Collège Champittet (Nord Anglia)",
    "lien": "https://ch.linkedin.com/jobs/view/assistant-e-administration-et-communications-at-coll%C3%A8ge-champittet-4501242708"
+  },
+  {
+   "brief": 106,
+   "date": "2026-12-16",
+   "score": "🎯",
+   "titre": "Course Copywriter — The Rundown (formation IA)",
+   "entreprise": "Jobgether pour The Rundown",
+   "lien": "https://ch.linkedin.com/jobs/view/course-copywriter-the-rundown-at-jobgether-4501456426"
+  },
+  {
+   "brief": 106,
+   "date": "2026-12-16",
+   "score": "✅",
+   "titre": "Midweight Creative Designer",
+   "entreprise": "Jobgether (client non nommé)",
+   "lien": "https://ch.linkedin.com/jobs/view/midweight-creative-designer-at-jobgether-4501444902"
+  },
+  {
+   "brief": 106,
+   "date": "2026-12-16",
+   "score": "👀",
+   "titre": "Content Writer (remote)",
+   "entreprise": "Torentify / Jobgether (client non nommé)",
+   "lien": "https://ch.linkedin.com/jobs/view/content-writer-wfh-at-torentify-4503053226"
   }
  ]
 }

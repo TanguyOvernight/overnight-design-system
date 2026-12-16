@@ -1,6 +1,6 @@
 {
  "_doc": "Source de vérité du job board artifact. Chaque run quotidien : ajouter les NOUVELLES offres publiées au brief, mettre à jour st (ouverte/fermee/incertaine) et jours des suivies, puis python3 state/build_board.py et republier l'artifact (même URL). Champs : d=date publication brief, b=n° brief, s=cible|solide|avoir, st=ouverte|fermee|incertaine, t=titre, c=entreprise, l=lieu, tx=taux, ct=contrat, xp=expérience exigée, u=lien verbatim (null=à retrouver), n=note/accroche, g=GenAI, cl=mention Claude, dl=deadline, suivi=pin re-checké quotidiennement, depuis=date première apparition pour les suivies",
- "maj": "2026-12-15",
+ "maj": "2026-12-16",
  "offres": [
   {
    "d": "2026-10-03",
@@ -7753,6 +7753,106 @@
    ],
    "inf": [
     "Poste surtout administratif"
+   ],
+   "at": ""
+  },
+  {
+   "d": "2026-12-16",
+   "b": 106,
+   "st": "ouverte",
+   "cl": false,
+   "dl": null,
+   "s": "cible",
+   "t": "Course Copywriter — The Rundown (formation IA)",
+   "c": "Jobgether pour The Rundown",
+   "l": "Remote Suisse",
+   "dist": "Remote",
+   "tx": "100%",
+   "ct": "n.p.",
+   "xp": "aucune durée exigée",
+   "lg": "EN",
+   "g": true,
+   "u": "https://ch.linkedin.com/jobs/view/course-copywriter-the-rundown-at-jobgether-4501456426",
+   "n": "Concevoir et écrire des cours qui aident le grand public à comprendre et appliquer l'intelligence artificielle, de l'idée au lancement ; contenus pédagogiques et marketing des cours.",
+   "fit": {
+    "m": 2,
+    "da": 1,
+    "ia": 3,
+    "pct": 76
+   },
+   "ms": [
+    "Écriture pédagogique",
+    "Vulgarisation IA",
+    "Pilotage de cours de bout en bout"
+   ],
+   "inf": [
+    "Anglais natif ou quasi attendu"
+   ],
+   "at": "The Rundown est un média de référence sur l'IA : ton usage avancé de Claude est un vrai atout ici."
+  },
+  {
+   "d": "2026-12-16",
+   "b": 106,
+   "st": "ouverte",
+   "cl": false,
+   "dl": null,
+   "s": "solide",
+   "t": "Midweight Creative Designer",
+   "c": "Jobgether (client non nommé)",
+   "l": "Remote Suisse",
+   "dist": "Remote",
+   "tx": "100%",
+   "ct": "n.p.",
+   "xp": "midweight (≈3-5 ans)",
+   "lg": "EN",
+   "g": true,
+   "u": "https://ch.linkedin.com/jobs/view/midweight-creative-designer-at-jobgether-4501444902",
+   "n": "Créer expériences digitales, campagnes et contenus (web, produit, social, CRM, promo) au sein d'une équipe design ; outils créatifs IA pour explorer, générer des images et accélérer la production.",
+   "fit": {
+    "m": 1,
+    "da": 3,
+    "ia": 2,
+    "pct": 66
+   },
+   "ms": [
+    "Design de campagnes",
+    "Génération d'images IA",
+    "Web et social"
+   ],
+   "inf": [
+    "Client non nommé"
+   ],
+   "at": ""
+  },
+  {
+   "d": "2026-12-16",
+   "b": 106,
+   "st": "ouverte",
+   "cl": false,
+   "dl": null,
+   "s": "avoir",
+   "t": "Content Writer (remote)",
+   "c": "Torentify / Jobgether (client non nommé)",
+   "l": "Remote Suisse",
+   "dist": "Remote",
+   "tx": "100%",
+   "ct": "n.p.",
+   "xp": "2+ ans",
+   "lg": "EN",
+   "g": false,
+   "u": "https://ch.linkedin.com/jobs/view/content-writer-wfh-at-torentify-4503053226",
+   "n": "Rédiger en anglais articles de blog, textes de site, landing pages et supports marketing pour des clients.",
+   "fit": {
+    "m": 2,
+    "da": 0,
+    "ia": 0,
+    "pct": 45
+   },
+   "ms": [
+    "Rédaction web en anglais"
+   ],
+   "inf": [
+    "Contenu en anglais pour des clients, peu de détails"
    ],
    "at": ""
   }
