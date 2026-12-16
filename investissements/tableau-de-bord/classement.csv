@@ -1,12 +1,12 @@
 rang,candidat,cours,devise,seuil,statut
-1,Cœur World (WPEA),6.92,€,,ACHAT — 43 parts = 297.56 € (ordre gratuit de décembre) · R 26.67 % → 21.83 % · 57 jours · plus bas depuis le 24/11
-2,STMicroelectronics,37.96,€,42 (SUSPENDU),SUSPENDU — 9.62 % sous le seuil, aucun fait emetteur date
-3,Eli Lilly,1363.35,$,PER 33,DORMANTE — PER 44.26 contre 46.37 le 08/12 · il manque -25.4 % · le PER se rapproche PAR LA BAISSE DU COURS et non par la hausse des benefices : ne rearme rien
+1,Cœur World (WPEA),6.81,€,,ACHAT — 44 parts = 299.64 € (ordre gratuit de décembre) · R 26.82 % → 21.88 % · 58 jours · une part de plus qu'hier pour le meme argent
+2,STMicroelectronics,37.38,€,42 (SUSPENDU),SUSPENDU — 11.00 % sous le seuil, aucun fait emetteur date
+3,Eli Lilly,1347.48,$,PER 33,DORMANTE — PER ~43.8, se rapproche par la baisse du cours
 4,Magnum Ice Cream,,€,,Dormant
-radar,Vallourec,15.16,€,,RADAR — question REMPLACEE le 13/12 : la baisse du CA (956 M$ contre 1 068 M$) est-elle cyclique ou structurelle ? · test a la publication annuelle, date non verifiee
-non instruite,Sanofi,98.24,€,,NON INSTRUITE — T1 n'est pas un verdict
-eliminee T7,Thales,,€,,ELIMINEE le 09/12 sur ACHETABILITE
+radar,Vallourec,15.08,€,,RADAR — question remplacee le 13/12 : baisse du CA cyclique ou structurelle ? test a la publication annuelle
+non instruite,Sanofi,,€,,NON INSTRUITE
+eliminee T7,Thales,271.50,€,,ELIMINEE sur ACHETABILITE — 1 action = 111 % du plafond de ligne (245.04 €) · +10.1 % depuis le 02/12, toujours inaccessible
 tuée,ICAPE Holding,,€,,TUÉE le 13/11
-proposition,Nvidia (ligne detenue),123.62,$,,PROPOSITION MAINTENUE — moitie = 60.54 € · condition du 18/11 · produit vers SWDA
-these ecrite,Tesla (ligne detenue),362.57,$,,48.3 % de la poche risquee (58.1 % apres l'allegement Nvidia) · these et 3 conditions ecrites le 13/12, AUCUNE declenchee · la concentration s'aggrave par la hausse
-these manquante,Microsoft (ligne detenue),428.19,$,,AUCUNE THESE ECRITE — reste a instruire
+ligne detenue,Nvidia,119.22,$,,32.9 % de la poche · proposition maintenue (moitie 58.61 €)
+ligne detenue,Tesla,366.18,$,,49.2 % de la poche — LA PLUS GROSSE POUR LA THESE LA PLUS SPECULATIVE
+ligne detenue,Microsoft,422.28,$,,17.9 % de la poche — LA PLUS PETITE POUR LA THESE LA PLUS SOLIDE (marge 49.8 %, PER 22) · these ecrite le 16/12

@@ -3024,3 +3024,17 @@ trancherait. Déclencheur secondaire : une guidance annuelle 2027 explicite.
   réarme rien.
 - 🔔 **Proposition Nvidia en attente** · 🚨 **garde-fou « 40 % de la poche » en attente**.
 - **31/12** : C056, **C061**, C069 · **31/01/2027** : C074.
+
+## 16/12/2026 — mise à jour
+- 🪟 **THÈSE MICROSOFT ÉCRITE** *(engagement du 15/12 tenu)*. Marge op 49,8 %, Azure +48 %, PER
+  22,05 ; capex 45,2 Md$ et **67,9 % du cash-flow opérationnel** (43,0 % un an avant), FCF −27 %.
+  **Conditions : A** Azure < 30 % cc deux trimestres · **B** capex > 75 % du cash-flow deux
+  trimestres ET FCF en baisse · **C** marge op < 40 %. *Prochaine publication trimestrielle : le
+  test de A et B.*
+- 🔴 **Poids à l'envers des thèses** : Tesla 49,2 % *(thèse la plus spéculative)* · Nvidia 32,9 %
+  *(crise de gouvernance)* · Microsoft 17,9 % *(la plus solide, seule en gain)*. **Nouveau motif
+  pour le garde-fou « 40 % de la poche ».**
+- 🎯 **C061 : il ne faut plus que −1,41 %** *(S&P 6 893,46)*. **Note 10 %** · **croyance courante
+  ~60 %** *(40 % le 15/12)*.
+- 🚫 **Thales : 111 % du plafond de ligne** contre 104 % le 09/12 — le ratio empire des deux côtés.
+- **31/12** : C056, **C061**, C069 · **31/01/2027** : C074.

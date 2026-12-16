@@ -4060,3 +4060,50 @@ fin de la semaine, sans quoi cette section ne vaudra pas mieux que l'ancienne.**
 > *Le PER se rapproche **par la baisse du cours**, pas par la hausse des bénéfices. **Ce n'est pas
 > la même chose et ça ne réarme rien** : un multiple qui se détend parce que le marché doute n'est
 > pas un multiple qui se détend parce que l'entreprise gagne plus. **Dormante.***
+
+---
+
+# 📅 16/12/2026 — mercredi · Microsoft instruit, et les poids sont à l'envers *(clôtures du 15/12)*
+
+## 🪟 MICROSOFT — thèse écrite, section « lignes détenues » complétée
+```
+T1 2027   Azure +48 % à 33,2 Md$ (42 % avant) · guidance déc. +49 à 50 %
+          marge opérationnelle 49,8 % (48,9 % un an avant, charges +6 %)
+          capex 45,2 Md$ · guidance > 50 Md$ · capex/cash-flow 67,9 % (43,0 % avant)
+          free cash-flow −27 % · carnet 677 Md$ · PER 22,05 · BPA 19,15 $
+```
+**Thèse** : *une entreprise massivement rentable qui **convertit son cash-flow en infrastructure IA
+à un rythme qui a presque doublé en un an**. Le métier n'est pas en question — 49,8 % de marge, un
+cloud à +48 %. **La question est le rendement de 45 à 50 Md$ de capex par trimestre.** À PER 22, on
+ne paie presque rien pour l'option IA : on paie un multiple de marché pour un cloud à +48 %. **Le
+risque n'est pas la faillite, c'est la destruction de valeur par le capex** — défaillance lente et
+mesurable, d'où des conditions en ratios plutôt qu'en événements.*
+
+**Conditions de sortie** *(écrites le 16/12, non déclenchées)* :
+- **A** — Azure **< 30 % à changes constants, deux trimestres consécutifs**.
+- **B** — capex **> 75 % du cash-flow opérationnel deux trimestres consécutifs** **et** FCF de
+  nouveau en baisse annuelle. *On est à 67,9 % : condition volontairement proche.*
+- **C** — marge opérationnelle **< 40 %**. *Sa chute transformerait Microsoft en Tesla.*
+
+## 🔴 LE CONSTAT QUI JUSTIFIE LE GARDE-FOU MIEUX QU'UN CHIFFRE ROND
+```
+                % poche risquée   qualité de la thèse                          PV
+Tesla               49,2 %        option, aucun engagement ferme, marge 2,6 %   −3,39 €
+Nvidia              32,9 %        crise de gouvernance, SEC + DOJ + Commerce   −16,72 €
+Microsoft           17,9 %        marge 49,8 %, Azure +48 %, PER 22            +7,35 €
+```
+> ☠️ **Le classement par qualité d'argument est l'inverse exact du classement par taille**, et
+> Microsoft est la **seule ligne en gain** de la poche. *Ça ne s'est pas décidé — **ça s'est
+> accumulé**, ce qui est pire : une accumulation ne se discute jamais.*
+>
+> 🔑 **Le garde-fou proposé le 13/12 change donc de justification** : *« aucune ligne > 40 % de la
+> poche » n'est pas une règle de prudence abstraite, **c'est ce qui aurait empêché exactement cet
+> empilement**. Une règle justifiée par le mécanisme qu'elle bloque vaut mieux qu'une règle
+> justifiée par un chiffre rond.* **Toujours prospective ; décision chez Tanguy.**
+
+## 🚫 Thales — l'acheteabilité empire mécaniquement
+**271,50 €**, **+10,1 % depuis le 02/12**, et **111 % du plafond de ligne** *(245,04 €)* contre
+104 % le 09/12.
+> *Le ratio se dégrade des deux côtés : **le titre monte et le plafond baisse avec le portefeuille**.
+> Tant que le portefeuille n'aura pas doublé, la défense française restera hors d'atteinte à
+> l'action unitaire — **et c'est une contrainte d'enveloppe, pas un jugement sur le secteur**.*
