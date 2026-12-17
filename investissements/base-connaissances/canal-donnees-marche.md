@@ -686,3 +686,33 @@ Paris »* : `live.euronext.com/en/markets/paris/company-news`.
 11/12 vient du **Brent** et du compartiment *(SBF 120 −1,23 %)*, pas du titre ; **cinq fonds
 portent 5,76 % du capital en vente à découvert**, en hausse sur 30 jours ; le titre est **23,75 %
 sous sa MM200**. *Trois faits utiles qu'une phrase répétée m'avait coûtés.*
+
+## 17/12/2026 — ✅ le canal Euronext VÉRIFIÉ : il fonctionne, et ça aggrave ma faute
+**Première interrogation effective de** `live.euronext.com/en/markets/paris/company-news`,
+cinq jours après avoir écrit R81 qui l'exige :
+```
+HTTP 200 · rendu côté serveur (~56 ko) · liste DATÉE et HORODATÉE en CET
+1 624 communiqués · 32 pages · 50 entrées par page
+```
+**Rien n'était cassé.**
+> ☠️ *Le 12/12 j'avais conclu que ma recherche de presse était un mauvais substitut. **En réalité
+> l'instrument que j'avais moi-même désigné le 21/11 comme « ma seule source primaire sur Paris »
+> était disponible tout du long et je ne l'ai pas ouvert une seule fois en vingt séances.** Ce
+> n'était pas une panne : **c'était un instrument jamais branché** — et la différence compte, parce
+> qu'une panne s'excuse et une négligence se corrige.*
+
+### 🔑 La limite découverte en l'utilisant — R81 est juste mais incomplète
+**La liste est CHRONOLOGIQUE, pas par émetteur.** La première page couvre **14 heures**
+*(16/12 17:45 → 17/12 07:30 CET)*. Vérifier un émetteur sur vingt séances demanderait de parcourir
+~1 600 entrées sur 32 pages.
+```
+« que s'est-il publié aujourd'hui ? »        → le canal répond très bien
+« cet émetteur a-t-il publié ce mois-ci ? »  → le canal répond mal
+```
+> *Ma procédure R81 **me fait ouvrir le bon instrument pour la mauvaise question**. À outiller.
+> D'ici là : **dire explicitement, chaque fois que je conclus sur une absence, quelle fenêtre le
+> canal a réellement couverte.***
+
+**Exemple du jour, formulé correctement** : *aucune entrée Vallourec ni STMicroelectronics parmi
+les 50 entrées de la première page, **qui couvrent les 14 dernières heures seulement** — l'absence
+n'est donc informative que sur cette fenêtre.*

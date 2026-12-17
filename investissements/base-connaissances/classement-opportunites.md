@@ -4107,3 +4107,36 @@ Microsoft           17,9 %        marge 49,8 %, Azure +48 %, PER 22            +
 > *Le ratio se dégrade des deux côtés : **le titre monte et le plafond baisse avec le portefeuille**.
 > Tant que le portefeuille n'aura pas doublé, la défense française restera hors d'atteinte à
 > l'action unitaire — **et c'est une contrainte d'enveloppe, pas un jugement sur le secteur**.*
+
+---
+
+# 📅 17/12/2026 — jeudi · STM : la suspension est LEVÉE *(clôtures du 16/12)*
+
+## 🔔 STMicroelectronics — le fait émetteur daté existe
+**+6,23 % à 39,71 €**, plus forte hausse du CAC 40. **Motif daté et émetteur : un second engagement
+pluriannuel avec Amazon Web Services, de plusieurs milliards de dollars, assorti de bons de
+souscription attribués à AWS.**
+
+Ma suspension du **01/12** exigeait *« une thèse écrite ou un fait émetteur daté »*. **C'est un fait
+émetteur daté.**
+> ⚖️ **SUSPENSION LEVÉE. Le déclencheur redevient DISCUTABLE** — à un prix encore **5,45 % sous le
+> seuil de 42 €**.
+
+**Rien n'est proposé aujourd'hui**, pour deux raisons tenues depuis trois semaines :
+1. *Acheter après un bond de 6,23 % sur la nouvelle du jour serait le price-chasing refusé cinq
+   jours de suite sur Nvidia. **Le double standard serait de m'autoriser sur une hausse ce que je
+   m'interdis sur une baisse.***
+2. *J'ai écrit le 21/11 qu'**« un déclencheur de prix ouvre une discussion, il ne la clôt pas »**.
+   Un fait émetteur la rouvre ; il ne la tranche pas davantage.*
+
+> **Engagement daté : thèse STM le dimanche 20/12.** *Ce qui manque est précis — **le contrat pèse
+> combien face au chiffre d'affaires, et que coûtent les BSA accordés à AWS ?** Un contrat « de
+> plusieurs milliards » non rapporté à une base n'est pas un chiffre, c'est un adjectif ; et des
+> bons accordés à un client transfèrent une part de la hausse à ce client.*
+
+## 📉 Et le contexte de la séance, qui n'aide pas à juger
+**CAC −1,37 % (5ᵉ baisse consécutive) pendant que le S&P gagnait 1,17 %** — écart de **2,54 points**.
+Stellantis −8,99 %, Kering −6,24 %, Saint-Gobain −3,58 %.
+> *La hausse de STM survient dans un marché parisien qui s'effondre par ailleurs. **Je n'ai pas de
+> cause unique pour la faiblesse européenne et je ne vais pas en inventer une** : je la signale
+> comme contexte, pas comme argument.*

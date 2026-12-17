@@ -3038,3 +3038,18 @@ trancherait. Déclencheur secondaire : une guidance annuelle 2027 explicite.
   ~60 %** *(40 % le 15/12)*.
 - 🚫 **Thales : 111 % du plafond de ligne** contre 104 % le 09/12 — le ratio empire des deux côtés.
 - **31/12** : C056, **C061**, C069 · **31/01/2027** : C074.
+
+## 17/12/2026 — mise à jour
+- ✅ **CANAL EURONEXT VÉRIFIÉ** *(première fois, cinq jours après R81)* : il fonctionne — 1 624
+  communiqués, 32 pages, horodatés CET. **Rien n'était cassé : instrument jamais branché, pas en
+  panne.** ⚠️ **Limite** : chronologique et non par émetteur, première page = 14 heures seulement.
+  **R81 est juste mais incomplète** — bon instrument, mauvaise question.
+- 🔔 **STM : SUSPENSION LEVÉE.** Fait émetteur daté = **second engagement pluriannuel AWS de
+  plusieurs milliards de dollars, avec BSA attribués à AWS**. +6,23 % à 39,71 €, **5,45 % sous le
+  seuil**. **Discutable, pas acheté.** **Thèse livrée le 20/12** — manque : taille du contrat
+  rapportée au CA, coût des BSA.
+- 📉 **CAC −1,37 % (5ᵉ baisse) contre S&P +1,17 %** : écart de 2,54 points. Cause européenne non
+  identifiée, signalée sans explication.
+- 🎯 **C061 : il faut de nouveau −2,55 %** *(−1,41 % la veille)*. Note **10 %** · croyance courante
+  **~45 %** *(60 % le 16/12)* — **la seconde colonne baisse aussi.**
+- **20/12 (dimanche)** : thèse STM · **31/12** : C056, C061, C069 · **31/01/2027** : C074.
