@@ -1,7 +1,7 @@
 {
  "_doc": "État persistant de déduplication. vus = liens/ids déjà rencontrés par source. postees = offres envoyées dans Slack. La clé primaire est toujours le lien/id, jamais la date.",
  "maj": "2026-11-27",
- "dernier_brief": 106,
+ "dernier_brief": 107,
  "vus": {
   "jobup": [
    "https://www.jobup.ch/fr/emplois/detail/e0d84c8f-749d-4fc8-bfe4-c2d090384441/",
@@ -1637,7 +1637,8 @@
    "72138369-4966-43af-8589-d3eba9cb6806",
    "548d753c-2299-4a91-a0fb-0a90e0e1377b",
    "b2090fa0-3b0f-48ca-8eed-c11fbd5b4fe6",
-   "222fcb0a-1b3d-472f-9b3b-de8ca53b5a5d"
+   "222fcb0a-1b3d-472f-9b3b-de8ca53b5a5d",
+   "00acc556-cf5b-402e-b48d-23fad97f2ef3"
   ],
   "ats_employeurs": [
    "https://recrutement.eben-hezer.ch/jobs/7602918-responsable-communication-et-recherche-de-fonds",
@@ -6159,7 +6160,18 @@
    "4500777756",
    "4503055153",
    "4499960811",
-   "4501254966"
+   "4501254966",
+   "4503402778",
+   "4501611065",
+   "4501825344",
+   "4502702802",
+   "4501178462",
+   "4503206264",
+   "4503069335",
+   "4501162340",
+   "4502335081",
+   "4503220578",
+   "4501485102"
   ],
   "chuv": [
    "https://recrutement.chuv.ch/vacancy/motion-designer-videaste-au-sein-du-service-de-communication-316433.html"
@@ -6214,7 +6226,8 @@
    "Graphiste - Webmaster | Université de Lausanne",
    "ZIP.ch | Digital Marketing Consultant (H/F) Suisse romande | ZIP.ch SA",
    "Rédactrice·eur – Chargé·e de communication | Institut et Haute Ecole de la Santé La Source",
-   "Copywriter Marketing Financier - Campagnes à Fort Impact | Jobup"
+   "Copywriter Marketing Financier - Campagnes à Fort Impact | Jobup",
+   "Coordinateur·rice Marketing | Université de Lausanne - HEC"
   ],
   "lever": [
    "3d1597a7-4535-4f22-8554-9a4a5df242b9",
@@ -6362,7 +6375,8 @@
    "2d13ab2cb53e7251",
    "75f5747bc34f6c27",
    "c8b7222603d09e4d",
-   "73decb5a4299824b"
+   "73decb5a4299824b",
+   "b2e2ce1ffaa843fb"
   ],
   "jobroom": [
    "6ce0fade-e7cd-41e3-9327-208a9b3f763d",
@@ -8585,7 +8599,36 @@
    "926770ae-0031-4c22-acc2-8da3ab94a6f9",
    "41622ad9-4c4c-4185-b602-4959aed6f194",
    "2abe1417-9bd2-4fdb-82ca-203c99fe8807",
-   "8319c455-3836-48a4-a8bd-28068b6673fc"
+   "8319c455-3836-48a4-a8bd-28068b6673fc",
+   "1fb0fa49-91c7-4373-8d1f-e52795de56ba",
+   "c8d33069-e50d-4334-ac90-170fc2976977",
+   "bc56a7f9-56d1-4b32-8564-6970424856c7",
+   "3518a462-00b1-4682-872d-4570383cb47e",
+   "72701417-69aa-4689-acd2-7266466eff81",
+   "7e7f7b9d-d6f0-4d74-bd1d-0c0ddf28de4b",
+   "366ece78-a366-40d8-b4ee-b0ec3efb7ca9",
+   "17088c96-7159-4013-abff-3788ca6ce2b9",
+   "fbb8e792-ef11-47cb-8565-7260178a9394",
+   "bc128db0-ff1c-4fa9-8f9a-4037c13efc9c",
+   "eb4eb7d7-5c3f-4e29-9e8e-5d76775d964d",
+   "5d95965c-707b-439b-9989-77b51bff8c3c",
+   "3cc93ae8-82b6-47ab-bdc8-d4d1b2477fd6",
+   "f64f5448-be31-4342-85cc-ba3ebf316511",
+   "3c1fc81c-c730-4c3a-a612-cb945c3ebddf",
+   "3fd23610-f815-433c-8381-c12339f97795",
+   "d01d4e43-f59f-4abf-a926-2daedafb7da1",
+   "b862a6b6-63cd-4720-be17-6eed8e2d819c",
+   "acd270a1-b7be-455d-872d-6b45a693a6e2",
+   "b09e8c7c-b365-4316-b694-0cf6922ddec5",
+   "cf48dfec-027b-4681-bcf6-c18753076a34",
+   "3a4ff564-7cb4-43ba-97c7-9d0bb81d15de",
+   "fe35840c-aaa4-4146-a6c7-47b876af9285",
+   "2bc53089-3625-4025-bdf7-bef260673f29",
+   "2816d804-1eb2-4c7b-abe2-f6ec59b2f0d2",
+   "5eb32643-d841-4ba7-94d0-c6d1e9d20fd2",
+   "07d7d969-aae7-4168-b35e-f260b7e75c3c",
+   "9508a791-ff95-4239-856d-d23481edf70c",
+   "2de74654-d999-458a-bb85-6060d728c48a"
   ]
  },
  "postees": [
