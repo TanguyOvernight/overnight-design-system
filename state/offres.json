@@ -1,6 +1,6 @@
 {
  "_doc": "Source de vérité du job board artifact. Chaque run quotidien : ajouter les NOUVELLES offres publiées au brief, mettre à jour st (ouverte/fermee/incertaine) et jours des suivies, puis python3 state/build_board.py et republier l'artifact (même URL). Champs : d=date publication brief, b=n° brief, s=cible|solide|avoir, st=ouverte|fermee|incertaine, t=titre, c=entreprise, l=lieu, tx=taux, ct=contrat, xp=expérience exigée, u=lien verbatim (null=à retrouver), n=note/accroche, g=GenAI, cl=mention Claude, dl=deadline, suivi=pin re-checké quotidiennement, depuis=date première apparition pour les suivies",
- "maj": "2026-12-17",
+ "maj": "2026-12-18",
  "offres": [
   {
    "d": "2026-10-03",
@@ -7853,6 +7853,143 @@
    ],
    "inf": [
     "Contenu en anglais pour des clients, peu de détails"
+   ],
+   "at": ""
+  },
+  {
+   "d": "2026-12-18",
+   "b": 108,
+   "st": "ouverte",
+   "cl": false,
+   "dl": null,
+   "s": "solide",
+   "t": "Spécialiste contenu et réseaux sociaux (h/f) 80-100%",
+   "c": "Centre Patronal",
+   "l": "Paudex (VD)",
+   "dist": "3 km",
+   "tx": "80-100%",
+   "ct": "CDI",
+   "xp": "3+ ans",
+   "lg": "FR (EN B2, DE un plus)",
+   "g": true,
+   "u": "https://www.jobs.ch/fr/offres-emplois/detail/95b12c53-52c5-4354-94c3-68ab85b41f80/",
+   "n": "Planning éditorial, réseaux sociaux du Centre Patronal, de ses centres de formation et de Trianon ; rédaction, visuels (Canva/Adobe), organisation de shootings photo/vidéo, interviews. L'annonce demande d'être à l'aise avec les outils IA appliqués au marketing. Télétravail possible.",
+   "fit": {
+    "m": 3,
+    "da": 2,
+    "ia": 1,
+    "pct": 80
+   },
+   "ms": [
+    "Planning éditorial et social",
+    "Création de visuels et vidéo",
+    "Shootings et interviews"
+   ],
+   "inf": [
+    "Événements en soirée environ une fois par mois",
+    "Allemand un plus (non exigé)"
+   ],
+   "at": ""
+  },
+  {
+   "d": "2026-12-18",
+   "b": 108,
+   "st": "ouverte",
+   "cl": false,
+   "dl": null,
+   "s": "solide",
+   "t": "Regional Marketing Executive / Content Specialist - Europe",
+   "c": "Nord Anglia Education",
+   "l": "Remote Europe",
+   "dist": "Remote",
+   "tx": "100%",
+   "ct": "CDD 18 mois (remplacement maternité)",
+   "xp": "2+ ans",
+   "lg": "EN",
+   "g": true,
+   "u": "https://ch.linkedin.com/jobs/view/regional-marketing-executive-content-specialist-europe-at-nord-anglia-education-4501674485",
+   "n": "Contenus pour les sites et canaux des écoles du groupe en Europe, avec des outils IA pour garder ton et qualité ; Canva ; campagnes Paid Social et Paid Search.",
+   "fit": {
+    "m": 3,
+    "da": 1,
+    "ia": 1,
+    "pct": 68
+   },
+   "ms": [
+    "Contenu web multi-écoles",
+    "Paid Social / Search",
+    "Outils IA et Canva"
+   ],
+   "inf": [
+    "CDD 18 mois",
+    "Posté depuis le Royaume-Uni, à confirmer pour la Suisse"
+   ],
+   "at": ""
+  },
+  {
+   "d": "2026-12-18",
+   "b": 108,
+   "st": "ouverte",
+   "cl": false,
+   "dl": null,
+   "s": "avoir",
+   "t": "Communication Manager for Strategic Business Units, Marketing and Sales",
+   "c": "Nestlé",
+   "l": "Vevey (VD)",
+   "dist": "≈20 km",
+   "tx": "100%",
+   "ct": "CDI",
+   "xp": "n.p.",
+   "lg": "EN",
+   "g": false,
+   "u": "https://ch.linkedin.com/jobs/view/communication-manager-for-strategic-business-units-marketing-and-sales-at-nestl%C3%A9-4503487337",
+   "n": "Définir et piloter la stratégie de communication des business units stratégiques, marketing et ventes. Hybride.",
+   "fit": {
+    "m": 2,
+    "da": 0,
+    "ia": 0,
+    "pct": 50
+   },
+   "ms": [
+    "Communication interne et corporate"
+   ],
+   "inf": [
+    "Années d'expérience non précisées",
+    "Communication corporate plutôt que créa"
+   ],
+   "at": ""
+  },
+  {
+   "d": "2026-12-18",
+   "b": 108,
+   "st": "ouverte",
+   "cl": false,
+   "dl": null,
+   "s": "avoir",
+   "t": "Lead Content Operations & Production Manager",
+   "c": "OLIVER | The Brandtech Group",
+   "l": "Rolle (VD)",
+   "dist": "≈30 km",
+   "tx": "100%",
+   "ct": "n.p.",
+   "xp": "expérimenté",
+   "lg": "EN",
+   "g": true,
+   "u": "https://ch.linkedin.com/jobs/view/lead-content-operations-production-manager-at-oliver-the-brandtech-group-4502458155",
+   "n": "Agence in-house pour un grand groupe de produits de consommation : opérations et production de contenus (TV, digital, print, e-commerce). Groupe orienté IA générative. L'annonce précise qu'elle ne cherche pas de profils créatifs.",
+   "fit": {
+    "m": 1,
+    "da": 1,
+    "ia": 1,
+    "pct": 45
+   },
+   "ms": [
+    "Production de contenus",
+    "Gouvernance et process"
+   ],
+   "inf": [
+    "Profils créatifs explicitement exclus",
+    "Au-delà de Morges"
    ],
    "at": ""
   }

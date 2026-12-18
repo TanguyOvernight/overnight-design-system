@@ -1,6 +1,6 @@
 {
  "_doc": "Suivi des meilleures offres en cours : 🎯 passées + ✅ likées + ✉️, tant que non déclinées ni envoyées. Re-check à CHAQUE run, MÉTHODE STRICTE (règle 04.09) : GET avec suivi de redirections — en ligne seulement si l'URL FINALE contient l'identifiant ET contenu d'offre présent ; 301 vers catégorie = fermée ; 404/410 = fermée. GRANDE PURGE exécutée le 04.09 (egress ouvert) : 10 retirées sur 13, bilan au brief n°8bis et au journal.",
- "maj": "2026-12-09",
+ "maj": "2026-12-18",
  "fermees_recemment": [
   "QoQa Content Manager Brico & Jardin (📌 11.09→24.09) : 410 Gone sur le lien canonique jobup au GET du 24.09 — retirée après 13 j ; QoQa a publié un Social Media Manager 60% le même jour (réorganisation équipe contenu)",
   "CHUV Motion designer-vidéaste (📌 28.08→08.09) : page « Annonce fermée » au GET du 08.09 — retirée ; 1 mois en ligne au total",
@@ -441,6 +441,28 @@
    "premiere_apparition": "2026-12-16",
    "dernier_check": "2026-12-16",
    "statut": "en ligne (API guest 200 ✔ 16.12)"
+  },
+  {
+   "id": "centrepatronal-content",
+   "titre": "Spécialiste contenu et réseaux sociaux (h/f) 80-100%",
+   "entreprise": "Centre Patronal",
+   "lieu": "Paudex",
+   "score": "✅",
+   "lien": "https://www.jobs.ch/fr/offres-emplois/detail/95b12c53-52c5-4354-94c3-68ab85b41f80/",
+   "premiere_apparition": "2026-12-18",
+   "dernier_check": "2026-12-18",
+   "statut": "en ligne (API JobCloud is_active ✔ 18.12)"
+  },
+  {
+   "id": "nordanglia-content",
+   "titre": "Regional Marketing Executive / Content Specialist - Europe",
+   "entreprise": "Nord Anglia Education",
+   "lieu": "Remote Europe",
+   "score": "✅",
+   "lien": "https://ch.linkedin.com/jobs/view/regional-marketing-executive-content-specialist-europe-at-nord-anglia-education-4501674485",
+   "premiere_apparition": "2026-12-18",
+   "dernier_check": "2026-12-18",
+   "statut": "en ligne (API guest 200 ✔ 18.12)"
   }
  ]
 }
