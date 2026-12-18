@@ -4140,3 +4140,49 @@ Stellantis −8,99 %, Kering −6,24 %, Saint-Gobain −3,58 %.
 > *La hausse de STM survient dans un marché parisien qui s'effondre par ailleurs. **Je n'ai pas de
 > cause unique pour la faiblesse européenne et je ne vais pas en inventer une** : je la signale
 > comme contexte, pas comme argument.*
+
+---
+
+# 📅 18/12/2026 — vendredi · STM passe AU-DESSUS du seuil *(clôtures du 17/12)*
+
+## 🔔 STMicroelectronics — hors de la monnaie, et un engagement pris d'avance
+```
+25/11  point bas          34,24 €
+01/12  suspension         39,65 €
+16/12  fait AWS           39,71 €   → suspension levée
+17/12                     42,85 €   → seuil de 42 € FRANCHI (+2,02 % au-dessus)
+```
+**+25,1 % depuis le point bas, +7,91 % sur la seule séance du 17/12.**
+
+**Correction de langage** *(le 04/12 j'avais écrit « expire par le prix »)* : **le déclencheur
+n'expire pas, il est HORS DE LA MONNAIE.** *Un déclencheur expire à sa date de re-test ; il ne meurt
+pas parce que le marché s'en éloigne. La distinction compte : un expiré demande un renouvellement
+motivé (ma loi n'en autorise qu'un), un hors-de-la-monnaie reste armé et non satisfait.*
+
+> ⚖️ **ENGAGEMENT PRIS AUJOURD'HUI, AVANT D'ÉCRIRE LA THÈSE DE DIMANCHE :**
+> *si la thèse conclut que 42 € était un seuil trop bas, **je n'agirai pas sur cette conclusion**.
+> Un seuil relevé après que le prix l'a franchi est **indiscernable d'un price-chasing**, et je ne
+> peux pas me donner le bénéfice du doute sur une décision prise **en connaissant déjà le cours**.
+> Le seuil révisé ne vaudra que pour une **ré-entrée future**, et il sera écrit que **cette fenêtre
+> est perdue**.*
+>
+> 🔑 *C'est R80 appliquée **à l'avance** : le correctif aux corrections intéressées n'est pas de
+> promettre de la vigilance, c'est de **poser la contrainte avant de connaître la conclusion**.*
+
+**Le coût, sans le majorer** : +8,1 % depuis la suspension, soit **~24 € sur un ticket de 300 €** —
+*mais ces 300 € n'ont jamais été affectés à STM, le cœur occupant le rang 1 depuis le début.
+**C'est un gain manqué sur de l'argent qui n'était pas destiné à STM, pas une perte.***
+
+**Et la phrase du 04/12 à honorer** : *« Je préfère perdre une fenêtre que réarmer un achat sur une
+hausse. »* **La fenêtre est perdue** — et le test de cette phrase était de la répéter le jour où
+elle coûte.
+
+## 📈 Rebond général : aucun reclassement
+S&P **+3,19 %**, Nvidia **+11,75 %**, STM **+7,91 %**, WPEA **+2,94 %**.
+> *Tout monte ensemble, donc **l'ordre sur le mètre commun est inchangé** — seul un écart relatif
+> reclasse. Troisième application de cette règle en un mois, la deuxième à la hausse. **Un brief
+> qui commente les hausses et subit les baisses raconte le marché au lieu de le mesurer.***
+
+**Nvidia et Tesla repassent en gain.** **WPEA est la seule ligne encore en perte** *(−5,74 €)* —
+*le cœur a été le dernier à remonter, ce qui est exactement ce qu'un cœur diversifié fait dans un
+rebond porté par quelques titres.*

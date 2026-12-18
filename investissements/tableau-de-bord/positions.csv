@@ -1,7 +1,7 @@
 poche,ligne,ticker,valeur_eur,pv_eur,categorie,note
-PEA Fortuneo,iShares MSCI World Swap PEA,WPEA,476.00,-19.74,Cœur,70 parts · PRU 7.082 € · 6.80 €
-eToro,Vanguard Total Stock Market,VTI,274.21,+50.98,Cœur,+1.05 % le 16/12
-eToro,iShares Core MSCI World,SWDA,222.25,+49.52,Cœur,DESTINATION du produit si l'allegement Nvidia est execute
-eToro,Nvidia,NVDA,121.03,-12.91,Risqué,33.8 % de la poche · +3.41 % le 16/12 · PROPOSITION MAINTENUE : ceder la moitie (60.52 EUR), condition du 18/11 (enquete du ministere du Commerce)
-eToro,Tesla,TSLA,173.68,-4.91,Risqué,48.5 % de la poche (58.3 % apres l'allegement) · these du 13/12 : option sur l'autonomie financee par un constructeur a 2.6 % de marge · A/B/C non declenchees
-eToro,Microsoft,MSFT.RTH,63.50,+7.25,Risqué,17.7 % de la poche · SEULE LIGNE EN GAIN de la poche · these du 16/12 : marge op 49.8 %, Azure +48 %, PER 22.05 — la question est le rendement du capex · A Azure < 30 % deux trimestres · B capex > 75 % du cash-flow deux trimestres ET FCF en baisse · C marge op < 40 %
+PEA Fortuneo,iShares MSCI World Swap PEA,WPEA,490.00,-5.74,Cœur,70 parts · PRU 7.082 € · 7.00 € · SEULE LIGNE ENCORE EN PERTE
+eToro,Vanguard Total Stock Market,VTI,285.21,+61.98,Cœur,+3.17 % le 17/12
+eToro,iShares Core MSCI World,SWDA,229.21,+56.48,Cœur,DESTINATION du produit si l'allegement Nvidia est execute
+eToro,Nvidia,NVDA,136.36,+2.42,Risqué,35.5 % de la poche · +11.75 % le 17/12, REPASSEE EN GAIN · proposition maintenue (moitie 68.18 EUR), condition du 18/11
+eToro,Tesla,TSLA,181.11,+2.52,Risqué,47.2 % de la poche · +3.43 %, REPASSEE EN GAIN · these du 13/12, conditions A/B/C non declenchees
+eToro,Microsoft,MSFT.RTH,66.59,+10.34,Risqué,17.3 % de la poche · +4.00 % · these du 16/12, conditions A/B/C non declenchees

@@ -3053,3 +3053,19 @@ trancherait. Déclencheur secondaire : une guidance annuelle 2027 explicite.
 - 🎯 **C061 : il faut de nouveau −2,55 %** *(−1,41 % la veille)*. Note **10 %** · croyance courante
   **~45 %** *(60 % le 16/12)* — **la seconde colonne baisse aussi.**
 - **20/12 (dimanche)** : thèse STM · **31/12** : C056, C061, C069 · **31/01/2027** : C074.
+
+## 18/12/2026 — mise à jour
+- 🔔 **STM à 42,85 € : le seuil de 42 € est FRANCHI** *(+2,02 % au-dessus)*, le lendemain de la
+  levée de suspension. **Hors de la monnaie, pas expiré.** **Engagement pris d'avance : si la thèse
+  du 20/12 conclut que 42 € était trop bas, je n'agirai pas dessus** — un seuil relevé après
+  franchissement est indiscernable d'un price-chasing. Coût : ~24 € de gain manqué sur un ticket
+  jamais affecté à STM.
+- 📈 **Rebond général** : S&P +3,19 %, NVDA +11,75 %, total **1 694,56 € (+57,81 €)**, PV **+128,00 €**.
+  **Nvidia et Tesla repassent en gain ; WPEA est la seule ligne encore en perte.**
+- 🎯 **C061 : il faut de nouveau −5,57 %** *(−1,41 % mardi)*. Note **10 %** · croyance courante
+  **~15 %** *(60 % mardi)*. ⚠️ **Question ouverte pour la Revue : une croyance qui passe de 60 % à
+  15 % en quatre séances est-elle une croyance, ou le prix déguisé en opinion ?**
+- **19/12 (demain) : Revue** — fenêtre 11/12 → 18/12 · **résolution des scénarios du 13/12 sur la
+  clôture du 18/12**, pas celle du 17/12.
+- **20/12 (dimanche) : thèse STM.**
+- **31/12** : C056, C061, C069 · **31/01/2027** : C074.

@@ -1,12 +1,12 @@
 rang,candidat,cours,devise,seuil,statut
-1,Cœur World (WPEA),6.80,€,,ACHAT — 44 parts = 299.20 € (ordre gratuit de décembre) · R 26.92 % → 21.98 % · 59 jours
-2,STMicroelectronics,39.71,€,42 (REARME),SUSPENSION LEVEE le 17/12 — le fait emetteur date EXISTE : second engagement pluriannuel AWS de plusieurs milliards de dollars avec bons de souscription attribues a AWS · +6.23 % le 16/12, plus forte hausse du CAC · 5.45 % sous le seuil · DISCUTABLE, pas achete : these livree le 20/12, il manque le dimensionnement (contrat rapporte au CA, cout des BSA)
-3,Eli Lilly,1331.11,$,PER 33,DORMANTE
+1,Cœur World (WPEA),7.00,€,,ACHAT — 43 parts = 301.00 € (ordre gratuit de décembre) · R 27.66 % → 22.73 % · 60 jours
+2,STMicroelectronics,42.85,€,42 (HORS DE LA MONNAIE),Le seuil d'achat de 42 € est FRANCHI (+2.02 % au-dessus) le 17/12, lendemain de la levee de suspension · +25.1 % depuis le point bas du 25/11, +8.1 % depuis la suspension du 01/12 · PAS expire mais HORS DE LA MONNAIE · these livree le 20/12 AVEC engagement prealable : si elle conclut que 42 € etait trop bas, je n'agirai PAS sur cette conclusion — un seuil releve apres le franchissement est indiscernable d'un price-chasing
+3,Eli Lilly,1325.00,$,PER 33,DORMANTE — seule baisse de la seance (-0.46 %)
 4,Magnum Ice Cream,,€,,Dormant
-radar,Vallourec,15.10,€,,RADAR — question remplacee le 13/12 · canal Euronext VERIFIE le 17/12 : il fonctionne (1 624 communiques, 32 pages) mais est chronologique et non par emetteur
+radar,Vallourec,15.59,€,,RADAR — +3.25 % · question remplacee le 13/12
 non instruite,Sanofi,,€,,NON INSTRUITE
 eliminee T7,Thales,,€,,ELIMINEE sur ACHETABILITE
 tuée,ICAPE Holding,,€,,TUÉE le 13/11
-ligne detenue,Nvidia,123.28,$,,33.8 % de la poche · proposition maintenue (moitie 60.52 €) · condition du 18/11
-ligne detenue,Tesla,363.56,$,,48.5 % de la poche — la plus grosse pour la these la plus speculative · 3 conditions ecrites le 13/12
-ligne detenue,Microsoft,422.29,$,,17.7 % de la poche — la plus petite pour la these la plus solide · these ecrite le 16/12
+ligne detenue,Nvidia,137.77,$,,35.5 % de la poche · REPASSEE EN GAIN · proposition maintenue
+ligne detenue,Tesla,376.03,$,,47.2 % de la poche · REPASSEE EN GAIN · these du 13/12
+ligne detenue,Microsoft,439.20,$,,17.3 % de la poche · these du 16/12
