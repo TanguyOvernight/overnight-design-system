@@ -1,6 +1,6 @@
 {
  "_doc": "Source de vérité du job board artifact. Chaque run quotidien : ajouter les NOUVELLES offres publiées au brief, mettre à jour st (ouverte/fermee/incertaine) et jours des suivies, puis python3 state/build_board.py et republier l'artifact (même URL). Champs : d=date publication brief, b=n° brief, s=cible|solide|avoir, st=ouverte|fermee|incertaine, t=titre, c=entreprise, l=lieu, tx=taux, ct=contrat, xp=expérience exigée, u=lien verbatim (null=à retrouver), n=note/accroche, g=GenAI, cl=mention Claude, dl=deadline, suivi=pin re-checké quotidiennement, depuis=date première apparition pour les suivies",
- "maj": "2026-12-18",
+ "maj": "2026-12-19",
  "offres": [
   {
    "d": "2026-10-03",
@@ -7990,6 +7990,76 @@
    "inf": [
     "Profils créatifs explicitement exclus",
     "Au-delà de Morges"
+   ],
+   "at": ""
+  },
+  {
+   "d": "2026-12-19",
+   "b": 109,
+   "st": "ouverte",
+   "cl": false,
+   "dl": null,
+   "s": "solide",
+   "t": "Community Manager & Créateur·rice de contenus vidéos (H/F/X)",
+   "c": "Tamedia (24 heures / Tribune de Genève), annonce publiée via Otherwise Enterprises",
+   "l": "Lausanne",
+   "dist": "≤ 5 km",
+   "tx": "100%",
+   "ct": "n.p.",
+   "xp": "n.p.",
+   "lg": "FR",
+   "g": false,
+   "u": "https://ch.linkedin.com/jobs/view/community-manager-cr%C3%A9ateur%C2%B7rice-de-contenus-vid%C3%A9os-h-f-x-at-otherwise-enterprises-pty-ltd-4504315246",
+   "n": "Digital Desk Tamedia Suisse romande : vidéos verticales de A à Z (sujet, tournage, montage, habillage graphique), carrousels et visuels Instagram/TikTok, face caméra, interviews, suivi des performances. Profil journalistique préféré. Une partie des tournages à Genève.",
+   "fit": {
+    "m": 2,
+    "da": 2,
+    "ia": 0,
+    "pct": 62
+   },
+   "ms": [
+    "Vidéo verticale et montage",
+    "Carrousels et visuels sociaux",
+    "Interviews face caméra"
+   ],
+   "inf": [
+    "Profil journaliste préféré",
+    "Annonce publiée par un intermédiaire (Otherwise Enterprises)",
+    "Contrat non précisé"
+   ],
+   "at": ""
+  },
+  {
+   "d": "2026-12-19",
+   "b": 109,
+   "st": "ouverte",
+   "cl": false,
+   "dl": null,
+   "s": "avoir",
+   "t": "Auxiliaire Interactive Media Designer – 6 mois (100 %)",
+   "c": "ECA - Etablissement Cantonal d'assurance",
+   "l": "Lausanne",
+   "dist": "2.8 km",
+   "tx": "100%",
+   "ct": "CDD 6 mois (01.04–30.09.2027)",
+   "xp": "junior (CFC récent)",
+   "lg": "FR",
+   "g": false,
+   "u": "https://www.jobs.ch/fr/offres-emplois/detail/f00f36f9-baec-49c4-a2e2-825786d7aa7b/",
+   "n": "Vidéos courtes, animations, motion design et visuels pour les réseaux sociaux et le site de l'ECA ; interviews, infographies. Publication jusqu'au 18.01.",
+   "fit": {
+    "m": 1,
+    "da": 2,
+    "ia": 0,
+    "pct": 40
+   },
+   "ms": [
+    "Motion design",
+    "Vidéo courte"
+   ],
+   "inf": [
+    "CDD 6 mois",
+    "Profil junior (CFC)"
    ],
    "at": ""
   }
