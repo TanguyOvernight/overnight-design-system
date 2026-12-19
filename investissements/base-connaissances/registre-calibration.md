@@ -5214,3 +5214,54 @@ croyance actuelle       ~40 %    ← ce que je pense vraiment · non notée, non
 **22 résolus · Brier moyen 0,2529.** **14 ouverts**, dont **C061** *(note 10 %, croyance courante
 ~40 %, butée 31/12)*, **C056** *(31/12)*, **C069** *(78 %, 31/12, ROUVERT)*, **C074** *(20 %,
 31/01/2027)*.
+
+---
+
+# 📅 19/12/2026 — REVUE · mes scénarios tombent dans la bande à 25 %, et le dispositif de lundi est contredit
+
+## 🎲 Résolution des scénarios du 13/12 — distribution trop étroite
+**S&P au vendredi 18/12 : 7 301,33.**
+```
+A    8 %   ≤ 6 795,99
+B   22 %   6 796 – 6 995
+C   45 %   6 995 – 7 200      ← bande centrale
+D   25 %   > 7 200            ← ✅ RÉALISÉ
+```
+> 🔑 **La faute est mesurable** : *ma bande C couvrait **±2,9 % sur cinq séances** quand le marché
+> venait de faire **−2,91 % en une seule séance** le 10/12. **Donner 45 % à un intervalle plus
+> étroit que la volatilité quotidienne de la semaine précédente est une distribution trop étroite
+> en prix et trop confiante en probabilité.*** Trajectoire : 7 066 → 6 893 *(−2,4 %)* → 7 301
+> *(+5,9 % en trois séances)*.
+
+**→ Règle pratique adoptée** : **calibrer la largeur des bandes sur la volatilité RÉALISÉE de la
+semaine écoulée**, pas sur une intuition de statu quo. *Une distribution se construit sur un écart
+observé, pas sur un sentiment.*
+
+## 🔴 Le dispositif à deux colonnes, contredit dès sa première semaine
+**C061** demande **−6,92 %** en ~8 séances : l'appel est pratiquement mort.
+```
+note de référence   10 %   → en route vers 0,0100, le MEILLEUR score du registre
+croyance courante   60 % (15/12) → 45 % (17/12) → 15 % (18/12) → ~5 % (19/12)
+```
+> ☠️ *Lundi j'ai introduit la seconde colonne en écrivant que le registre « m'obligeait à choisir
+> entre être noté et être sincère ». **Quatre jours plus tard : la note, qui ignorait le prix, est
+> en passe d'avoir raison ; la croyance courante n'a fait que suivre le prix et n'a rien
+> apporté.***
+>
+> **Et aucun crédit ne m'est dû** : *le 15/12 j'ai écrit que ma prévision initiale était
+> probablement mauvaise. Si elle sort juste, **ce n'est pas mon jugement qui avait raison, c'est la
+> rigidité du registre.***
+
+**Décision : je garde les deux colonnes.** *Un cas ne prouve rien ; une mécanique jugée sur sa
+première occurrence est jugée sur du bruit. **Mais la première pièce au dossier est défavorable à
+la seconde colonne, et elle est inscrite telle quelle.***
+
+> *Critère de jugement, fixé maintenant pour ne pas être inventé après : **la seconde colonne sera
+> jugée utile si, sur au moins dix appels résolus, la moyenne des Brier calculés sur la croyance
+> courante au moment de la butée bat celle des notes initiales.** En dessous de dix, je ne tranche
+> pas.*
+
+## 📊 État du registre au 19/12/2026
+**22 résolus · Brier moyen 0,2529.** **14 ouverts.**
+Butées du **31/12** : **C056**, **C061** *(note 10 %, croyance ~5 %, il faut −6,92 %)*, **C069**
+*(78 %, ROUVERT)*. **31/01/2027** : **C074** *(20 %)*.

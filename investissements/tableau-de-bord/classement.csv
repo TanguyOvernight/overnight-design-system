@@ -1,12 +1,12 @@
 rang,candidat,cours,devise,seuil,statut
-1,Cœur World (WPEA),7.00,€,,ACHAT — 43 parts = 301.00 € (ordre gratuit de décembre) · R 27.66 % → 22.73 % · 60 jours
-2,STMicroelectronics,42.85,€,42 (HORS DE LA MONNAIE),Le seuil d'achat de 42 € est FRANCHI (+2.02 % au-dessus) le 17/12, lendemain de la levee de suspension · +25.1 % depuis le point bas du 25/11, +8.1 % depuis la suspension du 01/12 · PAS expire mais HORS DE LA MONNAIE · these livree le 20/12 AVEC engagement prealable : si elle conclut que 42 € etait trop bas, je n'agirai PAS sur cette conclusion — un seuil releve apres le franchissement est indiscernable d'un price-chasing
-3,Eli Lilly,1325.00,$,PER 33,DORMANTE — seule baisse de la seance (-0.46 %)
+1,Cœur World (WPEA),7.13,€,,ACHAT — 42 parts = 299.46 € (ordre gratuit de décembre) · R 27.96 % → 23.08 % · 61 jours · le coeur a repris 2.59 % cette semaine : deux parts de moins qu'au plus bas de mardi
+2,STMicroelectronics,43.40,€,42 (HORS DE LA MONNAIE),+3.33 % AU-DESSUS du seuil · meilleure performance de la semaine (+13.70 %) et +26.8 % depuis le point bas du 25/11 · these livree le 20/12 avec l'engagement du 18/12 : si elle conclut que 42 € etait trop bas, je n'agirai PAS dessus
+3,Eli Lilly,1315.00,$,PER 33,DORMANTE — -4.35 % sur la semaine, pire performance
 4,Magnum Ice Cream,,€,,Dormant
-radar,Vallourec,15.59,€,,RADAR — +3.25 % · question remplacee le 13/12
+radar,Vallourec,15.82,€,,RADAR — +3.74 % sur la semaine · question remplacee le 13/12
 non instruite,Sanofi,,€,,NON INSTRUITE
 eliminee T7,Thales,,€,,ELIMINEE sur ACHETABILITE
 tuée,ICAPE Holding,,€,,TUÉE le 13/11
-ligne detenue,Nvidia,137.77,$,,35.5 % de la poche · REPASSEE EN GAIN · proposition maintenue
-ligne detenue,Tesla,376.03,$,,47.2 % de la poche · REPASSEE EN GAIN · these du 13/12
-ligne detenue,Microsoft,439.20,$,,17.3 % de la poche · these du 16/12
+ligne detenue,Nvidia,141.22,$,,35.1 % de la poche · +10.73 % sur la semaine · proposition maintenue
+ligne detenue,Tesla,393.33,$,,47.6 % de la poche · +12.65 % sur la semaine · these du 13/12
+ligne detenue,Microsoft,452.15,$,,17.2 % de la poche · these du 16/12

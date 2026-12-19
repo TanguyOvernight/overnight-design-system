@@ -4186,3 +4186,37 @@ S&P **+3,19 %**, Nvidia **+11,75 %**, STM **+7,91 %**, WPEA **+2,94 %**.
 **Nvidia et Tesla repassent en gain.** **WPEA est la seule ligne encore en perte** *(−5,74 €)* —
 *le cœur a été le dernier à remonter, ce qui est exactement ce qu'un cœur diversifié fait dans un
 rebond porté par quelques titres.*
+
+---
+
+# 📅 19/12/2026 — REVUE · semaine à +3,93 %, les six lignes en gain *(clôtures du 18/12)*
+
+```
+STM   +13,70 %     VTI   +3,28 %     S&P 500  +3,33 %
+TSLA  +12,65 %     SWDA  +2,86 %     CAC 40   −0,92 %
+NVDA  +10,73 %     MSFT  +2,78 %     Lilly    −4,35 %
+WPEA   +2,59 %
+```
+**Portefeuille 1 720,75 €, +65,07 € (+3,93 %)**, PV latente **+154,18 €**. **Les six lignes en
+gain**, WPEA repassée au-dessus de son PRU après neuf séances.
+
+**Aucun changement de rang.** *Tout monte, donc l'ordre sur le mètre est inchangé — quatrième
+application de cette règle en un mois.*
+
+> 📉 **Mais une observation qui n'est pas du bruit : le CAC est le seul indice en baisse sur la
+> semaine (−0,92 %).** *La divergence du 16/12 n'était pas une séance isolée : **c'est la semaine
+> entière qui sépare Paris de New York**. À suivre — et à ne pas confondre avec une opportunité
+> tant que je n'ai pas de cause.*
+
+## 🎯 STM — hors de la monnaie, et l'engagement tient
+**43,40 € (+3,33 % au-dessus du seuil de 42 €)**, **meilleure performance de la semaine (+13,70 %)**,
+**+26,8 % depuis le point bas du 25/11**.
+> **L'engagement du 18/12 tient** : *si la thèse de demain conclut que 42 € était trop bas, je
+> n'agirai pas sur cette conclusion. Le seuil révisé ne vaudra que pour une ré-entrée future.*
+
+## 💶 Rang 1 — la symétrie que je me dois
+**WPEA 7,13 € · 42 parts = 299,46 €, frais 0 € · 61 jours.**
+> *Le cœur a repris 2,59 % : le même ticket achète **deux parts de moins** qu'au plus bas de mardi.
+> **C'est la contrepartie symétrique de ce que j'ai facturé pendant six semaines** — quand le prix
+> monte, l'attente coûte ; quand il baisse, elle rapporte. **Je l'ai dit dans un sens pendant
+> quarante jours ; je le dis dans l'autre aujourd'hui.***

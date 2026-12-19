@@ -1,7 +1,7 @@
 poche,ligne,ticker,valeur_eur,pv_eur,categorie,note
-PEA Fortuneo,iShares MSCI World Swap PEA,WPEA,490.00,-5.74,Cœur,70 parts · PRU 7.082 € · 7.00 € · SEULE LIGNE ENCORE EN PERTE
-eToro,Vanguard Total Stock Market,VTI,285.21,+61.98,Cœur,+3.17 % le 17/12
-eToro,iShares Core MSCI World,SWDA,229.21,+56.48,Cœur,DESTINATION du produit si l'allegement Nvidia est execute
-eToro,Nvidia,NVDA,136.36,+2.42,Risqué,35.5 % de la poche · +11.75 % le 17/12, REPASSEE EN GAIN · proposition maintenue (moitie 68.18 EUR), condition du 18/11
-eToro,Tesla,TSLA,181.11,+2.52,Risqué,47.2 % de la poche · +3.43 %, REPASSEE EN GAIN · these du 13/12, conditions A/B/C non declenchees
-eToro,Microsoft,MSFT.RTH,66.59,+10.34,Risqué,17.3 % de la poche · +4.00 % · these du 16/12, conditions A/B/C non declenchees
+PEA Fortuneo,iShares MSCI World Swap PEA,WPEA,499.10,+3.36,Cœur,70 parts · PRU 7.082 € · REPASSEE EN GAIN le 18/12 · +2.59 % sur la semaine
+eToro,Vanguard Total Stock Market,VTI,287.73,+64.50,Cœur,+3.28 % sur la semaine
+eToro,iShares Core MSCI World,SWDA,232.23,+59.50,Cœur,+2.86 % · DESTINATION du produit si l'allegement Nvidia est execute
+eToro,Nvidia,NVDA,139.02,+5.08,Risqué,35.1 % de la poche · +10.73 % sur la semaine · proposition maintenue (moitie 69.51 EUR), condition du 18/11
+eToro,Tesla,TSLA,188.41,+9.82,Risqué,47.6 % de la poche et 73 % de son plafond · +12.65 % sur la semaine · these du 13/12, A/B/C non declenchees
+eToro,Microsoft,MSFT.RTH,68.18,+11.93,Risqué,17.2 % de la poche · +2.78 % · these du 16/12, A/B/C non declenchees
