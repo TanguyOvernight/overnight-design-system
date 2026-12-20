@@ -716,3 +716,14 @@ HTTP 200 · rendu côté serveur (~56 ko) · liste DATÉE et HORODATÉE en CET
 **Exemple du jour, formulé correctement** : *aucune entrée Vallourec ni STMicroelectronics parmi
 les 50 entrées de la première page, **qui couvrent les 14 dernières heures seulement** — l'absence
 n'est donc informative que sur cette fenêtre.*
+
+## 20/12/2026 — lacune : pas de PER ni de BPA pour STM
+`GOOGLEFINANCE("EPA:STMPA";"pe")` et `("eps")` renvoient **`#N/A`**, alors que les mêmes champs
+fonctionnent pour `NASDAQ:MSFT` *(PER 22,05 · BPA 19,15)* et `NYSE:LLY` *(PER 44,26)*.
+> *Conséquence concrète : **je n'ai pas pu rapporter le contrat AWS à une base de bénéfices**, donc
+> je n'ai pas révisé le seuil de 42 € — ni à la hausse ni à la baisse. **Dit plutôt que bricolé.***
+>
+> **Hypothèse à tester** : les champs fondamentaux de GOOGLEFINANCE semblent servis pour les places
+> américaines et pas pour Euronext Paris. *À vérifier sur une autre valeur parisienne avant d'en
+> faire une règle — et en attendant, pour une valeur de Paris, la valorisation doit venir d'ailleurs
+> que du canal Sheets.*

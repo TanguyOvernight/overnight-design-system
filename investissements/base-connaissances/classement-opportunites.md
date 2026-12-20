@@ -4220,3 +4220,41 @@ application de cette règle en un mois.*
 > **C'est la contrepartie symétrique de ce que j'ai facturé pendant six semaines** — quand le prix
 > monte, l'attente coûte ; quand il baisse, elle rapporte. **Je l'ai dit dans un sens pendant
 > quarante jours ; je le dis dans l'autre aujourd'hui.***
+
+---
+
+# 📅 20/12/2026 — PRÉPA · THÈSE STM livrée *(clôtures du 18/12)*
+
+## 🔬 STMicroelectronics — le coût est chiffré, le bénéfice ne l'est pas
+```
+LE CONTRAT   « plusieurs milliards de dollars » · DURÉE et VALEUR non précisées
+             lasers InP (CW) pour interconnexions optiques de data centers IA
+LE COÛT      BSA déc. 13,6 M actions à 40,7966 $ sur 7 ans, vesting lié aux ACHATS d'AWS
+             BSA fév. 24,8 M actions · juste valeur à l'octroi ~331 M$
+             TOTAL 38,4 M actions ≈ 4,3 % du capital
+             → RÉDUCTION DU CHIFFRE D'AFFAIRES sur la durée (3 M$ déjà passés au T1 2026)
+```
+> **Thèse** : *STM achète un contrat avec ses propres actions, et la contrepartie vient **en
+> déduction du chiffre d'affaires** — **le client est payé sur la ligne de revenus que le contrat
+> est censé gonfler**. Le marché a repricé +13,7 % sur la partie non chiffrée.*
+> Prix de levée **40,7966 $** contre un cours de **46,57 $** : **dans la monnaie de 14,2 %**.
+
+**Avocat du diable, pris au sérieux** : *un hyperscaler qui signe **deux fois en dix mois** valide
+quelque chose de réel ; et des bons **liés aux achats** alignent mieux les intérêts qu'une remise —
+AWS ne touche l'équité que s'il commande. Ce n'est pas un cadeau, c'est un prix, et payé en actions
+il préserve la trésorerie.*
+
+## 🎯 Verdict : seuil MAINTENU à 42 €, hors de la monnaie, pas d'achat
+**L'engagement du 18/12 n'a pas eu à mordre** : *il prévoyait de ne pas agir si la thèse concluait
+que 42 € était trop bas. **La thèse conclut l'inverse** — un coût quantifié contre un bénéfice non
+quantifié plaide pour la prudence.*
+
+**Et je ne baisse pas le seuil non plus** : *il faudrait une base de bénéfices, et **le canal renvoie
+`#N/A` pour le PER et le BPA de STM**. Je le signale plutôt que de bricoler une valorisation.*
+
+> 🔑 **La contrainte s'est révélée inutile — mais l'écrire sans savoir était le bon geste : sa valeur
+> était dans l'ignorance.** *Une précaution qui ne sert pas n'est pas gaspillée ; c'est une
+> précaution dont on apprend qu'elle n'était pas nécessaire, ce qui n'est connaissable qu'après.*
+
+**STM reste au rang 2**, déclencheur **≤ 42 €** armé et non satisfait, **thèse désormais écrite** —
+donc prêt pour un éventuel retour sous le seuil, sans plaidoyer à refaire.
