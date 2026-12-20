@@ -1,6 +1,6 @@
 {
  "_doc": "Source de vérité du job board artifact. Chaque run quotidien : ajouter les NOUVELLES offres publiées au brief, mettre à jour st (ouverte/fermee/incertaine) et jours des suivies, puis python3 state/build_board.py et republier l'artifact (même URL). Champs : d=date publication brief, b=n° brief, s=cible|solide|avoir, st=ouverte|fermee|incertaine, t=titre, c=entreprise, l=lieu, tx=taux, ct=contrat, xp=expérience exigée, u=lien verbatim (null=à retrouver), n=note/accroche, g=GenAI, cl=mention Claude, dl=deadline, suivi=pin re-checké quotidiennement, depuis=date première apparition pour les suivies",
- "maj": "2026-12-19",
+ "maj": "2026-12-20",
  "offres": [
   {
    "d": "2026-10-03",
@@ -8060,6 +8060,110 @@
    "inf": [
     "CDD 6 mois",
     "Profil junior (CFC)"
+   ],
+   "at": ""
+  },
+  {
+   "d": "2026-12-20",
+   "b": 110,
+   "st": "ouverte",
+   "cl": false,
+   "dl": "2027-01-30",
+   "s": "solide",
+   "t": "Chargé·e de Communication multimédia (80 %)",
+   "c": "TRAVYS SA / movodis SA (LEB, MBC, TRAVYS)",
+   "l": "Yverdon-les-Bains",
+   "dist": "≈ 35 km (train direct ≈ 25 min)",
+   "tx": "80%",
+   "ct": "n.p.",
+   "xp": "première expérience",
+   "lg": "FR",
+   "g": true,
+   "u": "https://www.jobup.ch/fr/emplois/detail/dc483113-5e85-4e26-a4cc-bb911e4eb557/",
+   "n": "Contenus pour les projets d'infrastructure, la communication interne et institutionnelle : supports imprimés et numériques (rapport d'activité, brochures, présentations), reportages photo et vidéo avec montage, cohérence de l'identité visuelle. Adobe CC, Premiere, Canva et outils d'IA demandés. Annonce en ligne jusqu'au 30.01.",
+   "fit": {
+    "m": 2,
+    "da": 3,
+    "ia": 1,
+    "pct": 72
+   },
+   "ms": [
+    "Design graphique print et digital",
+    "Photo et vidéo",
+    "Identité visuelle"
+   ],
+   "inf": [
+    "Yverdon, au-delà de Morges",
+    "Communication institutionnelle d'une entreprise de transports"
+   ],
+   "at": ""
+  },
+  {
+   "d": "2026-12-20",
+   "b": 110,
+   "st": "ouverte",
+   "cl": false,
+   "dl": null,
+   "s": "solide",
+   "t": "Account Manager",
+   "c": "Publicis Groupe Switzerland (Leo, agence de Lausanne)",
+   "l": "Lausanne",
+   "dist": "≤ 5 km",
+   "tx": "100%",
+   "ct": "n.p.",
+   "xp": "4+ ans en agence",
+   "lg": "EN",
+   "g": true,
+   "u": "https://ch.linkedin.com/jobs/view/account-manager-at-publicis-groupe-switzerland-4503959365",
+   "n": "Gestion de comptes dans une agence créative de 70 personnes (réseau Leo, approche « Hi × Ai ») : campagnes intégrées multi-marchés, relecture critique des créations, adoption d'outils IA par l'équipe.",
+   "fit": {
+    "m": 2,
+    "da": 1,
+    "ia": 1,
+    "pct": 55
+   },
+   "ms": [
+    "Gestion de comptes en agence",
+    "Qualité créative",
+    "Outils IA"
+   ],
+   "inf": [
+    "Poste de gestion de comptes plutôt que de création",
+    "4 ans d'expérience en agence exigés"
+   ],
+   "at": ""
+  },
+  {
+   "d": "2026-12-20",
+   "b": 110,
+   "st": "incertaine",
+   "cl": false,
+   "dl": null,
+   "s": "avoir",
+   "t": "Producteur·rice responsable formats courts (Tataki) 80 %",
+   "c": "RTS",
+   "l": "Genève",
+   "dist": "Genève",
+   "tx": "80%",
+   "ct": "n.p.",
+   "xp": "n.p.",
+   "lg": "FR",
+   "g": false,
+   "u": null,
+   "n": "Tataki, le média social de la RTS pour les moins de 26 ans : formats Instagram et TikTok, rigueur journalistique. Un poste « formats longs » est ouvert en parallèle. Site jobs.srgssr.ch bloqué par le proxy : 🔎 à retrouver en cherchant « Producteur.rice responsable formats courts (Tataki) » RTS sur jobs.srgssr.ch.",
+   "fit": {
+    "m": 2,
+    "da": 1,
+    "ia": 0,
+    "pct": 45
+   },
+   "ms": [
+    "Formats sociaux courts"
+   ],
+   "inf": [
+    "Genève",
+    "Profil journalistique",
+    "Non vérifiée"
    ],
    "at": ""
   }

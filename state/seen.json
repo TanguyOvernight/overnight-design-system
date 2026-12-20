@@ -1,7 +1,7 @@
 {
  "_doc": "État persistant de déduplication. vus = liens/ids déjà rencontrés par source. postees = offres envoyées dans Slack. La clé primaire est toujours le lien/id, jamais la date.",
  "maj": "2026-11-27",
- "dernier_brief": 109,
+ "dernier_brief": 110,
  "vus": {
   "jobup": [
    "https://www.jobup.ch/fr/emplois/detail/e0d84c8f-749d-4fc8-bfe4-c2d090384441/",
@@ -1641,7 +1641,8 @@
    "00acc556-cf5b-402e-b48d-23fad97f2ef3",
    "95b12c53-52c5-4354-94c3-68ab85b41f80",
    "f00f36f9-baec-49c4-a2e2-825786d7aa7b",
-   "e49e8a2f-ba83-4e83-aa98-b6a2698a7bde"
+   "e49e8a2f-ba83-4e83-aa98-b6a2698a7bde",
+   "dc483113-5e85-4e26-a4cc-bb911e4eb557"
   ],
   "ats_employeurs": [
    "https://recrutement.eben-hezer.ch/jobs/7602918-responsable-communication-et-recherche-de-fonds",
@@ -6182,7 +6183,8 @@
    "4504315246",
    "4503995167",
    "4502096522",
-   "4502504044"
+   "4502504044",
+   "4503959365"
   ],
   "chuv": [
    "https://recrutement.chuv.ch/vacancy/motion-designer-videaste-au-sein-du-service-de-communication-316433.html"
@@ -8639,7 +8641,9 @@
    "5eb32643-d841-4ba7-94d0-c6d1e9d20fd2",
    "07d7d969-aae7-4168-b35e-f260b7e75c3c",
    "9508a791-ff95-4239-856d-d23481edf70c",
-   "2de74654-d999-458a-bb85-6060d728c48a"
+   "2de74654-d999-458a-bb85-6060d728c48a",
+   "60407d61-a976-4582-ab8d-33a718dde67d",
+   "025015c4-0c18-4b0f-8281-1b33ebafd910"
   ]
  },
  "postees": [
@@ -11467,6 +11471,30 @@
    "titre": "Auxiliaire Interactive Media Designer – 6 mois (100 %)",
    "entreprise": "ECA - Etablissement Cantonal d'assurance",
    "lien": "https://www.jobs.ch/fr/offres-emplois/detail/f00f36f9-baec-49c4-a2e2-825786d7aa7b/"
+  },
+  {
+   "brief": 110,
+   "date": "2026-12-20",
+   "score": "✅",
+   "titre": "Chargé·e de Communication multimédia (80 %)",
+   "entreprise": "TRAVYS SA / movodis SA (LEB, MBC, TRAVYS)",
+   "lien": "https://www.jobup.ch/fr/emplois/detail/dc483113-5e85-4e26-a4cc-bb911e4eb557/"
+  },
+  {
+   "brief": 110,
+   "date": "2026-12-20",
+   "score": "✅",
+   "titre": "Account Manager",
+   "entreprise": "Publicis Groupe Switzerland (Leo, agence de Lausanne)",
+   "lien": "https://ch.linkedin.com/jobs/view/account-manager-at-publicis-groupe-switzerland-4503959365"
+  },
+  {
+   "brief": 110,
+   "date": "2026-12-20",
+   "score": "👀",
+   "titre": "Producteur·rice responsable formats courts (Tataki) 80 %",
+   "entreprise": "RTS",
+   "lien": null
   }
  ]
 }
