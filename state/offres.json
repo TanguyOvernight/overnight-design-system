@@ -1,6 +1,6 @@
 {
  "_doc": "Source de vérité du job board artifact. Chaque run quotidien : ajouter les NOUVELLES offres publiées au brief, mettre à jour st (ouverte/fermee/incertaine) et jours des suivies, puis python3 state/build_board.py et republier l'artifact (même URL). Champs : d=date publication brief, b=n° brief, s=cible|solide|avoir, st=ouverte|fermee|incertaine, t=titre, c=entreprise, l=lieu, tx=taux, ct=contrat, xp=expérience exigée, u=lien verbatim (null=à retrouver), n=note/accroche, g=GenAI, cl=mention Claude, dl=deadline, suivi=pin re-checké quotidiennement, depuis=date première apparition pour les suivies",
- "maj": "2026-12-20",
+ "maj": "2026-12-21",
  "offres": [
   {
    "d": "2026-10-03",
@@ -8164,6 +8164,145 @@
     "Genève",
     "Profil journalistique",
     "Non vérifiée"
+   ],
+   "at": ""
+  },
+  {
+   "d": "2026-12-21",
+   "b": 111,
+   "st": "ouverte",
+   "cl": false,
+   "dl": null,
+   "s": "cible",
+   "t": "Senior Creative Producer (Meta, Google, AppLovin)",
+   "c": "A-Players (produit B2C par abonnement)",
+   "l": "Remote (annonce rattachée à Fully, VS)",
+   "dist": "Remote",
+   "tx": "100%",
+   "ct": "n.p.",
+   "xp": "2+ ans",
+   "lg": "EN",
+   "g": true,
+   "u": "https://ch.linkedin.com/jobs/view/senior-creative-producer-meta-google-applovin-at-a-players-4504529609",
+   "n": "Créer soi-même des visuels statiques et vidéo avec des outils IA pour les funnels d'acquisition (Meta, Google, AppLovin), développer des workflows IA et automatiser la production créative. Demande une pratique avancée de la génération image/vidéo, des workflows sur mesure, des « AI skills » et de la gestion de contexte. Accès à tous les outils IA, full remote.",
+   "fit": {
+    "m": 2,
+    "da": 2,
+    "ia": 3,
+    "pct": 82
+   },
+   "ms": [
+    "Production créative par IA",
+    "Workflows et automatisation",
+    "Créas performance (Meta, Google)"
+   ],
+   "inf": [
+    "Très orienté performance et acquisition payante",
+    "Employeur peu identifiable"
+   ],
+   "at": ""
+  },
+  {
+   "d": "2026-12-21",
+   "b": 111,
+   "st": "incertaine",
+   "cl": false,
+   "dl": null,
+   "s": "avoir",
+   "t": "Growth, Brand & Marketing",
+   "c": "coprod (robotique)",
+   "l": "Lausanne",
+   "dist": "≤ 5 km ?",
+   "tx": "n.p.",
+   "ct": "n.p.",
+   "xp": "n.p.",
+   "lg": "EN",
+   "g": false,
+   "u": null,
+   "n": "Startup de robotique matérielle : réseaux sociaux (X, LinkedIn, YouTube, Instagram, Discord), contenus avec les ingénieurs (build logs, démos, vidéo courte, simulateur co:dodo), campagnes de lancement, newsletter. Aucun lien vérifiable (Indeed 401, agrégateurs bloqués) : 🔎 à retrouver en cherchant « Growth, Brand & Marketing » coprod sur Google Jobs ou le site de coprod.",
+   "fit": {
+    "m": 3,
+    "da": 1,
+    "ia": 0,
+    "pct": 60
+   },
+   "ms": [
+    "Social et communauté",
+    "Vidéo courte",
+    "Campagnes de lancement"
+   ],
+   "inf": [
+    "Non vérifiée",
+    "Campagnes autour d'événements et de hackathons"
+   ],
+   "at": ""
+  },
+  {
+   "d": "2026-12-21",
+   "b": 111,
+   "st": "incertaine",
+   "cl": false,
+   "dl": null,
+   "s": "avoir",
+   "t": "Senior Design Artificial Intelligence Technologist",
+   "c": "Logitech (équipe Logitech Design System)",
+   "l": "Lausanne",
+   "dist": "≤ 5 km",
+   "tx": "n.p.",
+   "ct": "n.p.",
+   "xp": "senior",
+   "lg": "EN",
+   "g": true,
+   "u": "https://swissaijob.ch/jobs/logitech-lausanne-senior-design-artificial-intelligence-technologist-58941",
+   "n": "Construire des outils IA (LLM, agents, MCP) pour rendre le design system de Logitech plus simple à utiliser : intégrations Figma, Illustrator et Google Workspace. Le poste fait le lien entre design, IA et ingénierie. Hybride.",
+   "fit": {
+    "m": 0,
+    "da": 2,
+    "ia": 3,
+    "pct": 55
+   },
+   "ms": [
+    "Outils IA pour designers",
+    "Design system",
+    "LLM, agents, MCP"
+   ],
+   "inf": [
+    "Non confirmée sur le site Workday de Logitech",
+    "Profil technique (classé Engineering)"
+   ],
+   "at": ""
+  },
+  {
+   "d": "2026-12-21",
+   "b": 111,
+   "st": "ouverte",
+   "cl": false,
+   "dl": "2027-01-30",
+   "s": "avoir",
+   "t": "Spécialiste Communication de projets d'infrastructure (80 %)",
+   "c": "TRAVYS SA / movodis SA",
+   "l": "Yverdon-les-Bains",
+   "dist": "≈ 35 km",
+   "tx": "80%",
+   "ct": "n.p.",
+   "xp": "expérience confirmée",
+   "lg": "FR",
+   "g": false,
+   "u": "https://www.jobup.ch/fr/emplois/detail/863a632e-2a51-4eff-aca0-87ae88de9d72/",
+   "n": "Communication des chantiers ferroviaires auprès des riverains, des autorités et des médias ; vulgarisation des enjeux techniques, coordination des supports, communication interne et institutionnelle.",
+   "fit": {
+    "m": 2,
+    "da": 0,
+    "ia": 0,
+    "pct": 40
+   },
+   "ms": [
+    "Communication de projets",
+    "Relations publiques"
+   ],
+   "inf": [
+    "Yverdon",
+    "Communication institutionnelle et relations publiques"
    ],
    "at": ""
   }

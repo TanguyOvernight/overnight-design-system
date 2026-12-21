@@ -1,7 +1,7 @@
 {
  "_doc": "État persistant de déduplication. vus = liens/ids déjà rencontrés par source. postees = offres envoyées dans Slack. La clé primaire est toujours le lien/id, jamais la date.",
  "maj": "2026-11-27",
- "dernier_brief": 110,
+ "dernier_brief": 111,
  "vus": {
   "jobup": [
    "https://www.jobup.ch/fr/emplois/detail/e0d84c8f-749d-4fc8-bfe4-c2d090384441/",
@@ -1642,7 +1642,8 @@
    "95b12c53-52c5-4354-94c3-68ab85b41f80",
    "f00f36f9-baec-49c4-a2e2-825786d7aa7b",
    "e49e8a2f-ba83-4e83-aa98-b6a2698a7bde",
-   "dc483113-5e85-4e26-a4cc-bb911e4eb557"
+   "dc483113-5e85-4e26-a4cc-bb911e4eb557",
+   "863a632e-2a51-4eff-aca0-87ae88de9d72"
   ],
   "ats_employeurs": [
    "https://recrutement.eben-hezer.ch/jobs/7602918-responsable-communication-et-recherche-de-fonds",
@@ -6184,7 +6185,8 @@
    "4503995167",
    "4502096522",
    "4502504044",
-   "4503959365"
+   "4503959365",
+   "4504529609"
   ],
   "chuv": [
    "https://recrutement.chuv.ch/vacancy/motion-designer-videaste-au-sein-du-service-de-communication-316433.html"
@@ -6261,7 +6263,12 @@
    "ashby:kraken.com/9cdd4c99-0f19-4886-aa13-ca0327cec800",
    "ashby:kraken.com/e0230515-9bbe-4fbd-a183-9444bcd8c56f",
    "jobscout24:f2fee45f-1b7a-4bd6-a76e-fe163a6da1db",
-   "jobscout24:33c64f10-a9e3-42dd-b360-76589c3d213f"
+   "jobscout24:33c64f10-a9e3-42dd-b360-76589c3d213f",
+   "swissaijob-58941",
+   "coprod-growth-brand",
+   "jobscout24-d35b6a0a",
+   "kraken-1de8e4bb",
+   "kraken-6064492d"
   ],
   "ashby": [
    "adaptyv:5a44f0eb",
@@ -11495,6 +11502,38 @@
    "titre": "Producteur·rice responsable formats courts (Tataki) 80 %",
    "entreprise": "RTS",
    "lien": null
+  },
+  {
+   "brief": 111,
+   "date": "2026-12-21",
+   "score": "🎯",
+   "titre": "Senior Creative Producer (Meta, Google, AppLovin)",
+   "entreprise": "A-Players (produit B2C par abonnement)",
+   "lien": "https://ch.linkedin.com/jobs/view/senior-creative-producer-meta-google-applovin-at-a-players-4504529609"
+  },
+  {
+   "brief": 111,
+   "date": "2026-12-21",
+   "score": "👀",
+   "titre": "Growth, Brand & Marketing",
+   "entreprise": "coprod (robotique)",
+   "lien": null
+  },
+  {
+   "brief": 111,
+   "date": "2026-12-21",
+   "score": "👀",
+   "titre": "Senior Design Artificial Intelligence Technologist",
+   "entreprise": "Logitech (équipe Logitech Design System)",
+   "lien": "https://swissaijob.ch/jobs/logitech-lausanne-senior-design-artificial-intelligence-technologist-58941"
+  },
+  {
+   "brief": 111,
+   "date": "2026-12-21",
+   "score": "👀",
+   "titre": "Spécialiste Communication de projets d'infrastructure (80 %)",
+   "entreprise": "TRAVYS SA / movodis SA",
+   "lien": "https://www.jobup.ch/fr/emplois/detail/863a632e-2a51-4eff-aca0-87ae88de9d72/"
   }
  ]
 }
