@@ -727,3 +727,28 @@ fonctionnent pour `NASDAQ:MSFT` *(PER 22,05 · BPA 19,15)* et `NYSE:LLY` *(PER 4
 > américaines et pas pour Euronext Paris. *À vérifier sur une autre valeur parisienne avant d'en
 > faire une règle — et en attendant, pour une valeur de Paris, la valorisation doit venir d'ailleurs
 > que du canal Sheets.*
+
+## 21/12/2026 — 📏 mes propres séries contiennent les bornes annuelles et je ne les interrogeais pas
+**891 lignes dans `valeurs.csv` depuis le 02/01/2026**, et je n'avais **jamais** calculé où chaque
+ligne se situe dans son année.
+```
+                        du plus bas    du plus haut    (date du haut)
+Nvidia                     +18,6 %        −38,2 %        05/10
+Microsoft                  +36,3 %        −15,0 %        04/11
+Tesla                      +40,9 %         −6,4 %        03/12
+VTI / SWDA / WPEA          +23,6 / +21,2 / +6,3 %   −1,9 / −2,0 / −1,7 %   12/10
+```
+> ☠️ *Le cœur est à ses plus hauts ; les deux plus grosses lignes du risqué sont 38 % et 15 % sous
+> les leurs. **Trois semaines de briefs ont commenté des séances et des fenêtres hebdomadaires sans
+> jamais situer un mouvement dans l'année** — le « rebond de +11,75 % » du 17/12 partait d'un plus
+> bas de 52 semaines dans un titre à −38 % depuis octobre.*
+>
+> 🔑 **Même faute que R81, transposée** : là-bas je n'ouvrais pas le canal Euronext que j'avais
+> moi-même désigné ; ici je n'interrogeais pas **mes propres fichiers**. **Et celui-ci est à coût
+> nul : pas de réseau, pas d'hôte bloqué, pas de dépendance.** *Je détiens des instruments que je
+> n'ouvre pas.*
+
+**Recette** *(à relancer au brief dès que c'est pertinent)* : lire `valeurs.csv`, grouper par
+`ligne`, sortir min/max/dernier avec leurs dates, et exprimer l'écart au plus haut et au plus bas.
+*Attention : ces séries portent la **valeur en euros de la ligne**, change inclus — pas le cours
+nu. C'est précisément ce qui compte pour le détenteur, mais il faut le dire.*
