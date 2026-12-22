@@ -1,7 +1,7 @@
 {
  "_doc": "État persistant de déduplication. vus = liens/ids déjà rencontrés par source. postees = offres envoyées dans Slack. La clé primaire est toujours le lien/id, jamais la date.",
  "maj": "2026-11-27",
- "dernier_brief": 111,
+ "dernier_brief": 112,
  "vus": {
   "jobup": [
    "https://www.jobup.ch/fr/emplois/detail/e0d84c8f-749d-4fc8-bfe4-c2d090384441/",
@@ -1643,7 +1643,8 @@
    "f00f36f9-baec-49c4-a2e2-825786d7aa7b",
    "e49e8a2f-ba83-4e83-aa98-b6a2698a7bde",
    "dc483113-5e85-4e26-a4cc-bb911e4eb557",
-   "863a632e-2a51-4eff-aca0-87ae88de9d72"
+   "863a632e-2a51-4eff-aca0-87ae88de9d72",
+   "372271a2-feda-4b47-9e36-8f53af9ecebd"
   ],
   "ats_employeurs": [
    "https://recrutement.eben-hezer.ch/jobs/7602918-responsable-communication-et-recherche-de-fonds",
@@ -6186,7 +6187,14 @@
    "4502096522",
    "4502504044",
    "4503959365",
-   "4504529609"
+   "4504529609",
+   "4502861494",
+   "4502867191",
+   "4504039519",
+   "4504076806",
+   "4503130339",
+   "4504895852",
+   "4504596626"
   ],
   "chuv": [
    "https://recrutement.chuv.ch/vacancy/motion-designer-videaste-au-sein-du-service-de-communication-316433.html"
@@ -11534,6 +11542,38 @@
    "titre": "Spécialiste Communication de projets d'infrastructure (80 %)",
    "entreprise": "TRAVYS SA / movodis SA",
    "lien": "https://www.jobup.ch/fr/emplois/detail/863a632e-2a51-4eff-aca0-87ae88de9d72/"
+  },
+  {
+   "brief": 112,
+   "date": "2026-12-22",
+   "score": "✅",
+   "titre": "Responsable communication - Recherche et Initiatives stratégiques",
+   "entreprise": "EPFL (Vice-présidence recherche et initiatives stratégiques)",
+   "lien": "https://www.jobup.ch/fr/emplois/detail/372271a2-feda-4b47-9e36-8f53af9ecebd/"
+  },
+  {
+   "brief": 112,
+   "date": "2026-12-22",
+   "score": "✅",
+   "titre": "Chef de projet marketing & Copywriter",
+   "entreprise": "Propulse Lab pour une marque suisse de compléments alimentaires",
+   "lien": "https://ch.linkedin.com/jobs/view/chef-de-projet-marketing-copywriter-at-propulse-lab-4502861494"
+  },
+  {
+   "brief": 112,
+   "date": "2026-12-22",
+   "score": "👀",
+   "titre": "Lead Coordinator Social Media",
+   "entreprise": "Audemars Piguet",
+   "lien": "https://ch.linkedin.com/jobs/view/lead-coordinator-social-media-at-audemars-piguet-4504039519"
+  },
+  {
+   "brief": 112,
+   "date": "2026-12-22",
+   "score": "👀",
+   "titre": "Chef de projet Acquisition Digitale",
+   "entreprise": "Propulse Lab pour une marque suisse de compléments alimentaires",
+   "lien": "https://ch.linkedin.com/jobs/view/chef-de-projet-acquisition-digitale-at-propulse-lab-4502867191"
   }
  ]
 }

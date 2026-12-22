@@ -1,6 +1,6 @@
 {
  "_doc": "Suivi des meilleures offres en cours : 🎯 passées + ✅ likées + ✉️, tant que non déclinées ni envoyées. Re-check à CHAQUE run, MÉTHODE STRICTE (règle 04.09) : GET avec suivi de redirections — en ligne seulement si l'URL FINALE contient l'identifiant ET contenu d'offre présent ; 301 vers catégorie = fermée ; 404/410 = fermée. GRANDE PURGE exécutée le 04.09 (egress ouvert) : 10 retirées sur 13, bilan au brief n°8bis et au journal.",
- "maj": "2026-12-21",
+ "maj": "2026-12-22",
  "fermees_recemment": [
   "QoQa Content Manager Brico & Jardin (📌 11.09→24.09) : 410 Gone sur le lien canonique jobup au GET du 24.09 — retirée après 13 j ; QoQa a publié un Social Media Manager 60% le même jour (réorganisation équipe contenu)",
   "CHUV Motion designer-vidéaste (📌 28.08→08.09) : page « Annonce fermée » au GET du 08.09 — retirée ; 1 mois en ligne au total",
@@ -168,6 +168,17 @@
    "statut": "fermée",
    "fermee_le": "2026-12-02",
    "raison": "API guest LinkedIn 404 sur 2 passages (les autres épinglées en 200)"
+  },
+  {
+   "id": "cche-editorial",
+   "titre": "Coordinateur·rice communication éditoriale (80-100%)",
+   "entreprise": "CCHE",
+   "lieu": "Lausanne",
+   "score": "✅",
+   "lien": "https://ch.talent.com/view?id=645907223322761536&utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
+   "premiere_apparition": "2026-12-05",
+   "dernier_check": "2026-12-09",
+   "statut": "fermée 22.12 (talent.com 404 ×2, page générique)"
   }
  ],
  "purge_04_09": {
@@ -399,17 +410,6 @@
    "statut": "en ligne (API jobup 200, fin de publication 04.01.2027)"
   },
   {
-   "id": "cche-editorial",
-   "titre": "Coordinateur·rice communication éditoriale (80-100%)",
-   "entreprise": "CCHE",
-   "lieu": "Lausanne",
-   "score": "✅",
-   "lien": "https://ch.talent.com/view?id=645907223322761536&utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
-   "premiere_apparition": "2026-12-05",
-   "dernier_check": "2026-12-09",
-   "statut": "en ligne (talent.com 200, non expirée) — vérif manuelle, hors recheck.py"
-  },
-  {
    "id": "jobgether-aiccprod",
    "titre": "AI Content Creator & Production Specialist",
    "entreprise": "Jobgether (client non nommé)",
@@ -507,6 +507,28 @@
    "premiere_apparition": "2026-12-21",
    "dernier_check": "2026-12-21",
    "statut": "en ligne (API guest 200 ✔ 21.12)"
+  },
+  {
+   "id": "epfl-vps-comm",
+   "titre": "Responsable communication - Recherche et Initiatives stratégiques",
+   "entreprise": "EPFL",
+   "lieu": "Lausanne",
+   "score": "✅",
+   "lien": "https://www.jobup.ch/fr/emplois/detail/372271a2-feda-4b47-9e36-8f53af9ecebd/",
+   "premiere_apparition": "2026-12-22",
+   "dernier_check": "2026-12-22",
+   "statut": "en ligne (API JobCloud is_active ✔ 22.12), clôture 24.12"
+  },
+  {
+   "id": "propulse-copywriter",
+   "titre": "Chef de projet marketing & Copywriter",
+   "entreprise": "Propulse Lab",
+   "lieu": "Lausanne",
+   "score": "✅",
+   "lien": "https://ch.linkedin.com/jobs/view/chef-de-projet-marketing-copywriter-at-propulse-lab-4502861494",
+   "premiere_apparition": "2026-12-22",
+   "dernier_check": "2026-12-22",
+   "statut": "en ligne (API guest 200 ✔ 22.12)"
   }
  ]
 }

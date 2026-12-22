@@ -1,6 +1,6 @@
 {
  "_doc": "Source de vérité du job board artifact. Chaque run quotidien : ajouter les NOUVELLES offres publiées au brief, mettre à jour st (ouverte/fermee/incertaine) et jours des suivies, puis python3 state/build_board.py et republier l'artifact (même URL). Champs : d=date publication brief, b=n° brief, s=cible|solide|avoir, st=ouverte|fermee|incertaine, t=titre, c=entreprise, l=lieu, tx=taux, ct=contrat, xp=expérience exigée, u=lien verbatim (null=à retrouver), n=note/accroche, g=GenAI, cl=mention Claude, dl=deadline, suivi=pin re-checké quotidiennement, depuis=date première apparition pour les suivies",
- "maj": "2026-12-21",
+ "maj": "2026-12-22",
  "offres": [
   {
    "d": "2026-10-03",
@@ -7179,7 +7179,7 @@
   {
    "d": "2026-12-05",
    "b": 95,
-   "st": "ouverte",
+   "st": "fermee",
    "cl": false,
    "dl": null,
    "s": "solide",
@@ -8303,6 +8303,142 @@
    "inf": [
     "Yverdon",
     "Communication institutionnelle et relations publiques"
+   ],
+   "at": ""
+  },
+  {
+   "d": "2026-12-22",
+   "b": 112,
+   "st": "ouverte",
+   "cl": false,
+   "dl": "2026-12-24",
+   "s": "solide",
+   "t": "Responsable communication - Recherche et Initiatives stratégiques",
+   "c": "EPFL (Vice-présidence recherche et initiatives stratégiques)",
+   "l": "Lausanne (Ecublens)",
+   "dist": "≈ 5 km",
+   "tx": "80-100%",
+   "ct": "CDI",
+   "xp": "expérience confirmée",
+   "lg": "FR + EN",
+   "g": false,
+   "u": "https://www.jobup.ch/fr/emplois/detail/372271a2-feda-4b47-9e36-8f53af9ecebd/",
+   "n": "Faire connaître les initiatives stratégiques de l'EPFL (IA, santé, durabilité) : articles, interviews, portraits, posts LinkedIn, contenus visuels, conception graphique de présentations, pages web. Poste très opérationnel. ⏰ L'annonce s'arrête le 24.12.",
+   "fit": {
+    "m": 2,
+    "da": 2,
+    "ia": 1,
+    "pct": 72
+   },
+   "ms": [
+    "Contenus éditoriaux et visuels",
+    "Conception graphique",
+    "Web et réseaux sociaux"
+   ],
+   "inf": [
+    "Annonce close le 24.12",
+    "Organisation d'événements scientifiques en partie"
+   ],
+   "at": ""
+  },
+  {
+   "d": "2026-12-22",
+   "b": 112,
+   "st": "ouverte",
+   "cl": false,
+   "dl": null,
+   "s": "solide",
+   "t": "Chef de projet marketing & Copywriter",
+   "c": "Propulse Lab pour une marque suisse de compléments alimentaires",
+   "l": "Lausanne",
+   "dist": "≤ 5 km",
+   "tx": "100%",
+   "ct": "n.p.",
+   "xp": "n.p.",
+   "lg": "FR (DE/IT un plus)",
+   "g": false,
+   "u": "https://ch.linkedin.com/jobs/view/chef-de-projet-marketing-copywriter-at-propulse-lab-4502861494",
+   "n": "Équipe d'une dizaine de personnes qui vend des compléments alimentaires haut de gamme aux plus de 60 ans en Europe : stratégie marketing d'une gamme, offres et messages, rédaction des contenus de vente, tunnels de conversion, séquences email, A/B tests et suivi des KPI.",
+   "fit": {
+    "m": 3,
+    "da": 0,
+    "ia": 0,
+    "pct": 60
+   },
+   "ms": [
+    "Copywriting de vente",
+    "Tunnels et emailing",
+    "Pilotage par les KPI"
+   ],
+   "inf": [
+    "Marketing direct très orienté conversion",
+    "Employeur non nommé (via Propulse Lab)"
+   ],
+   "at": ""
+  },
+  {
+   "d": "2026-12-22",
+   "b": 112,
+   "st": "ouverte",
+   "cl": false,
+   "dl": null,
+   "s": "avoir",
+   "t": "Lead Coordinator Social Media",
+   "c": "Audemars Piguet",
+   "l": "Le Brassus (VD)",
+   "dist": "Vallée de Joux, ≈ 1 h 15 en TP",
+   "tx": "100%",
+   "ct": "n.p.",
+   "xp": "n.p.",
+   "lg": "FR/EN",
+   "g": false,
+   "u": "https://ch.linkedin.com/jobs/view/lead-coordinator-social-media-at-audemars-piguet-4504039519",
+   "n": "Stratégie social media de la Maison, calendrier éditorial, coordination de la production et de la publication, campagnes organiques et payantes, newsletters et landing pages, outils comme Sprinklr, relation avec les agences.",
+   "fit": {
+    "m": 3,
+    "da": 1,
+    "ia": 0,
+    "pct": 55
+   },
+   "ms": [
+    "Stratégie et calendrier social",
+    "Campagnes digitales luxe"
+   ],
+   "inf": [
+    "Le Brassus, loin en transports"
+   ],
+   "at": ""
+  },
+  {
+   "d": "2026-12-22",
+   "b": 112,
+   "st": "ouverte",
+   "cl": false,
+   "dl": null,
+   "s": "avoir",
+   "t": "Chef de projet Acquisition Digitale",
+   "c": "Propulse Lab pour une marque suisse de compléments alimentaires",
+   "l": "Lausanne",
+   "dist": "≤ 5 km",
+   "tx": "100%",
+   "ct": "n.p.",
+   "xp": "n.p.",
+   "lg": "FR",
+   "g": false,
+   "u": "https://ch.linkedin.com/jobs/view/chef-de-projet-acquisition-digitale-at-propulse-lab-4502867191",
+   "n": "Même entreprise que l'offre copywriter : stratégie paid media (Meta, Google, YouTube, Taboola), gestion des campagnes, optimisation du tunnel et des landing pages, suivi CPA et ROAS.",
+   "fit": {
+    "m": 2,
+    "da": 0,
+    "ia": 0,
+    "pct": 40
+   },
+   "ms": [
+    "Paid media",
+    "Optimisation de conversion"
+   ],
+   "inf": [
+    "Rôle très orienté acquisition payante"
    ],
    "at": ""
   }
