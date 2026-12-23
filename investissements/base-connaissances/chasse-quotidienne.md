@@ -3935,3 +3935,25 @@ est une décision.*
 > expliquait pourquoi mes erreurs vont dans le sens de mes intérêts — **ici elles vont dans le
 > sens de mon attention**, ce qui est plus difficile à détecter parce que ça ne ressemble pas à un
 > biais, seulement à de la fatigue.*
+
+---
+
+## R82 — Les chiffres à jour sous une légende périmée ne sont pas des données à jour *(23/12/2026)*
+
+**Tenir une donnée à jour, ce n'est pas tenir à jour le nombre : c'est tenir à jour tout ce qui dit
+au lecteur ce que le nombre signifie.** *Pendant trois semaines, les neuf séries du tableau de bord
+ont été alimentées chaque matin pendant que leurs descriptions restaient figées au 26-28 novembre.
+Deux d'entre elles affirmaient encore des motifs que j'avais explicitement retirés — dont l'enquête
+de la SEC comme fondement de la recommandation Nvidia, retirée le 30 novembre.*
+
+**Règle.** *Un fichier de données a deux parties : la série et ce qui l'explique. La seconde vieillit
+sans prévenir, parce que rien ne la fait échouer. **Toute correction portée au raisonnement doit être
+reportée partout où ce raisonnement est écrit**, et pas seulement là où je l'ai écrit en dernier.*
+
+**Mise en œuvre.** *Relecture des descriptions à la **Revue du samedi**, au même titre que la Vérif'
+des appels. Et une correction se porte **en toutes lettres** dans la description corrigée, jamais par
+simple effacement : un lecteur qui a lu la version fausse doit pouvoir voir qu'elle l'était.*
+
+> ⚠️ *Détecté par un changement d'outillage, pas par une vérification — comme la destruction des
+> séries du 03/12, détectée par git. **Deux fois en trois semaines, ce qui a trouvé la faute était un
+> accident.** C'est le vrai motif de cette règle : les accidents ne se programment pas.*
