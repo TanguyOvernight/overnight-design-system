@@ -1,12 +1,13 @@
 rang,candidat,cours,devise,seuil,statut
-1,Cœur World (WPEA),7.16,€,,ACHAT — 42 parts = 300.72 € (ordre gratuit de décembre, expire le 31/12) · R 27.93 % → 23.06 % · 64 jours · a 1.2 % de son plus haut de l'annee : la DECISION de detenir le coeur ne depend pas du prix du jour, le COUT du retard si
-2,STMicroelectronics,43.41,€,42 (HORS DE LA MONNAIE),+3.36 % au-dessus du seuil · these livree le 20/12 : le cout est chiffre (4.3 % de dilution, BSA en reduction du CA) et le benefice ne l'est pas · seuil maintenu a 42 €
-3,Eli Lilly,1314.47,$,PER 33,DORMANTE — PER 42.67 contre 44.26 le 15/12 · il manque -22.7 % · se detend par la baisse du cours
+1,Cœur World (WPEA),7.14,€,,ACHAT — 42 parts = 299.88 € (ordre gratuit, expire le 31/12) · R 27.69 % → 22.84 % · 65 jours · ET C'EST LA CONDITION PREALABLE DE STM, pas son concurrent : l'achat du coeur porte le plafond de risque autorise de 340 € a 440 €
+2,STMicroelectronics,41.77,€,42 (SATISFAIT mais BLOQUE),Declencheur SATISFAIT le 22/12 (0.55 % sous le seuil) · suspension levee le 17/12 · these ecrite le 20/12 · LES TROIS CONDITIONS SONT REUNIES — mais le garde-fou R interdit tout euro risque supplementaire (risque 390.84 € contre un maximum autorise de 340.23 €, depassement de 50.61 €) et 7 actions feraient 113 % du plafond de ligne · BLOQUEE PAR L'ENVELOPPE, PAS PAR LA THESE
+3,Eli Lilly,1321.72,$,PER 33,DORMANTE
 4,Magnum Ice Cream,,€,,Dormant
-radar,Vallourec,16.10,€,,RADAR — +1.77 % · question remplacee le 13/12 : baisse du CA cyclique ou structurelle ?
-non instruite,Sanofi,97.62,€,,NON INSTRUITE
-eliminee T7,Thales,,€,,ELIMINEE sur ACHETABILITE
+radar,Vallourec,16.08,€,,RADAR — question remplacee le 13/12
+non instruite,Sanofi,,€,,NON INSTRUITE
+eliminee T7,Thales,280.30,€,,ELIMINEE sur ACHETABILITE — 1 action = 109 % du plafond de ligne · +5.4 % depuis le 16/12
+eliminee T7,Safran,323.60,€,,ELIMINEE sur ACHETABILITE — 1 action = 126 % du plafond de ligne · +5.3 % depuis le 16/12
 tuée,ICAPE Holding,,€,,TUÉE le 13/11
-ligne detenue,Nvidia,141.44,$,,35.2 % de la poche · -37.8 % sous son plus haut du 05/10 · proposition maintenue
-ligne detenue,Tesla,391.54,$,,47.4 % de la poche · these du 13/12 · soutien UE au systeme d'aide a la conduite
-ligne detenue,Microsoft,458.76,$,,17.5 % de la poche · -13.4 % sous son plus haut · these du 16/12
+ligne detenue,Nvidia,134.93,$,,34.1 % de la poche · proposition de ceder la moitie maintenue — et elle ramenerait R sous la butee (24.11 %)
+ligne detenue,Tesla,392.16,$,,48.2 % de la poche · these du 13/12
+ligne detenue,Microsoft,458.91,$,,17.7 % de la poche · these du 16/12

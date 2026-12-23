@@ -4258,3 +4258,45 @@ quantifié plaide pour la prudence.*
 
 **STM reste au rang 2**, déclencheur **≤ 42 €** armé et non satisfait, **thèse désormais écrite** —
 donc prêt pour un éventuel retour sous le seuil, sans plaidoyer à refaire.
+
+---
+
+# 📅 23/12/2026 — mercredi · STM : les trois conditions réunies, et l'enveloppe dit non *(clôtures du 22/12)*
+
+## 🔔 Le déclencheur est SATISFAIT — et bloqué
+**41,77 € le 22/12, soit 0,55 % sous le seuil de 42 €**, après un plus haut à 43,41 € le 21/12.
+**Suspension levée le 17/12 · thèse écrite le 20/12 · déclencheur satisfait le 22/12 : les trois
+conditions que j'exigeais sont réunies pour la première fois.** *Et le 20/12 j'avais écrit « prêt
+pour un éventuel retour sous le seuil, sans plaidoyer à refaire » — **il n'y a donc rien à
+re-plaider**, et c'était le piège : un refus aurait eu l'apparence du déplacement de poteaux.*
+
+```
+garde-fou R : risque ÷ (cœur + risque) ≤ 25 %
+cœur 1 020,69 €  →  risque maximal autorisé 340,23 €
+risque actuel                               390,84 €
+                                DÉPASSEMENT   50,61 €
+plafond de ligne L = 257,64 € → 7 actions = 292,39 € = 113 % de L (6 actions = 97 %)
+```
+> ⚖️ **Ce n'est pas un jugement : c'est le garde-fou.** *Zéro euro risqué disponible, et 50,61 € à
+> rendre. **Réponse confortable, donc vérifiée avant d'être écrite.***
+>
+> 🔑 **Identique au blocage d'octobre-novembre** *(« bloqué par le garde-fou R » pendant cinq
+> semaines)* : **rien n'a changé sauf le prix.** Et **quatrième candidate bloquée par l'enveloppe et
+> non par la thèse**, après Thales, Safran et les émergents. **Un portefeuille de 1 718 € avec un
+> plafond de risque à 25 % ne peut pas absorber une action unitaire à 290 €** — propriété
+> arithmétique de la taille, à cesser de redécouvrir candidate par candidate.
+
+## 🔑 Le cœur n'est pas le concurrent de STM : il en est la condition préalable
+```
+achat du cœur (299,88 €)   → R 22,84 % · plafond de risque autorisé 340 € → 440 €
+vente moitié Nvidia        → R 24,11 % · repasse sous la butée
+les deux ensemble          → R 18,95 % · marge disponible 138 €
+                             ... toujours insuffisant pour 6 actions STM (250,62 €)
+```
+> *Six semaines durant j'ai présenté l'ordre WPEA comme une fin en soi. **C'est aussi ce qui
+> débloquerait le reste** — et même les deux décisions réunies ne suffisent pas : **le portefeuille
+> doit grandir avant d'acheter des actions unitaires.***
+
+## 🛡️ Safran entre au classement, éliminée d'emblée
+**323,60 € (+5,3 % depuis le 16/12)** → **126 % du plafond de ligne**. **ÉLIMINÉE sur T7**, comme
+Thales *(280,30 €, 109 %)*. *Inscrite pour ne pas avoir à la réexaminer dans trois semaines.*
