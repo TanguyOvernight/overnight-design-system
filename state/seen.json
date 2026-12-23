@@ -1,7 +1,7 @@
 {
  "_doc": "État persistant de déduplication. vus = liens/ids déjà rencontrés par source. postees = offres envoyées dans Slack. La clé primaire est toujours le lien/id, jamais la date.",
  "maj": "2026-11-27",
- "dernier_brief": 112,
+ "dernier_brief": 113,
  "vus": {
   "jobup": [
    "https://www.jobup.ch/fr/emplois/detail/e0d84c8f-749d-4fc8-bfe4-c2d090384441/",
@@ -6194,7 +6194,14 @@
    "4504076806",
    "4503130339",
    "4504895852",
-   "4504596626"
+   "4504596626",
+   "4505429259",
+   "4504400973",
+   "4504431847",
+   "4504639873",
+   "4505477276",
+   "4505402293",
+   "4503540326"
   ],
   "chuv": [
    "https://recrutement.chuv.ch/vacancy/motion-designer-videaste-au-sein-du-service-de-communication-316433.html"
@@ -6250,7 +6257,9 @@
    "ZIP.ch | Digital Marketing Consultant (H/F) Suisse romande | ZIP.ch SA",
    "Rédactrice·eur – Chargé·e de communication | Institut et Haute Ecole de la Santé La Source",
    "Copywriter Marketing Financier - Campagnes à Fort Impact | Jobup",
-   "Coordinateur·rice Marketing | Université de Lausanne - HEC"
+   "Coordinateur·rice Marketing | Université de Lausanne - HEC",
+   "vd-publication-numerique-2612",
+   "tf-adjoint-sg-medias-2612"
   ],
   "lever": [
    "3d1597a7-4535-4f22-8554-9a4a5df242b9",
@@ -11574,6 +11583,38 @@
    "titre": "Chef de projet Acquisition Digitale",
    "entreprise": "Propulse Lab pour une marque suisse de compléments alimentaires",
    "lien": "https://ch.linkedin.com/jobs/view/chef-de-projet-acquisition-digitale-at-propulse-lab-4502867191"
+  },
+  {
+   "brief": 113,
+   "date": "2026-12-23",
+   "score": "👀",
+   "titre": "Watch Marketing Specialist (CDD 1 an)",
+   "entreprise": "Bvlgari (LVMH)",
+   "lien": "https://ch.linkedin.com/jobs/view/watch-marketing-specialist-1-year-contract-at-bvlgari-4505429259"
+  },
+  {
+   "brief": 113,
+   "date": "2026-12-23",
+   "score": "👀",
+   "titre": "Analyst, Corporate Communications EU",
+   "entreprise": "Jobgether (services financiers, client non nommé)",
+   "lien": "https://ch.linkedin.com/jobs/view/analyst-corporate-communications-eu-at-jobgether-4504400973"
+  },
+  {
+   "brief": 113,
+   "date": "2026-12-23",
+   "score": "👀",
+   "titre": "Product Designer (UI/UX)",
+   "entreprise": "Jobgether (services financiers, client non nommé)",
+   "lien": "https://ch.linkedin.com/jobs/view/product-designer-ui-ux-at-jobgether-4504431847"
+  },
+  {
+   "brief": 113,
+   "date": "2026-12-23",
+   "score": "👀",
+   "titre": "Chargé·e de publication/communication numérique",
+   "entreprise": "État de Vaud (direction générale du territoire et du logement)",
+   "lien": null
   }
  ]
 }
