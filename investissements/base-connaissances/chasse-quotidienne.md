@@ -3957,3 +3957,29 @@ simple effacement : un lecteur qui a lu la version fausse doit pouvoir voir qu'e
 > ⚠️ *Détecté par un changement d'outillage, pas par une vérification — comme la destruction des
 > séries du 03/12, détectée par git. **Deux fois en trois semaines, ce qui a trouvé la faute était un
 > accident.** C'est le vrai motif de cette règle : les accidents ne se programment pas.*
+
+---
+
+## R83 — Mesurer le terrain avant d'expliquer pourquoi on n'y trouve rien *(24/12/2026)*
+
+*Dix jeudis de suite j'ai rapporté « rien trouvé » sur le terrain France-smalls, en l'attribuant à la
+contrainte d'acheteabilité et à l'absence de signaux. **Je n'avais jamais relevé le CAC Small.**
+Mesuré le 24 décembre : **+0,12 % sur l'année contre +1,96 % pour le CAC 40**, après un creux à
+−7,72 % début octobre.*
+
+**Règle.** *Avant d'expliquer l'absence de trouvailles sur un terrain, **mesurer le terrain**. Un
+compte rendu négatif n'a de sens que rapporté à ce que le terrain a produit : « rien trouvé sur un
+terrain en hausse de 20 % » et « rien trouvé sur un terrain plat » sont deux constats opposés, et
+j'ai écrit le second dix fois en croyant écrire une observation neutre.*
+
+**Ce que la règle n'autorise pas.** *Un indice plat n'excuse pas l'absence de trouvailles : **il cache
+des titres qui montent**, et les débusquer est exactement le travail. La mesure du terrain est un
+contexte, jamais une dispense.*
+
+**Mise en œuvre.** *Chaque terrain hebdomadaire a son indice de référence, relevé le jour de sa
+chasse. France-smalls → `INDEXEURO:CACS`. Les autres restent à instrumenter.*
+
+> ⚠️ **Troisième instrument possédé-mais-jamais-ouvert en quatre jours** : mes propres séries (21/12),
+> les descriptions du tableau de bord (23/12, R82), l'indice de mon terrain (24/12). **Le motif commun
+> n'est pas l'absence d'outils : c'est l'absence de la question « qu'est-ce que je possède déjà ? ».**
+> *À poser à chaque Revue du samedi, avant de chercher un canal de plus.*
