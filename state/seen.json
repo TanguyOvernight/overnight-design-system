@@ -1,7 +1,7 @@
 {
  "_doc": "État persistant de déduplication. vus = liens/ids déjà rencontrés par source. postees = offres envoyées dans Slack. La clé primaire est toujours le lien/id, jamais la date.",
  "maj": "2026-11-27",
- "dernier_brief": 113,
+ "dernier_brief": 114,
  "vus": {
   "jobup": [
    "https://www.jobup.ch/fr/emplois/detail/e0d84c8f-749d-4fc8-bfe4-c2d090384441/",
@@ -1644,7 +1644,8 @@
    "e49e8a2f-ba83-4e83-aa98-b6a2698a7bde",
    "dc483113-5e85-4e26-a4cc-bb911e4eb557",
    "863a632e-2a51-4eff-aca0-87ae88de9d72",
-   "372271a2-feda-4b47-9e36-8f53af9ecebd"
+   "372271a2-feda-4b47-9e36-8f53af9ecebd",
+   "23fb48ed-7378-4ad4-a3b4-231695d7cf33"
   ],
   "ats_employeurs": [
    "https://recrutement.eben-hezer.ch/jobs/7602918-responsable-communication-et-recherche-de-fonds",
@@ -6201,7 +6202,13 @@
    "4504639873",
    "4505477276",
    "4505402293",
-   "4503540326"
+   "4503540326",
+   "4504980066",
+   "4503584864",
+   "4503192815",
+   "4504969986",
+   "4504978139",
+   "4505904816"
   ],
   "chuv": [
    "https://recrutement.chuv.ch/vacancy/motion-designer-videaste-au-sein-du-service-de-communication-316433.html"
@@ -6259,7 +6266,9 @@
    "Copywriter Marketing Financier - Campagnes à Fort Impact | Jobup",
    "Coordinateur·rice Marketing | Université de Lausanne - HEC",
    "vd-publication-numerique-2612",
-   "tf-adjoint-sg-medias-2612"
+   "tf-adjoint-sg-medias-2612",
+   "alpiq-b2c-growth-2512",
+   "lausanne-aquatique-comm-2512"
   ],
   "lever": [
    "3d1597a7-4535-4f22-8554-9a4a5df242b9",
@@ -6413,7 +6422,9 @@
    "75f5747bc34f6c27",
    "c8b7222603d09e4d",
    "73decb5a4299824b",
-   "b2e2ce1ffaa843fb"
+   "b2e2ce1ffaa843fb",
+   "in-b238a8749522a20b",
+   "in-cc1333e10a84eb82"
   ],
   "jobroom": [
    "6ce0fade-e7cd-41e3-9327-208a9b3f763d",
@@ -11614,6 +11625,30 @@
    "score": "👀",
    "titre": "Chargé·e de publication/communication numérique",
    "entreprise": "État de Vaud (direction générale du territoire et du logement)",
+   "lien": null
+  },
+  {
+   "brief": 114,
+   "date": "2026-12-25",
+   "score": "✅",
+   "titre": "Senior Content & Brand Marketer",
+   "entreprise": "Jobgether (éditeur SaaS B2B, client non nommé)",
+   "lien": "https://ch.linkedin.com/jobs/view/senior-content-brand-marketer-at-jobgether-4504980066"
+  },
+  {
+   "brief": 114,
+   "date": "2026-12-25",
+   "score": "👀",
+   "titre": "Designer Horloger",
+   "entreprise": "Blancpain (Swatch Group)",
+   "lien": "https://ch.linkedin.com/jobs/view/designer-horloger-paudex-at-blancpain-4503584864"
+  },
+  {
+   "brief": 114,
+   "date": "2026-12-25",
+   "score": "👀",
+   "titre": "Responsable communication (70-80 %)",
+   "entreprise": "Lausanne Aquatique (club de natation)",
    "lien": null
   }
  ]

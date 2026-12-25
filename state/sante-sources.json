@@ -174,7 +174,8 @@
   "careers.epfl.ch",
   "www.lausanne.ch",
   "qoqa.jobs",
-  "jobs.srgssr.ch"
+  "jobs.srgssr.ch",
+  "www.farner.ch"
  ],
  "serpapi": {
   "status": "OK",
@@ -209,6 +210,11 @@
    "source": "serpapi",
    "statut": "résolu",
    "note": "chips date_posted:3days ne renvoie plus rien (Google passe par des jetons uds par requête) ; filtre remplacé par detected_extensions.posted_at ≤ 4 jours."
+  },
+  {
+   "date": "2026-12-24",
+   "source": "run complet",
+   "detail": "conteneur redémarré en cours de run, brief n°114 décalé au 25.12 ; jobspy réinstallé le 25.12"
   }
  ]
 }

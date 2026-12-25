@@ -1,6 +1,6 @@
 {
  "_doc": "Source de vérité du job board artifact. Chaque run quotidien : ajouter les NOUVELLES offres publiées au brief, mettre à jour st (ouverte/fermee/incertaine) et jours des suivies, puis python3 state/build_board.py et republier l'artifact (même URL). Champs : d=date publication brief, b=n° brief, s=cible|solide|avoir, st=ouverte|fermee|incertaine, t=titre, c=entreprise, l=lieu, tx=taux, ct=contrat, xp=expérience exigée, u=lien verbatim (null=à retrouver), n=note/accroche, g=GenAI, cl=mention Claude, dl=deadline, suivi=pin re-checké quotidiennement, depuis=date première apparition pour les suivies",
- "maj": "2026-12-23",
+ "maj": "2026-12-25",
  "offres": [
   {
    "d": "2026-10-03",
@@ -7859,7 +7859,7 @@
   {
    "d": "2026-12-18",
    "b": 108,
-   "st": "ouverte",
+   "st": "fermee",
    "cl": false,
    "dl": null,
    "s": "solide",
@@ -8311,7 +8311,7 @@
    "b": 112,
    "st": "ouverte",
    "cl": false,
-   "dl": "2026-12-24",
+   "dl": "2026-12-27",
    "s": "solide",
    "t": "Responsable communication - Recherche et Initiatives stratégiques",
    "c": "EPFL (Vice-présidence recherche et initiatives stratégiques)",
@@ -8572,6 +8572,110 @@
    "inf": [
     "Non vérifiée",
     "Taux non connu"
+   ],
+   "at": ""
+  },
+  {
+   "d": "2026-12-25",
+   "b": 114,
+   "st": "ouverte",
+   "cl": false,
+   "dl": null,
+   "s": "solide",
+   "t": "Senior Content & Brand Marketer",
+   "c": "Jobgether (éditeur SaaS B2B, client non nommé)",
+   "l": "Remote Suisse",
+   "dist": "Remote",
+   "tx": "100%",
+   "ct": "n.p.",
+   "xp": "expérience confirmée (années non chiffrées)",
+   "lg": "EN",
+   "g": true,
+   "u": "https://ch.linkedin.com/jobs/view/senior-content-brand-marketer-at-jobgether-4504980066",
+   "n": "Piloter la création de contenus et la ligne éditoriale d'une marque SaaS B2B sur plusieurs canaux, avec une voix distinctive et du thought leadership. L'annonce demande d'utiliser les outils IA pour la recherche, l'idéation et la rédaction ; l'adaptation aux moteurs de recherche IA est un plus. Full remote.",
+   "fit": {
+    "m": 3,
+    "da": 1,
+    "ia": 2,
+    "pct": 70
+   },
+   "ms": [
+    "Stratégie éditoriale",
+    "Voix de marque",
+    "Contenus assistés par IA"
+   ],
+   "inf": [
+    "Client non nommé",
+    "Poste senior, années non chiffrées"
+   ],
+   "at": ""
+  },
+  {
+   "d": "2026-12-25",
+   "b": 114,
+   "st": "ouverte",
+   "cl": false,
+   "dl": null,
+   "s": "avoir",
+   "t": "Designer Horloger",
+   "c": "Blancpain (Swatch Group)",
+   "l": "Paudex",
+   "dist": "3 km",
+   "tx": "100%",
+   "ct": "n.p.",
+   "xp": "plusieurs années en haute horlogerie",
+   "lg": "FR",
+   "g": false,
+   "u": "https://ch.linkedin.com/jobs/view/designer-horloger-paudex-at-blancpain-4503584864",
+   "n": "Concevoir de nouveaux modèles (boîte, cadran, bracelet), dessins 2D et modélisation 3D, rendus réalistes de haute qualité, moodboards et présentations produit. Outils 3D, CAO/DAO (Catia un atout), suite Adobe.",
+   "fit": {
+    "m": 0,
+    "da": 3,
+    "ia": 0,
+    "pct": 50
+   },
+   "ms": [
+    "Rendus 3D réalistes",
+    "Moodboards",
+    "Design produit"
+   ],
+   "inf": [
+    "Expérience en haute horlogerie exigée",
+    "Design produit plutôt que communication"
+   ],
+   "at": ""
+  },
+  {
+   "d": "2026-12-25",
+   "b": 114,
+   "st": "incertaine",
+   "cl": false,
+   "dl": null,
+   "s": "avoir",
+   "t": "Responsable communication (70-80 %)",
+   "c": "Lausanne Aquatique (club de natation)",
+   "l": "Prilly",
+   "dist": "≈ 3 km",
+   "tx": "70-80%",
+   "ct": "n.p.",
+   "xp": "n.p.",
+   "lg": "FR",
+   "g": false,
+   "u": null,
+   "n": "Développer la communication et le marketing du club : faire rayonner ses disciplines et ses membres, promouvoir ses activités et ses événements, garder la cohérence de la marque. Lien bebee bloqué : 🔎 à retrouver en cherchant « Responsable communication » Lausanne Aquatique sur Google Jobs ou le site du club.",
+   "fit": {
+    "m": 2,
+    "da": 1,
+    "ia": 0,
+    "pct": 45
+   },
+   "ms": [
+    "Communication de club sportif"
+   ],
+   "inf": [
+    "Non vérifiée",
+    "70-80 %",
+    "Promotion d'événements"
    ],
    "at": ""
   }
