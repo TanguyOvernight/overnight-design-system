@@ -1,11 +1,12 @@
 rang,candidat,cours,devise,seuil,statut
-1,Cœur World (WPEA),7.19,€,,ACHAT — 42 parts = 301.98 € (ordre gratuit, expire le 31/12) · R 27.88 % → 23.01 % · 66 jours · condition prealable de STM : porte le risque autorise de 343 € a 444 €
-2,STMicroelectronics,41.92,€,42 (SATISFAIT mais BLOQUE),2e seance sous le seuil (0.19 % dessous) · suspension levee le 17/12 · these du 20/12 · BLOQUE PAR L'ENVELOPPE : depassement du garde-fou R de 54.81 € et 6 actions = 97 % du plafond de ligne
-3,Eli Lilly,,$,PER 33,DORMANTE — PER 42.67 au 21/12
+1,Cœur World (WPEA),7.24,€,,ACHAT — 42 parts = 304.08 € · l'ordre gratuit expire dans 6 jours (31/12) · R 27.88 % → 23.01 % · 67 jours · la ligne est a 0.14 % de son plus haut annuel : la DECISION ne depend pas du prix du jour, le COUT du retard si
+2,STMicroelectronics,42.48,€,42 (HORS DE LA MONNAIE),4e traversee du seuil en une semaine (43.41 → 41.77 → 41.92 → 42.48) · +1.14 % au-dessus · un declencheur ne meurt pas quand le marche s'en eloigne, il attend sa date · blocage de fond inchange : depassement du garde-fou R de 55.17 €
+3,Eli Lilly,,$,PER 33,DORMANTE
 4,Magnum Ice Cream,,€,,Dormant
-radar,Vallourec,16.54,€,,RADAR — +2.86 % le 23/12 et +6.1 % en cinq seances · AUCUN fait emetteur dans mes canaux : la hausse est notee, la cause ne l'est pas · canal Euronext a ouvrir si le mouvement se prolonge
-terrain,CAC Small (indice du terrain France-smalls),16651.41,pts,,MESURE POUR LA PREMIERE FOIS le 24/12 : +0.12 % sur l'annee contre +1.96 % pour le CAC 40, soit -1.84 point · creux a -7.72 % debut octobre puis rebond de +8.5 % · dix semaines de chasse sur ce terrain sans jamais l'avoir mesure
+radar,Vallourec,16.61,€,,RADAR — +0.42 % · +6.5 % en six seances sans fait emetteur identifie · canal Euronext a ouvrir
+terrain,CAC Small (terrain France-smalls),16789.04,pts,,+0.95 % sur l'annee contre +2.29 % pour le CAC 40 · mesure pour la premiere fois le 24/12
+terrain,EEM (terrain emergents),57.11,$,,MESURE POUR LA PREMIERE FOIS le 25/12 : +1.55 % sur l'annee contre +8.35 % pour le S&P · MAIS +18.79 % au plus haut debut octobre puis -14.5 % depuis · un terrain qui a eu son annee et l'a rendue, pas un terrain mort · relire a cette lumiere la proposition du 29/11 de retirer le vendredi emergents
 non instruite,Sanofi,,€,,NON INSTRUITE
-eliminee T7,Thales,,€,,ELIMINEE sur ACHETABILITE — 109 % du plafond de ligne
-eliminee T7,Safran,,€,,ELIMINEE sur ACHETABILITE — 126 % du plafond de ligne
+eliminee T7,Thales,,€,,ELIMINEE sur ACHETABILITE
+eliminee T7,Safran,,€,,ELIMINEE sur ACHETABILITE
 tuée,ICAPE Holding,,€,,TUÉE le 13/11

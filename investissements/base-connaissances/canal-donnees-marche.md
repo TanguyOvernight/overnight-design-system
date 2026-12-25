@@ -752,3 +752,30 @@ VTI / SWDA / WPEA          +23,6 / +21,2 / +6,3 %   −1,9 / −2,0 / −1,7 %  
 `ligne`, sortir min/max/dernier avec leurs dates, et exprimer l'écart au plus haut et au plus bas.
 *Attention : ces séries portent la **valeur en euros de la ligne**, change inclus — pas le cours
 nu. C'est précisément ce qui compte pour le détenteur, mais il faut le dire.*
+
+
+---
+
+## ⚠️ CORRECTION du 25/12/2026 — « les indices retardent d'une séance » était FAUX
+
+*Noté pendant des semaines dans ce fichier : « les indices retardent d'une séance ». **C'est la forme
+de la requête qui tronque, pas l'indice qui retarde.***
+
+```
+GOOGLEFINANCE("INDEXSP:.INX";"close";TODAY()-6;TODAY();"DAILY")
+   -> s'arrête à l'AVANT-DERNIERE séance
+
+GOOGLEFINANCE("INDEXSP:.INX";"closeyest")
+   -> renvoie l'avant-dernière clôture, pas celle de la veille : MENT (déjà noté)
+
+GOOGLEFINANCE("INDEXSP:.INX";"close";DATE(2026,12,24);DATE(2026,12,26);"DAILY")
+   -> renvoie bien la clôture du 24/12  ✅
+```
+
+**Conséquence pratique.** *Pour toute résolution d'appel ou de scénario portant sur une clôture
+d'indice datée, **interroger la série datée et jamais la fenêtre glissante**. Les actions et les ETF
+ne sont pas concernés : leur fenêtre glissante porte bien la dernière séance.*
+
+> *Détecté le jour où une résolution en dépendait, et seulement parce que j'avais ajouté une sonde
+> datée par méfiance. **Le canal n'était pas en panne : la question était mal posée.** C'est le même
+> motif que R81, R82 et R83 — quatre fois en cinq jours.*
