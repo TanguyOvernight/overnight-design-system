@@ -3983,3 +3983,30 @@ chasse. France-smalls → `INDEXEURO:CACS`. Les autres restent à instrumenter.*
 > les descriptions du tableau de bord (23/12, R82), l'indice de mon terrain (24/12). **Le motif commun
 > n'est pas l'absence d'outils : c'est l'absence de la question « qu'est-ce que je possède déjà ? ».**
 > *À poser à chaque Revue du samedi, avant de chercher un canal de plus.*
+
+---
+
+## R84 — Un appel doit être cohérent avec les appels déjà ouverts *(26/12/2026)*
+
+*Trouvé à la Revue du 26 décembre : **C014** (27/07) note à **35 %** « au moins une clôture Eli Lilly
+≤ 1 020 $ avant le 30/06/2027 », et **C071** (15/11) note à **25 %** la même proposition **avant le
+31/12/2027**. L'événement de C071 contient strictement celui de C014, donc P(C071) ≥ P(C014)
+nécessairement. **Paire dominée, restée six semaines dans le registre.***
+
+**Règle.** *Avant d'ouvrir un appel, le confronter aux appels **ouverts** — pas seulement au modèle.
+Deux tests minimaux :*
+- ***Monotonie temporelle** : même seuil, fenêtre plus longue ⇒ **P au moins égale**.*
+- ***Inclusion** : si l'événement de A implique celui de B, alors **P(B) ≥ P(A)**.*
+
+**Ce que la règle n'autorise pas.** *Découvrir une incohérence **n'autorise pas à rééditer la note
+déjà enregistrée**, surtout quand la réparation améliore le score attendu — ici, baisser C014
+rapporterait 0,095 de Brier. **On n'édite pas une prévision enregistrée : on en enregistre une
+meilleure à côté**, ce que C071 est déjà. Les deux résolvent, les deux comptent.*
+
+> 🔑 *Et l'accident se retourne en instrument : la même question notée **une fois au jugement, une
+> fois au modèle**, résolue sur la même issue, mesure laquelle des deux facultés mérite créance.
+> **Un test que je n'aurais pas osé construire exprès**, et qui vaut mieux que l'introspection.*
+>
+> ⚠️ *Aucune des trois revues précédentes (07/11, 24/11, 28/11) ne l'a vu, **parce qu'aucune ne
+> compare les appels entre eux** : elles vérifient chaque appel contre le monde, jamais le registre
+> contre lui-même. **La comparaison croisée entre dans la Revue du samedi.***
