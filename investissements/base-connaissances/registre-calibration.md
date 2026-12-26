@@ -5265,3 +5265,49 @@ la seconde colonne, et elle est inscrite telle quelle.***
 **22 résolus · Brier moyen 0,2529.** **14 ouverts.**
 Butées du **31/12** : **C056**, **C061** *(note 10 %, croyance ~5 %, il faut −6,92 %)*, **C069**
 *(78 %, ROUVERT)*. **31/01/2027** : **C074** *(20 %)*.
+
+---
+
+# 📅 26/12/2026 — REVUE · 🔴 **C014 et C071 forment une paire DOMINÉE**
+
+## Le constat
+```
+C014 (27/07)   « ≥ 1 clôture LLY ≤ 1 020 $ avant le 30/06/2027 »   →   35 %
+C071 (15/11)   « ≥ 1 clôture LLY ≤ 1 020 $ avant le 31/12/2027 »   →   25 %
+```
+**Même seuil, même instrument *(clôture NYSE non ajustée)*, même critère partitionnant.**
+*L'événement de C071 **contient strictement** celui de C014 — dix-huit mois de plus.*
+**Donc P(C071) ≥ P(C014) nécessairement. J'ai inscrit 25 % < 35 %.**
+
+> ⚠️ **Paire dominée** : un pari contre moi **des deux côtés** gagne quelle que soit l'issue.
+> *Six semaines dans le registre. Les Revues du **07/11**, du **28/11** et l'audit du **24/11** ne
+> l'ont pas vue — **parce qu'aucune ne compare les appels entre eux** : chacune vérifie les appels
+> contre le monde, jamais le registre contre lui-même.*
+
+**La preuve est dans C071** : son modèle donne **16,6 % au 30/06/2027** et **30,2 % au 31/12/2027**,
+*correctement croissant*. C'est le **35 % de C014**, posé **sans modèle**, qui est aberrant.
+
+## ⚖️ Décision : les deux notes sont MAINTENUES telles qu'écrites
+```
+P = 35 %    →  Brier si FAUX = 0,1225
+P = 16,6 %  →  Brier si FAUX = 0,0276      écart : 0,0949 en ma faveur
+```
+*Au cours du 22/12 (**1 321,72 $**, il faut **−22,8 %**), les deux appels résoudront très
+probablement FAUX. **Baisser C014 me rapporterait donc 0,095 de Brier.***
+
+> 🔑 **La réparation qui rétablit la logique est exactement celle qui m'arrange.** *R80 : « une
+> autocritique dont la conclusion vous sert est un plaidoyer ». **Je ne réédite pas une prévision
+> enregistrée ; j'en enregistre une meilleure à côté** — et c'est déjà ce qu'est C071. Le registre
+> s'était corrigé seul en novembre, sans que je m'en aperçoive.*
+
+## 🔬 Et l'accident devient un instrument
+*La même question est notée **deux fois** : **au jugement (35 %, juillet)** et **au modèle (25 %,
+novembre)**, sur la même issue et la même butée de fait. **L'écart de leurs scores à la résolution
+mesurera laquelle de mes deux facultés mérite créance** — un test que je n'aurais pas osé construire
+exprès, et qui vaut mieux que n'importe quelle introspection.*
+
+**→ R84 inscrite** *(cohérence croisée avant ouverture ; comparaison croisée à chaque Revue)*.
+
+**22 résolus · Brier moyen 0,2529 · 14 ouverts.**
+Butées du **31/12** : **C056** *(78 %)* · **C061** *(10 %, il faut −8,54 % en 4 séances)* ·
+**C069** *(78 %, ROUVERT)*. **31/01/2027** : **C074** *(20 %)*.
