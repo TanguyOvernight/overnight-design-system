@@ -4010,3 +4010,32 @@ meilleure à côté**, ce que C071 est déjà. Les deux résolvent, les deux com
 > ⚠️ *Aucune des trois revues précédentes (07/11, 24/11, 28/11) ne l'a vu, **parce qu'aucune ne
 > compare les appels entre eux** : elles vérifient chaque appel contre le monde, jamais le registre
 > contre lui-même. **La comparaison croisée entre dans la Revue du samedi.***
+
+---
+
+## R85 — Mesurer une propriété statistique À L'HORIZON où on va s'en servir *(27/12/2026)*
+
+*Le 20/12 j'ai épaissi les queues de mes scénarios à 4 séances en invoquant les queues épaisses des
+rendements **journaliers**. Mesuré le 27/12 sur 46 rendements : **kurtosis excédentaire +1,38 en
+journalier, −0,46 sur les fenêtres de 4 séances**. **L'agrégation efface les queues** — théorème
+central limite. L'ajustement n'était pas malchanceux, il était **mal spécifié**, et il m'a coûté
+0,159 de Brier.*
+
+**Règle.** *Une propriété statistique (volatilité, asymétrie, queues, corrélation) se mesure **à
+l'horizon exact** où elle sera utilisée. Un chiffre journalier ne se transporte pas à la semaine par
+analogie, et la racine du temps ne transporte que la variance — ni la forme, ni les queues.*
+
+**Corollaire sur le SENS de l'ajustement.** *Vérifier aussi la **direction**. Une loi de Student n'a
+des queues plus épaisses qu'**au-delà de ~2 σ** ; en deçà elle a **plus** de masse centrale qu'une
+normale. Des bornes à ±1,75 σ inversent donc le sens de l'ajustement attendu. **Le 20/12 j'ai mal
+mesuré ET mal orienté.***
+
+**Ce qui reste légitime.** *L'incertitude sur le **paramètre** (σ estimé sur ~11 observations
+indépendantes → erreur-type ~21 %) justifie une Student. **Motif fondé, écart petit : 0,0017 de Brier
+contre 0,159.** Un écart petit n'est pas de la timidité — c'est la taille que la preuve autorise.*
+
+> ⚠️ *Et le mécanisme de détection : **je n'ai vérifié que parce que je m'étais engagé la veille à
+> écrire les bandes de la normale à côté des miennes**. Ma phrase du 25/12 — « on ne juge pas une
+> distribution sur un tirage » — était vraie et **commodément incomplète** : elle s'arrêtait là où
+> vérifier coûtait. **Une résolution prise le jour où l'on perd ne vaut que si elle survit au
+> lendemain**, et seulement parce qu'elle était écrite.*
