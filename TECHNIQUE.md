@@ -207,3 +207,6 @@ La page HTML de recherche jobup ne contient plus d'ItemList JSON-LD (0 item depu
 ## Addendum 06.12 — SerpAPI Google Jobs
 Le paramètre `chips=date_posted:3days` renvoie « Google hasn't returned any results » sur toutes les requêtes ; le filtre de date passe désormais par des jetons `uds` propres à chaque requête.
 serpapi_jobs.py ne l'utilise plus. Il filtre sur `detected_extensions.posted_at` : on garde ≤ 4 jours, et les offres sans date ; « semaine » et « mois » sont exclus.
+
+## Addendum 27.12 — JobCloud : 403 CloudFront
+La recherche `/api/v1/public/search` renvoie des 403 CloudFront intermittents quand les requêtes s’enchaînent trop vite (le détail `/search/job/{uuid}` n’est pas touché). `jobsch_api.py` attend maintenant 2 à 4 s avant chaque requête et retente 3 fois (pauses de 20 s puis 40 s) sur 403/429. Un 403 ici n’est jamais une fermeture d’offre.

@@ -25,13 +25,20 @@ def km(a, b):
     return 6371 * 2 * math.asin(math.sqrt(h))
 
 def get(params):
+    # 27.12 : CloudFront renvoie des 403 intermittents (limitation de débit) -> pause + 3 essais espacés
+    import time, random
     u = f"https://www.{HOST}.ch/api/v1/public/search?" + up.urlencode(params)
-    try:
-        return json.loads(urllib.request.urlopen(urllib.request.Request(u, headers=UA), timeout=25).read())
-    except urllib.error.HTTPError as e:
-        return {'err': e.code}
-    except Exception as e:
-        return {'err': str(e)[:60]}
+    last = None
+    for essai in range(3):
+        time.sleep(2 + random.random() * 2 + essai * 20)
+        try:
+            return json.loads(urllib.request.urlopen(urllib.request.Request(u, headers=UA), timeout=25).read())
+        except urllib.error.HTTPError as e:
+            last = {'err': e.code}
+            if e.code not in (403, 429): return last
+        except Exception as e:
+            return {'err': str(e)[:60]}
+    return last
 
 def main():
     jours = int(sys.argv[1]) if len(sys.argv) > 1 else 3

@@ -215,6 +215,11 @@
    "date": "2026-12-24",
    "source": "run complet",
    "detail": "conteneur redémarré en cours de run, brief n°114 décalé au 25.12 ; jobspy réinstallé le 25.12"
+  },
+  {
+   "date": "2026-12-27",
+   "source": "jobs.ch/jobup API search",
+   "detail": "403 CloudFront intermittents (limitation de débit) sur la recherche ; jobsch_api.py patché : pause 2-4 s + 3 essais espacés de 20 s. Le relancement passe sans erreur."
   }
  ]
 }
