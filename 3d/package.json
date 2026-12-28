@@ -1,0 +1,8 @@
+{
+  "name": "drinkin-3d",
+  "private": true,
+  "description": "Moteur 3D (Three.js) de Drinkin — compile vers ../demo/scene3d.js",
+  "scripts": { "build": "esbuild src/index.js --bundle --minify --format=iife --target=es2019 --legal-comments=eof --outfile=../demo/scene3d.js" },
+  "dependencies": { "three": "0.170.0" },
+  "devDependencies": { "esbuild": "^0.25.0" }
+}

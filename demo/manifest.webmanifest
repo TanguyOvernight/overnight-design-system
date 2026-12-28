@@ -1,6 +1,6 @@
 {
-  "name": "Drinkin — Jeu à boire",
-  "short_name": "Drinkin",
+  "name": "Drinkeur — Jeu à boire",
+  "short_name": "Drinkeur",
   "description": "Le jeu à boire entre potes.",
   "start_url": "./index.html",
   "scope": "./",
