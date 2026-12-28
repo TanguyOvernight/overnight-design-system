@@ -29,7 +29,6 @@ export class Deck extends Base {
     this.pack = new T.Group(); this.s.add(this.pack);
     for (let i = 0; i < 3; i++) { const c = makeCard(null, { thick: i ? 5 : 9 }); c.position.z = -.12 - i * .16; c.position.y = -.015 * i; c.rotation.z = [0, .045, -.06][i]; this.pack.add(c); }
     this.card = makeCard(null, { thick: 1.5 }); this.s.add(this.card);
-    this.old = makeCard(null, { thick: 1.5 }); this.old.visible = false; this.s.add(this.old);
     this.lamp = new T.PointLight('#fff', 0, 8); this.lamp.position.set(0, .4, 2.2); this.s.add(this.lamp);
     this.halo = new T.Mesh(new T.PlaneGeometry(4.6, 4.6), new T.MeshBasicMaterial({ map: glowTex(), color: '#9A6BFF', transparent: true, opacity: .5, depthWrite: false })); this.halo.position.z = -1.4; this.s.add(this.halo);
     this.dust = makeDust(34, [3, 3, 2]); this.s.add(this.dust);
@@ -39,30 +38,22 @@ export class Deck extends Base {
     const k = key(d.card) + '|' + (d.id || '');
     this.magic = !!d.magic; this.ok = d.ok; const pv = d.prev || [];
     while (this.row.length > pv.length || this.row.some((c, i) => c.k !== key(pv[i]))) this.row.pop().removeFromParent();
-    while (this.row.length < pv.length) { const v = pv[this.row.length], c = makeCard(v, { thick: 2 }); c.k = key(v); c.a = first ? 1 : 0; this.s.add(c); this.row.push(c); if (!first && this.old.visible !== undefined && key(this.cur) === c.k) this.taken = true; }
-    if (k === this.k) return;
-    const was = this.shown; this.k = k;
-    if (was && !first && !this.taken) { this.old.setCard(this.cur); this.old.visible = true; this.op = 0; }
-    this.taken = false; this.shown = !!d.card; this.cur = d.card || null; this.card.setCard(this.cur); this.p = first && !d.pop ? 1 : 0;
+    while (this.row.length < pv.length) { const v = pv[this.row.length], c = makeCard(v, { thick: 2 }); c.k = key(v); c.a = first ? 1 : 0; this.s.add(c); this.row.push(c); }
+    if (k === this.k) return; this.k = k; const was = this.shown; this.shown = !!d.card;
+    if (this.shown) { this.card.setCard(this.cur = d.card); this.p = first && !d.pop ? 1 : 0; } else this.p = was && !first ? 0 : 1;
   }
   tick(dt, t) {
-    this.p = Math.min(1, this.p + dt / .85);
-    const e = easeIO(this.p), fl = Math.sin(this.p * Math.PI), c = this.card, idle = Math.sin(t * 1.1);
-    if (this.shown) {
-      c.rotation.y = Math.PI * (1 - e) + this.px * .25 + Math.sin(t * .8) * .06; c.rotation.x = -.35 * fl + idle * .025; c.rotation.z = .2 * fl;
-      c.position.set(.25 * fl, .12 * fl + idle * .02, .35 + fl * .9);
-      const s = 1 + .06 * easeOut(this.p); c.scale.setScalar(s);
-    } else { c.rotation.set(idle * .03, Math.PI + this.px * .25 + Math.sin(t * .8) * .1, 0); c.position.set(0, idle * .025, .03 + (1 - e) * .1); c.scale.setScalar(1); }
-    this.pack.rotation.set(idle * .03, Math.sin(t * .8) * .1 + this.px * .25, 0); this.pack.position.set(0, idle * .025, damp(this.pack.position.z, this.shown ? -.9 : 0, 5, dt));
-    if (this.old.visible) { this.op += dt / .5; const o = easeOut(Math.min(1, this.op)); this.old.position.set(-3.4 * o, .5 * o, .5 + o); this.old.rotation.set(0, -.9 * o, .7 * o); if (this.op >= 1) this.old.visible = false; }
-    const res = this.shown && this.ok != null && this.p > .5;
-    const nr = this.row.length; this.up = damp(this.up || 0, nr ? 1 : 0, 6, dt); this.fit = [1.55, 1.74 + this.up * .62]; this.look.y = this.up * .31;
+    this.p = Math.min(1, this.p + dt / .55);
+    /* un seul geste : la carte se retourne sur place, dans un sens puis dans l'autre */
+    const e = easeIO(this.p), f = this.shown ? e : 1 - e, up = Math.sin(this.p * Math.PI), c = this.card, idle = Math.sin(t * 1.1), sway = this.px * .25 + Math.sin(t * .8) * .06;
+    c.rotation.set(idle * .025, Math.PI * (1 - f) + sway, 0); c.position.set(0, idle * .022, .03 + f * .3 + up * .35); c.scale.setScalar(1 + .06 * f);
+    this.pack.rotation.set(idle * .025, sway, 0); this.pack.position.set(0, idle * .022, damp(this.pack.position.z, this.shown ? -.5 : 0, 6, dt));
+    const res = this.shown && this.ok != null && this.p > .5, nr = this.row.length; this.up = damp(this.up || 0, nr ? 1 : 0, 6, dt); this.fit = [1.55, 1.74 + this.up * .62]; this.look.y = this.up * .31;
     this.row.forEach((c, i) => { c.a = Math.min(1, c.a + dt / .55); const e = easeIO(c.a); c.position.set((i - (nr - 1) / 2) * .46 * e, 1.02 * e, .4 + Math.sin(c.a * Math.PI) * .5 - e * .3); c.scale.setScalar(1.06 - .65 * e); c.rotation.set(0, Math.sin(t + i) * .08, (1 - e) * .2); });
     this.lamp.color.set(this.ok ? '#5CFFC2' : '#FF6A55'); this.lamp.intensity = damp(this.lamp.intensity, res ? 4 : 0, 5, dt);
     this.halo.material.color.lerp(new T.Color(res ? (this.ok ? '#2FD79B' : '#F0503E') : this.magic ? '#FFB84A' : '#9A6BFF'), 1 - Math.exp(-5 * dt));
     this.halo.material.opacity = this.magic ? .6 + .1 * Math.sin(t * 2) : .5; this.dust.drift(t); this.dust.rotation.y = t * .05;
-    if (this.ok === false && res && this.p < 1) c.position.x += Math.sin(this.p * 70) * .035;
-    this.busy = this.p < 1 || this.old.visible || this.row.some(c => c.a < 1);
+    this.busy = this.p < 1 || this.row.some(c => c.a < 1);
   }
 }
 
@@ -197,14 +188,15 @@ export class Purple extends Base {
   pose(o, i) { o.position.set((i - 1) * 1.08, .66, .55 - Math.abs(i - 1) * .12); o.rotation.set(-.2, -(i - 1) * -.16, 0); }
   set(d, first) {
     this.pot = d.pot; if (first) this.l = Math.min(1, d.pot / 12);
-    while (this.cards.length > d.cards.length || (this.cards.length && this.cards.some((c, i) => c.k !== key(d.cards[i])))) { const c = this.cards.pop(); c.removeFromParent(); }
-    d.cards.forEach((c, i) => { if (this.cards[i]) return; const m = makeCard(c, { thick: 1.6 }); m.k = key(c); m.scale.setScalar(.9); m.p = first ? 1 : -.25 * (i && !this.cards[i - 1].old ? 1 : 0); this.s.add(m); this.cards.push(m); }); this.cards.forEach(c => c.old = true);
+    /* série longue : la plus ancienne sort, les autres glissent d'un cran */
+    while (this.cards.length && (this.cards.length > d.cards.length || this.cards.some((c, i) => c.k !== key(d.cards[i])))) this.cards.shift().removeFromParent();
+    d.cards.forEach((c, i) => { if (this.cards[i]) return; const m = makeCard(c, { thick: 1.6 }); m.k = key(c); m.scale.setScalar(.9); m.ix = i; m.p = first ? 1 : -.3 * (i && !this.cards[i - 1].old ? 1 : 0); this.s.add(m); this.cards.push(m); }); this.cards.forEach(c => c.old = true);
   }
   tick(dt, t) {
     const g = Math.min(1, this.pot / 12); this.l = damp(this.l, g, 3, dt); this.b.setLevel(this.l * .9 + (this.pot > 0 ? .06 : 0)); this.b.rotation.y = Math.sin(t * .5) * .12;
     this.slots.forEach((s, i) => s.visible = !this.cards[i] || this.cards[i].p < .7);
     let busy = Math.abs(this.l - g) > .01;
-    this.cards.forEach((c, i) => { c.p = Math.min(1, c.p + dt / .8); const e = easeOut(Math.max(0, c.p)), f = Math.sin(Math.max(0, c.p) * Math.PI); this.pose(c, i); c.position.x *= e; c.position.y += (1 - e) * 1.9 + f * .3 + Math.sin(t * 1.4 + i) * .012; c.position.z += f * .8; c.rotation.y += Math.PI * (1 - easeIO(Math.max(0, c.p))); if (c.p < 1) busy = true; });
+    this.cards.forEach((c, i) => { c.p = Math.min(1, c.p + dt / .55); c.visible = c.p > 0; c.ix = damp(c.ix, i, 10, dt); const e = easeOut(Math.max(0, c.p)); this.pose(c, c.ix); c.position.y += (1 - e) * .5 + Math.sin(t * 1.4 + i) * .012; c.position.z += Math.sin(Math.max(0, c.p) * Math.PI) * .3; c.rotation.y += Math.PI * (1 - easeIO(Math.max(0, c.p))); if (c.p < 1) busy = true; });
     this.dust.drift(t); this.busy = busy;
   }
 }
