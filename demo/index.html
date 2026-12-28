@@ -236,9 +236,8 @@
     .btn.sm{min-height:46px;}
     .gamebody{gap:8px;padding:0 0 6px;}
     .pbet{padding:9px 6px 5px !important;gap:2px !important;}
-    .pbet>img{width:104px;height:80px;}
-    .pbet>span svg{width:84px;height:84px;}
-    .pbet>span{top:44px !important;}
+    .pbet>img{width:125px;height:96px;}
+    .pbet>span svg{width:108px;height:108px;}
     .pbet-note{display:none;}
   }
 </style>
@@ -1782,7 +1781,6 @@ function startPmu(){
   S.game={phase:'bet', deck, pos:[0,0,0,0], fin, side, bets:{}, mises:{}, betTurn:0, betSel:null, miseSel:2, last:null, winner:null, second:null, flips:[]};
   go('pmu');
 }
-const PMU_NOMS=['L’Ombre','Cupidon','Le Flambeur','Le Veinard'];
 /* Enseignes en vectoriel : les glyphes deviennent des emojis sur certains téléphones */
 function suitSVG(i,w,col){
   return `<svg width="${w}" height="${w}" viewBox="0 0 100 100" fill="${col}" style="display:block;">${[
@@ -1849,11 +1847,11 @@ SCREENS.pmu = () => {
     const card=(i)=>{ const sel=g.betSel===i, rouge=red(i), qui=dejaSur(i);
       return `<button class="pbet" onclick="pmuSelect(${i})" style="position:relative;border:none;cursor:pointer;border-radius:22px;padding:15px 8px 11px;
         background:linear-gradient(180deg,#3E2499,#27136B);
-        box-shadow:${sel?'0 5px 0 #C07C10,0 0 0 3px #FFD33F,0 0 22px rgba(255,211,63,.35),0 14px 24px rgba(10,4,40,.35),inset 0 2px 0 rgba(255,255,255,.18)':'0 5px 0 rgba(18,8,58,.85),0 12px 22px rgba(10,4,40,.3),inset 0 2px 0 rgba(255,255,255,.12)'};
+        overflow:hidden;box-shadow:${sel?'0 5px 0 #C07C10,0 0 0 3px #FFD33F,0 0 22px rgba(255,211,63,.35),0 14px 24px rgba(10,4,40,.35),inset 0 2px 0 rgba(255,255,255,.18)':'0 5px 0 rgba(18,8,58,.85),0 12px 22px rgba(10,4,40,.3),inset 0 2px 0 rgba(255,255,255,.12)'};
         display:flex;flex-direction:column;align-items:center;gap:7px;transition:box-shadow .12s,transform .12s;${sel?'transform:translateY(-2px);':''}">
-        ${on3d()?`<span aria-hidden="true" style="position:absolute;left:50%;top:60px;transform:translate(-50%,-50%);opacity:.62;margin-top:7px;">${suitSVG(i,118,['#7C5CFF','#F0405C','#FF7A3C','#22B277'][i])}</span><img src="${D3.horse(i)}" alt="" width="140" height="108" style="position:relative;display:block;margin:-9px -8px -9px;filter:drop-shadow(0 6px 8px rgba(8,2,40,.45));">`:`<div style="width:54px;height:54px;border-radius:17px;background:${rouge?'linear-gradient(180deg,#FF8472,#D63A2B)':'linear-gradient(180deg,#413C6B,#201D3A)'};display:flex;align-items:center;justify-content:center;font-size:29px;color:#fff;box-shadow:0 3px 0 rgba(0,0,0,.35),inset 0 2px 0 rgba(255,255,255,.25);">${SUITS[i]}</div>`}
+        ${on3d()?`<span aria-hidden="true" style="position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);opacity:.6;">${suitSVG(i,136,['#7C5CFF','#F0405C','#FF7A3C','#22B277'][i])}</span><img src="${D3.horse(i)}" alt="" width="156" height="120" style="position:relative;display:block;margin:-4px -12px -6px;filter:drop-shadow(0 6px 8px rgba(8,2,40,.45));">`:`<div style="width:54px;height:54px;border-radius:17px;background:${rouge?'linear-gradient(180deg,#FF8472,#D63A2B)':'linear-gradient(180deg,#413C6B,#201D3A)'};display:flex;align-items:center;justify-content:center;font-size:29px;color:#fff;box-shadow:0 3px 0 rgba(0,0,0,.35),inset 0 2px 0 rgba(255,255,255,.25);">${SUITS[i]}</div>`}
         <div style="font-family:var(--d);font-weight:800;font-size:17px;color:#fff;position:relative;text-shadow:0 2px 4px rgba(8,2,40,.6);">${names[i]}</div>
-        <div style="position:relative;display:flex;min-height:28px;align-items:center;">${qui.length? qui.map((pp,j)=>`<div style="margin-left:${j?-10:0}px;">${avatar(pp,26)}</div>`).join('') : '<span style="font-family:var(--b);font-weight:600;font-size:12.5px;color:rgba(255,255,255,.72);">'+PMU_NOMS[i]+'</span>'}</div>
+        ${qui.length?`<div style="position:absolute;top:8px;left:8px;display:flex;">${qui.map((pp,k)=>`<div style="margin-left:${k?-10:0}px;">${avatar(pp,28)}</div>`).join('')}</div>`:''}
         ${sel?'<div style="position:absolute;top:8px;right:8px;width:22px;height:22px;border-radius:50%;background:#FFD33F;color:#3A2A06;display:flex;align-items:center;justify-content:center;font-family:var(--d);font-weight:800;font-size:13px;">✓</div>':''}
       </button>`; };
     return `<div class="pad fade">${gameHead('PMU', `<div class="pill">Pari</div>`)}
