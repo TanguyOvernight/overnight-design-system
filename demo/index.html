@@ -1419,9 +1419,8 @@ SCREENS.purple = () => {
      ${s3d('purple',libre?'min(250px,calc(62vh - 250px))':'min(290px,calc(62vh - 215px))',`<div style="display:flex;gap:12px;justify-content:center;align-items:flex-start;">${slots}</div>`)}
      ${g.last?`<div class="drop" style="margin-top:18px;"><b style="font-family:var(--f);font-size:18px;color:${g.last.ok?'#7BE8C0':'#FF9A8B'};">${g.last.title}</b><div class="sub" style="font-size:13px;margin-top:4px;">${g.last.msg}</div></div>`:`<div class="sub" style="margin-top:18px;font-size:13px;">Réussis 3 cartes de suite pour pouvoir passer la main. Un raté et tu recommences.</div>`}</div>`;
   let actions;
-  actions=`<div class="row"><button class="btn red" onclick="purpleGuess('r')">Rouge</button><button class="btn dark" onclick="purpleGuess('n')">Noir</button></div>
-     <button class="btn violet" style="margin-top:10px;" onclick="purpleGuess('p')">Purple : 1 rouge + 1 noir</button>
-     ${libre?`<button class="btn amber" style="margin-top:10px;" onclick="purpleNext()">Passer la main à ${suiv.name}</button>`:''}`;
+  actions=`${libre?`<button class="btn amber" style="margin-bottom:12px;" onclick="purpleNext()">Passer la main à ${suiv.name}</button>`:''}<div class="row"><button class="btn red" onclick="purpleGuess('r')">Rouge</button><button class="btn dark" onclick="purpleGuess('n')">Noir</button></div>
+     <button class="btn violet" style="margin-top:10px;" onclick="purpleGuess('p')">Purple : 1 rouge + 1 noir</button>`;
   return `<div class="pad fade">${gameHead('Purple', `<div class="pill">${libre?'Série de '+g.serie:g.serie+'/3'}</div>`)}${turnBanner()}<div class="gamebody">${mid}</div>${actions}</div>`;
 };
 /* Raté = on boit la cagnotte et on recommence à zéro, sans passer la main.
