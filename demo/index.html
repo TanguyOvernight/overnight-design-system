@@ -1461,14 +1461,14 @@ SCREENS.ftd = () => {
   if(r){
     actions=`<button class="btn primary" onclick="ftdNext()">Au joueur suivant</button>`;
     mid=`<div class="gpanel" style="padding:22px;text-align:center;">
-       ${s3d('deck','min(300px,calc(54vh - 178px))',`<div class="cflip" style="display:flex;justify-content:center;">${cardHTML({v:g.target,s:g.s},120,168)}</div>`)}
+       ${s3d('deck','min(230px,28vh)',`<div class="cflip" style="display:flex;justify-content:center;">${cardHTML({v:g.target,s:g.s},120,168)}</div>`)}
        <div class="drop" style="margin-top:16px;"><b style="font-family:var(--f);font-size:20px;color:${r.ok?'#7BE8C0':'#FF9A8B'};">${r.title}</b><div class="sub" style="font-size:14px;margin-top:4px;">${r.msg}</div></div></div>`;
   } else {
     const jeton=(x,y,c)=>`<div style="position:absolute;${x};${y};width:34px;height:34px;border-radius:50%;background:${c};box-shadow:0 3px 0 rgba(0,0,0,.35),inset 0 0 0 4px rgba(255,255,255,.75),inset 0 0 0 7px ${c};"></div>
       <div style="position:absolute;${x.replace(/(\d+)px/,(m,v)=>(+v+5)+'px')};${y.replace(/(\d+)px/,(m,v)=>(+v+6)+'px')};width:34px;height:34px;border-radius:50%;background:${c};opacity:.55;z-index:-1;"></div>`;
     mid=`<div class="gpanel" style="padding:18px;text-align:center;">
        <div class="cap" style="margin-bottom:12px;">Le donneur</div>
-       ${s3d('deck','min(300px,calc(54vh - 178px))',`<div style="position:relative;border-radius:24px;padding:30px 16px 26px;background:radial-gradient(120% 95% at 50% 18%,#3A1E86 0%,#241060 58%,#150941 100%);box-shadow:inset 0 0 60px rgba(0,0,0,.42),0 12px 26px rgba(10,4,40,.4);overflow:hidden;">
+       ${s3d('deck','min(190px,calc(34vh - 97px))',`<div style="position:relative;border-radius:24px;padding:30px 16px 26px;background:radial-gradient(120% 95% at 50% 18%,#3A1E86 0%,#241060 58%,#150941 100%);box-shadow:inset 0 0 60px rgba(0,0,0,.42),0 12px 26px rgba(10,4,40,.4);overflow:hidden;">
          <svg class="aura-rays" viewBox="0 0 100 100" style="position:absolute;left:50%;top:50%;width:560px;height:560px;margin:-280px 0 0 -280px;pointer-events:none;opacity:.6;">
            ${[0,45,90,135,180,225,270,315].map(a=>`<path d="M50 50 L46.5 0 L53.5 0 Z" transform="rotate(${a} 50 50)" fill="url(#rayG)"/>`).join('')}
            <defs><linearGradient id="rayG" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#FFD33F" stop-opacity=".14"/><stop offset=".55" stop-color="#B08CFF" stop-opacity=".07"/><stop offset="1" stop-color="#B08CFF" stop-opacity="0"/></linearGradient></defs>
@@ -1480,12 +1480,12 @@ SCREENS.ftd = () => {
          <div class="hs-float" style="display:flex;justify-content:center;position:relative;filter:drop-shadow(0 24px 26px rgba(90,40,200,.5));">${cardBack(172,240)}</div>
        </div>`)}
        <div style="margin-top:16px;"><b style="font-family:var(--f);font-size:17px;color:${g.hint?'#5CE0BC':'#fff'};">${g.hint||'Devine la valeur de la carte.'}</b><div class="sub" style="font-size:13px;margin-top:4px;${g.tries===1?'color:#FFB16E;font-weight:800;':''}">${g.tries===1?'Dernier essai — sinon 2 gorgées !':'Essais restants : '+g.tries+' · sinon 2 gorgées'}</div></div>
-       <div style="display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:7px;margin-top:14px;">${VN.slice(1).map((n,i)=>{
+       <div style="display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin-top:14px;">${VN.slice(1).map((n,i)=>{
          const v=i+1, reste=ftdReste(v), out=v<g.lo||v>g.hi||!reste, done=g.tried.includes(v);
          const dis=out||done;
-         return `<button class="chip" ${dis?'disabled':''} style="min-width:0;width:100%;height:50px;padding:0;${dis?'background:rgba(255,255,255,.07);color:rgba(255,255,255,.28);'+(done?'text-decoration:line-through;':'')+'cursor:default;':'background:var(--lav-soft);color:var(--indigo);'}" aria-label="${n}, ${reste} restante${reste>1?'s':''}" ${dis?'':`onclick="ftdGuess(${v})"`}><span style="display:block;"><span style="display:block;line-height:1.1;">${n}</span><span style="display:flex;gap:3px;justify-content:center;margin-top:4px;">${[0,1,2,3].map(k=>`<i style="width:5px;height:5px;border-radius:50%;background:${k<reste?(dis?'rgba(255,255,255,.35)':'var(--indigo)'):(dis?'rgba(255,255,255,.1)':'rgba(74,46,160,.2)')};"></i>`).join('')}</span></span></button>`;}).join('')}</div>
+         return `<button class="chip" ${dis?'disabled':''} style="min-width:0;width:calc(20% - 7px);height:clamp(52px,7.6vh,66px);padding:0;border-radius:16px;font-size:23px;${dis?'background:rgba(255,255,255,.07);color:rgba(255,255,255,.28);'+(done?'text-decoration:line-through;':'')+'cursor:default;':'background:var(--lav-soft);color:var(--indigo);'}" aria-label="${n}, ${reste} restante${reste>1?'s':''}" ${dis?'':`onclick="ftdGuess(${v})"`}><span style="display:block;"><span style="display:block;line-height:1.1;">${n}</span><span style="display:flex;gap:3px;justify-content:center;margin-top:4px;">${[0,1,2,3].map(k=>`<i style="width:6px;height:6px;border-radius:50%;background:${k<reste?(dis?'rgba(255,255,255,.35)':'var(--indigo)'):(dis?'rgba(255,255,255,.1)':'rgba(74,46,160,.2)')};"></i>`).join('')}</span></span></button>`;}).join('')}</div>
        <div class="sub" style="font-size:12.5px;margin-top:11px;">${g.neuf?'Nouveau paquet. ':''}${g.deck.length+1} cartes en jeu · les points montrent ce qu'il reste</div></div>`;
-    actions=`<div class="sub center" style="opacity:.7;">Choisis une valeur ci-dessus.</div>`;
+    actions='';
   }
   return `<div class="pad fade">${gameHead('Fuck the Dealer', `<div class="pill">${g.tries} essai${g.tries>1?'s':''}</div>`)}${turnBanner()}<div class="gamebody">${mid}</div>${actions}</div>`;
 };
