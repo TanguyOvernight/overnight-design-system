@@ -1,7 +1,7 @@
 {
  "_doc": "État persistant de déduplication. vus = liens/ids déjà rencontrés par source. postees = offres envoyées dans Slack. La clé primaire est toujours le lien/id, jamais la date.",
  "maj": "2026-11-27",
- "dernier_brief": 116,
+ "dernier_brief": 117,
  "vus": {
   "jobup": [
    "https://www.jobup.ch/fr/emplois/detail/e0d84c8f-749d-4fc8-bfe4-c2d090384441/",
@@ -6208,7 +6208,12 @@
    "4503192815",
    "4504969986",
    "4504978139",
-   "4505904816"
+   "4505904816",
+   "4506634703",
+   "4506664620",
+   "4506641530",
+   "4506661685",
+   "4505534467"
   ],
   "chuv": [
    "https://recrutement.chuv.ch/vacancy/motion-designer-videaste-au-sein-du-service-de-communication-316433.html"
@@ -6297,7 +6302,9 @@
    "coprod-growth-brand",
    "jobscout24-d35b6a0a",
    "kraken-1de8e4bb",
-   "kraken-6064492d"
+   "kraken-6064492d",
+   "logitech-wd-146581",
+   "madaallstar-2812"
   ],
   "ashby": [
    "adaptyv:5a44f0eb",
@@ -11653,6 +11660,22 @@
    "titre": "Responsable communication (70-80 %)",
    "entreprise": "Lausanne Aquatique (club de natation)",
    "lien": null
+  },
+  {
+   "brief": 117,
+   "date": "2026-12-28",
+   "score": "👀",
+   "titre": "Global Content Lead",
+   "entreprise": "Nestlé",
+   "lien": "https://ch.linkedin.com/jobs/view/global-content-lead-at-nestl%C3%A9-4506634703"
+  },
+  {
+   "brief": 117,
+   "date": "2026-12-28",
+   "score": "👀",
+   "titre": "Digital Asset Coordinator (Librarian)",
+   "entreprise": "Nestlé",
+   "lien": "https://ch.linkedin.com/jobs/view/digital-asset-coordinator-librarian-at-nestl%C3%A9-4506664620"
   }
  ]
 }

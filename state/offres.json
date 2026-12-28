@@ -1,6 +1,6 @@
 {
  "_doc": "Source de vérité du job board artifact. Chaque run quotidien : ajouter les NOUVELLES offres publiées au brief, mettre à jour st (ouverte/fermee/incertaine) et jours des suivies, puis python3 state/build_board.py et republier l'artifact (même URL). Champs : d=date publication brief, b=n° brief, s=cible|solide|avoir, st=ouverte|fermee|incertaine, t=titre, c=entreprise, l=lieu, tx=taux, ct=contrat, xp=expérience exigée, u=lien verbatim (null=à retrouver), n=note/accroche, g=GenAI, cl=mention Claude, dl=deadline, suivi=pin re-checké quotidiennement, depuis=date première apparition pour les suivies",
- "maj": "2026-12-27",
+ "maj": "2026-12-28",
  "offres": [
   {
    "d": "2026-10-03",
@@ -8240,7 +8240,7 @@
   {
    "d": "2026-12-21",
    "b": 111,
-   "st": "incertaine",
+   "st": "ouverte",
    "cl": false,
    "dl": null,
    "s": "avoir",
@@ -8253,7 +8253,7 @@
    "xp": "senior",
    "lg": "EN",
    "g": true,
-   "u": "https://swissaijob.ch/jobs/logitech-lausanne-senior-design-artificial-intelligence-technologist-58941",
+   "u": "https://logitech.wd5.myworkdayjobs.com/Logitech/job/Lausanne-Switzerland/Senior-Hardware-Product-User-Experience-Designer_146581",
    "n": "Construire des outils IA (LLM, agents, MCP) pour rendre le design system de Logitech plus simple à utiliser : intégrations Figma, Illustrator et Google Workspace. Le poste fait le lien entre design, IA et ingénierie. Hybride.",
    "fit": {
     "m": 0,
@@ -8267,8 +8267,8 @@
     "LLM, agents, MCP"
    ],
    "inf": [
-    "Non confirmée sur le site Workday de Logitech",
-    "Profil technique (classé Engineering)"
+    "Profil technique : code JS/TS, Python ou Apps Script demandé",
+    "Confirmée sur le Workday de Logitech le 28.12 (réf. 146581)"
    ],
    "at": ""
   },
@@ -8311,7 +8311,7 @@
    "b": 112,
    "st": "ouverte",
    "cl": false,
-   "dl": "2026-12-29",
+   "dl": "2026-12-30",
    "s": "solide",
    "t": "Responsable communication - Recherche et Initiatives stratégiques",
    "c": "EPFL (Vice-présidence recherche et initiatives stratégiques)",
@@ -8676,6 +8676,73 @@
     "Non vérifiée",
     "70-80 %",
     "Promotion d'événements"
+   ],
+   "at": ""
+  },
+  {
+   "d": "2026-12-28",
+   "b": 117,
+   "st": "ouverte",
+   "cl": false,
+   "dl": null,
+   "s": "avoir",
+   "t": "Global Content Lead",
+   "c": "Nestlé",
+   "l": "Vevey",
+   "dist": "≈ 20 km (train ≈ 15 min)",
+   "tx": "100%",
+   "ct": "CDI",
+   "xp": "leadership confirmé (niveau Executive)",
+   "lg": "EN",
+   "g": true,
+   "u": "https://ch.linkedin.com/jobs/view/global-content-lead-at-nestl%C3%A9-4506634703",
+   "n": "Améliorer la qualité et l'efficacité des contenus des marques mondiales : piloter l'écosystème d'agences et de studios, briefs, contenus digital-first, tests, et promouvoir les outils modernes dont l'intelligence artificielle. Hybride.",
+   "fit": {
+    "m": 3,
+    "da": 1,
+    "ia": 2,
+    "pct": 55
+   },
+   "ms": [
+    "Stratégie et production de contenus",
+    "Pilotage d'agences",
+    "Outils IA"
+   ],
+   "inf": [
+    "Poste de niveau Executive",
+    "Gestion de partenaires plus que création"
+   ],
+   "at": ""
+  },
+  {
+   "d": "2026-12-28",
+   "b": 117,
+   "st": "ouverte",
+   "cl": false,
+   "dl": null,
+   "s": "avoir",
+   "t": "Digital Asset Coordinator (Librarian)",
+   "c": "Nestlé",
+   "l": "Vevey",
+   "dist": "≈ 20 km",
+   "tx": "100%",
+   "ct": "CDI",
+   "xp": "mid-senior",
+   "lg": "EN (B2+)",
+   "g": false,
+   "u": "https://ch.linkedin.com/jobs/view/digital-asset-coordinator-librarian-at-nestl%C3%A9-4506664620",
+   "n": "Faire vivre la plateforme de gestion des contenus de marque (DAM) d'une catégorie : métadonnées, taxonomie, droits, réutilisation des contenus, lien avec les marques, le packaging et les agences.",
+   "fit": {
+    "m": 1,
+    "da": 1,
+    "ia": 0,
+    "pct": 35
+   },
+   "ms": [
+    "Gestion d'actifs numériques"
+   ],
+   "inf": [
+    "Rôle de gestion et de gouvernance plutôt que de création"
    ],
    "at": ""
   }
