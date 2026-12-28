@@ -344,11 +344,11 @@ function desc3d(){
     if(g.phase!=='play') return {};
     const p=busProg(); return {card:r?r.card:null, ok:r?r.ok:null, prev:r?p.cards.slice(0,-1):p.cards};
   }
-  if(S.screen==='ftd') return {magic:true, card:r?{v:g.target,s:0}:null, ok:r?r.ok:null};
+  if(S.screen==='ftd') return {magic:true, card:r?{v:g.target,s:g.s}:null, ok:r?r.ok:null};
   if(S.screen==='echelle') return {card:g.phase==='result'||(g.phase==='vu'&&!echelleAveugle())?g.card:null, ok:g.phase==='result'?g.guess===g.card.v:null, pop:g.phase==='result'};
   if(S.screen==='palmier') return {phase:g.phase, stack:g.stack, ok:g.res?g.res.ok:null, tol:palmTol(g.stack), mine:myTurn(), bx:()=>S.game?S.game.bx:0};
   if(S.screen==='pmu') return g.side ? {pos:g.pos, side:g.side, winner:g.winner} : null;
-  if(S.screen==='purple') return {pot:g.pot, cards:g.cards.map(c=>c.c)};
+  if(S.screen==='purple') return {pot:g.pot, cards:g.cards.slice(-3).map(c=>c.c)};
   return {};
 }
 function sync3d(){ if(window.D3) try{ D3.sync(app(), desc3d()); }catch(e){ console.error('3D', e); D3.ready=false; D3.sync(app(),null); setTimeout(render,0); } }
@@ -1046,7 +1046,7 @@ function sujetIndex(){
 function cestMoi(){ if(!Room.active) return false; const a=S.players[sujetIndex()]; return !!(a && a.pid===Room.me.pid); }
 function quoiFaire(moi){
   const g=S.game||{}, sc=S.screen, mj=controlMode()==='host';
-  if(sc==='pref' && !mj) return g.phase==='vote' ? (moi?'à toi de voter':'vote…') : (moi?'passe à la suite':'');
+  if(sc==='pref' && !mj) return g.phase==='vote' ? (moi?'à toi de choisir':'choisit…') : (moi?'défends ton choix':'défend son choix');
   if(sc==='pmu'){ if(g.phase==='bet') return moi?'choisis ton cheval et ta mise':'choisit son cheval'; }
   if(sc==='bus' && g.phase==='pyr' && g.pyr){ if(g.pyr.sub==='target') return moi?'à qui tu donnes ?':'choisit sa victime'; if(g.pyr.sub==='verdict') return moi?'tu bois ou tu accuses ?':'décide s’il y a bluff'; }
   if(sc==='bus' && g.phase==='memo') return moi?'mémorise tes cartes':'mémorise ses cartes';
@@ -1399,67 +1399,74 @@ function svgFiole(pot){
     <rect x="9" y="24" width="4" height="34" rx="2" fill="#fff" opacity=".22"/>
   </svg>`;
 }
-function startPurple(){ S.game={deck:newDeck(), cards:[], pot:0, last:null}; go('purple'); }
+function startPurple(){ S.game={deck:newDeck(), cards:[], serie:0, rate:false, pot:0, last:null}; go('purple'); }
 SCREENS.purple = () => {
   const g=S.game;
   const slot=(c)=> c
     ? `<div style="display:flex;flex-direction:column;align-items:center;gap:9px;">${cardBack(82,115,!c.red)}<span style="font-family:var(--b);font-weight:800;font-size:12px;color:${c.red?'#FF9A8B':'#fff'};">${c.red?'Rouge':'Noir'}</span></div>`
     : `<div style="width:82px;height:115px;border-radius:15px;border:2px dashed rgba(255,255,255,.28);background:rgba(255,255,255,.05);"></div>`;
-  const slots=[0,1,2].map(i=>slot(g.cards[i])).join('');
+  const vis=g.cards.slice(-3), slots=[0,1,2].map(i=>slot(vis[i])).join('');
   const duo=on3d();
-  const done=g.cards.length>=3, canP=g.cards.length<=1;
+  const libre=g.serie>=3;
   const mid=`<div class="gpanel" style="padding:22px;text-align:center;">
-     <div style="display:flex;align-items:center;justify-content:center;gap:16px;margin:0 0 16px;">
-       ${duo?'':svgFiole(g.pot)}
-       <div style="text-align:${duo?'center':'left'};">
+     <div style="display:flex;align-items:center;justify-content:space-between;gap:12px;margin:0 0 12px;">
+       <div style="display:flex;align-items:center;gap:12px;text-align:left;">${duo?'':svgFiole(g.pot)}<div>
          <div class="cap">Cagnotte</div>
-         <div style="font-family:var(--d);font-size:36px;color:#fff;line-height:1;">${g.pot}<span style="font-size:15px;font-family:var(--b);font-weight:700;color:rgba(255,255,255,.72);"> gorgée${g.pot>1?'s':''}</span></div>
-       </div>
+         <div style="font-family:var(--d);font-size:36px;color:#fff;line-height:1;white-space:nowrap;">${g.pot}<span style="font-size:15px;font-family:var(--b);font-weight:700;color:rgba(255,255,255,.72);"> gorgée${g.pot>1?'s':''}</span></div></div></div>
+       <button class="btn sm ${libre?'amber':''}" ${libre?'onclick="purpleNext()"':'disabled'} style="width:auto;flex:none;padding:0 18px;font-size:15px;${libre?'':'background:rgba(255,255,255,.10);color:rgba(255,255,255,.38);box-shadow:none;cursor:default;'}">Passer la main</button>
      </div>
-     ${s3d('purple','min(290px,34vh)',`<div style="display:flex;gap:12px;justify-content:center;align-items:flex-start;">${slots}</div>`)}
-     ${g.last?`<div class="drop" style="margin-top:18px;"><b style="font-family:var(--f);font-size:18px;color:${g.last.ok?'#7BE8C0':'#FF9A8B'};">${g.last.title}</b><div class="sub" style="font-size:13px;margin-top:4px;">${g.last.msg}</div></div>`:`<div class="sub" style="margin-top:18px;font-size:13px;">Rouge ou Noir (1 carte) · Purple = 2 cartes, il faut 1 rouge + 1 noir.</div>`}</div>`;
+     ${s3d('purple','min(290px,calc(62vh - 215px))',`<div style="display:flex;gap:12px;justify-content:center;align-items:flex-start;">${slots}</div>`)}
+     ${g.last?`<div class="drop" style="margin-top:18px;"><b style="font-family:var(--f);font-size:18px;color:${g.last.ok?'#7BE8C0':'#FF9A8B'};">${g.last.title}</b><div class="sub" style="font-size:13px;margin-top:4px;">${g.last.msg}</div></div>`:`<div class="sub" style="margin-top:18px;font-size:13px;">Réussis 3 cartes de suite pour pouvoir passer la main. Un raté et tu recommences.</div>`}</div>`;
   let actions;
-  if(done) actions=`<button class="btn primary" onclick="purpleNext()">Au joueur suivant →</button>`;
-  else actions=`<div class="row"><button class="btn red" onclick="purpleGuess('r')">Rouge</button><button class="btn dark" onclick="purpleGuess('n')">Noir</button></div>
-     <button class="btn violet" style="margin-top:10px;${canP?'':'opacity:.45;pointer-events:none;'}" onclick="purpleGuess('p')">Purple — 2 cartes (1 rouge + 1 noir)</button>`;
-  return `<div class="pad fade">${gameHead('Purple', `<div class="pill">${g.cards.length}/3</div>`)}${turnBanner()}<div class="gamebody">${mid}</div>${actions}</div>`;
+  actions=`<div class="row"><button class="btn red" onclick="purpleGuess('r')">Rouge</button><button class="btn dark" onclick="purpleGuess('n')">Noir</button></div>
+     <button class="btn violet" style="margin-top:10px;" onclick="purpleGuess('p')">Purple : 1 rouge + 1 noir</button>`;
+  return `<div class="pad fade">${gameHead('Purple', `<div class="pill">${libre?'Série de '+g.serie:g.serie+'/3'}</div>`)}${turnBanner()}<div class="gamebody">${mid}</div>${actions}</div>`;
 };
+/* Raté = on boit la cagnotte et on recommence à zéro, sans passer la main.
+   À 3 réussites on peut passer, ou continuer : la cagnotte grossit, le risque aussi. */
 function purpleGuess(ans){
   const g=S.game; let party=false;
-  if(g.cards.length+(ans==='p'?2:1)>3) return;
+  if(g.rate){ g.cards=[]; g.rate=false; }
+  const rater=pourquoi=>{ const pay=Math.max(1,g.pot); drink(S.turn,pay); haptic('fail'); g.pot=0; g.serie=0; g.rate=true;
+    g.last={ok:false,title:'Raté',msg:`${pourquoi} ${cur().name} boit ${pay} gorgée${pay>1?'s':''} et recommence à zéro.`}; };
+  const gagner=(n,gain,title,msg)=>{ const avant=g.serie; g.serie+=n; g.pot+=gain; haptic('ok');
+    g.last={ok:true,title,msg:msg+(g.serie>=3?(avant<3?' Tu peux passer la main, ou tenter plus.':' Tu continues ou tu passes ?'):'')}; };
   if(ans==='p'){
     const c1=draw(g.deck), c2=draw(g.deck), r1=isRed(c1), r2=isRed(c2);
     g.cards.push({red:r1,c:c1},{red:r2,c:c2});
-    if(r1!==r2){ g.pot+=3; g.last={ok:true,title:'PURPLE !',msg:`1 rouge + 1 noir. La cagnotte monte à ${g.pot}.`}; party=true; }
-    else { const pay=Math.max(1,g.pot); drink(S.turn,pay); g.last={ok:false,title:'Raté',msg:`Deux ${r1?'rouges':'noirs'} ! Tu bois la cagnotte (${pay}). Elle repart à 0.`}; g.pot=0; }
+    if(r1!==r2){ gagner(2,3,'PURPLE !','La cagnotte prend 3 gorgées.'); party=true; } else rater(`Deux ${r1?'rouges':'noires'}.`);
   } else {
     const c=draw(g.deck), r=isRed(c); g.cards.push({red:r,c});
-    if((ans==='r')===r){ g.pot+=1; g.last={ok:true,title:'Bien vu !',msg:`+1. La cagnotte monte à ${g.pot}.`}; }
-    else { const pay=Math.max(1,g.pot); drink(S.turn,pay); g.last={ok:false,title:'Raté',msg:`C'était ${r?'rouge':'noir'}. Tu bois la cagnotte (${pay}). Elle repart à 0.`}; g.pot=0; }
+    if((ans==='r')===r) gagner(1,1,'Bien vu !','La cagnotte prend 1 gorgée.'); else rater(`C'était ${r?'rouge':'noir'}.`);
   }
   render();
   if(party) requestAnimationFrame(()=>burstConfetti(26));
 }
-function purpleNext(){ const g=S.game; if(g.cards.length<3) return; nextTurn(); g.cards=[]; g.last=null; render(); }
+function purpleNext(){ const g=S.game; if(g.serie<3) return; nextTurn(); g.cards=[]; g.serie=0; g.rate=false; g.last=null; render(); }
 
 /* ============================ FUCK THE DEALER ============================ */
-function startFtd(){ S.game={target:(Math.random()*13|0)+1, tries:2, hint:'', last:null, lo:1, hi:13, tried:[]}; S.reveal=null; go('ftd'); }
-// Carte suivante = joueur suivant : sans ça, en ligne « chacun son tour »,
-// le même joueur gardait la main indéfiniment.
-function ftdNext(){ if(!S.reveal) return; nextTurn(); startFtd(); }
+/* Un vrai paquet : 4 cartes par valeur. Les cartes tombées restent affichées, donc
+   plus la partie avance, plus il est facile de deviner. */
+function ftdCarte(deck, tombees){
+  let neuf=false; if(!deck || !deck.length){ deck=newDeck(); neuf=!!tombees; tombees={}; }
+  const c=deck.pop(); S.game={target:c.v, s:c.s, deck, tombees:tombees||{}, neuf, tries:2, hint:'', lo:1, hi:13, tried:[]}; S.reveal=null;
+}
+const ftdReste=v=>4-((S.game.tombees||{})[v]||0);
+function startFtd(){ ftdCarte(null,null); go('ftd'); }
+function ftdNext(){ if(!S.reveal) return; const g=S.game; nextTurn(); ftdCarte(g.deck,g.tombees); render(); }
 SCREENS.ftd = () => {
   const g=S.game,r=S.reveal; let mid,actions;
   if(r){
     actions=`<button class="btn primary" onclick="ftdNext()">Au joueur suivant</button>`;
     mid=`<div class="gpanel" style="padding:22px;text-align:center;">
-       ${s3d('deck','min(300px,calc(54vh - 178px))',`<div class="cflip" style="display:flex;justify-content:center;">${cardHTML({v:g.target,s:0},120,168)}</div>`)}
+       ${s3d('deck','min(230px,28vh)',`<div class="cflip" style="display:flex;justify-content:center;">${cardHTML({v:g.target,s:g.s},120,168)}</div>`)}
        <div class="drop" style="margin-top:16px;"><b style="font-family:var(--f);font-size:20px;color:${r.ok?'#7BE8C0':'#FF9A8B'};">${r.title}</b><div class="sub" style="font-size:14px;margin-top:4px;">${r.msg}</div></div></div>`;
   } else {
     const jeton=(x,y,c)=>`<div style="position:absolute;${x};${y};width:34px;height:34px;border-radius:50%;background:${c};box-shadow:0 3px 0 rgba(0,0,0,.35),inset 0 0 0 4px rgba(255,255,255,.75),inset 0 0 0 7px ${c};"></div>
       <div style="position:absolute;${x.replace(/(\d+)px/,(m,v)=>(+v+5)+'px')};${y.replace(/(\d+)px/,(m,v)=>(+v+6)+'px')};width:34px;height:34px;border-radius:50%;background:${c};opacity:.55;z-index:-1;"></div>`;
     mid=`<div class="gpanel" style="padding:18px;text-align:center;">
        <div class="cap" style="margin-bottom:12px;">Le donneur</div>
-       ${s3d('deck','min(300px,calc(54vh - 178px))',`<div style="position:relative;border-radius:24px;padding:30px 16px 26px;background:radial-gradient(120% 95% at 50% 18%,#3A1E86 0%,#241060 58%,#150941 100%);box-shadow:inset 0 0 60px rgba(0,0,0,.42),0 12px 26px rgba(10,4,40,.4);overflow:hidden;">
+       ${s3d('deck','min(190px,calc(34vh - 97px))',`<div style="position:relative;border-radius:24px;padding:30px 16px 26px;background:radial-gradient(120% 95% at 50% 18%,#3A1E86 0%,#241060 58%,#150941 100%);box-shadow:inset 0 0 60px rgba(0,0,0,.42),0 12px 26px rgba(10,4,40,.4);overflow:hidden;">
          <svg class="aura-rays" viewBox="0 0 100 100" style="position:absolute;left:50%;top:50%;width:560px;height:560px;margin:-280px 0 0 -280px;pointer-events:none;opacity:.6;">
            ${[0,45,90,135,180,225,270,315].map(a=>`<path d="M50 50 L46.5 0 L53.5 0 Z" transform="rotate(${a} 50 50)" fill="url(#rayG)"/>`).join('')}
            <defs><linearGradient id="rayG" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#FFD33F" stop-opacity=".14"/><stop offset=".55" stop-color="#B08CFF" stop-opacity=".07"/><stop offset="1" stop-color="#B08CFF" stop-opacity="0"/></linearGradient></defs>
@@ -1471,19 +1478,20 @@ SCREENS.ftd = () => {
          <div class="hs-float" style="display:flex;justify-content:center;position:relative;filter:drop-shadow(0 24px 26px rgba(90,40,200,.5));">${cardBack(172,240)}</div>
        </div>`)}
        <div style="margin-top:16px;"><b style="font-family:var(--f);font-size:17px;color:${g.hint?'#5CE0BC':'#fff'};">${g.hint||'Devine la valeur de la carte.'}</b><div class="sub" style="font-size:13px;margin-top:4px;${g.tries===1?'color:#FFB16E;font-weight:800;':''}">${g.tries===1?'Dernier essai — sinon 2 gorgées !':'Essais restants : '+g.tries+' · sinon 2 gorgées'}</div></div>
-       <div class="row" style="flex-wrap:wrap;gap:7px;justify-content:center;margin-top:16px;">${VN.slice(1).map((n,i)=>{
-         const v=i+1, out=v<g.lo||v>g.hi, done=g.tried.includes(v);
+       <div style="display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin-top:14px;">${VN.slice(1).map((n,i)=>{
+         const v=i+1, reste=ftdReste(v), out=v<g.lo||v>g.hi||!reste, done=g.tried.includes(v);
          const dis=out||done;
-         return `<button class="chip" ${dis?'disabled':''} style="${dis?'background:rgba(255,255,255,.07);color:rgba(255,255,255,.28);'+(done?'text-decoration:line-through;':'')+'cursor:default;':'background:var(--lav-soft);color:var(--indigo);'}" ${dis?'':`onclick="ftdGuess(${v})"`}>${n}</button>`;}).join('')}</div>
-       <div class="sub" style="font-size:12px;margin-top:11px;opacity:.75;">${g.hi-g.lo+1-g.tried.filter(v=>v>=g.lo&&v<=g.hi).length} valeur(s) encore possible(s)</div></div>`;
-    actions=`<div class="sub center" style="opacity:.7;">Choisis une valeur ci-dessus.</div>`;
+         return `<button class="chip" ${dis?'disabled':''} style="min-width:0;width:calc(20% - 7px);height:clamp(52px,7.6vh,66px);padding:0;border-radius:16px;font-size:23px;${dis?'background:rgba(255,255,255,.07);color:rgba(255,255,255,.28);'+(done?'text-decoration:line-through;':'')+'cursor:default;':'background:var(--lav-soft);color:var(--indigo);'}" aria-label="${n}, ${reste} restante${reste>1?'s':''}" ${dis?'':`onclick="ftdGuess(${v})"`}><span style="display:block;"><span style="display:block;line-height:1.1;">${n}</span><span style="display:flex;gap:3px;justify-content:center;margin-top:4px;">${[0,1,2,3].map(k=>`<i style="width:6px;height:6px;border-radius:50%;background:${k<reste?(dis?'rgba(255,255,255,.35)':'var(--indigo)'):(dis?'rgba(255,255,255,.1)':'rgba(74,46,160,.2)')};"></i>`).join('')}</span></span></button>`;}).join('')}</div>
+       <div class="sub" style="font-size:12.5px;margin-top:11px;">${g.neuf?'Nouveau paquet. ':''}${g.deck.length+1} cartes en jeu · les points montrent ce qu'il reste</div></div>`;
+    actions='';
   }
   return `<div class="pad fade">${gameHead('Fuck the Dealer', `<div class="pill">${g.tries} essai${g.tries>1?'s':''}</div>`)}${turnBanner()}<div class="gamebody">${mid}</div>${actions}</div>`;
 };
 function ftdGuess(v){
   const g=S.game; if(S.reveal) return;
-  if(g.tried.includes(v) || v<g.lo || v>g.hi) return;   // valeur déjà éliminée : sans effet
+  if(g.tried.includes(v) || v<g.lo || v>g.hi || !ftdReste(v)) return;   // valeur déjà éliminée : sans effet
   g.tried.push(v);
+  if(v===g.target || g.tries<=1) g.tombees[g.target]=(g.tombees[g.target]||0)+1;   // la carte va être montrée
   if(v===g.target){ haptic('win'); S.reveal={ok:true,title:'Trouvé !',msg:cur().name+" a deviné. C'est le donneur qui boit 2 gorgées !"}; render(); burstConfetti(20); return; }
   g.tries--; haptic('fail');
   if(g.tries<=0){ drink(S.turn,2); S.reveal={ok:false,title:'Raté',msg:`C'était un ${VN[g.target]}. Bois 2 gorgées.`}; render(); return; }
@@ -2002,7 +2010,7 @@ function carteQ(id, pad, inner){
   if(!on3d()) return `<div class="gpanel pop" style="padding:${pad};text-align:center;">${inner}</div>`;
   if(carteQ.id!==id){ carteQ.id=id; carteQ.t=Date.now(); }
   const e=Date.now()-carteQ.t;
-  return `<div data-s3d="quiz" style="position:relative;text-align:center;padding:${pad};min-height:230px;display:flex;flex-direction:column;justify-content:center;flex:none;"><div ${e<900?`style="animation:qin .3s ease ${360-e}ms backwards;"`:''}>${inner}</div></div>`;
+  return `<div data-s3d="quiz" style="position:relative;text-align:center;padding:${pad};min-height:230px;display:flex;flex-direction:column;justify-content:center;flex:none;"><div ${e<900?`style="animation:qin .24s ease ${60-e}ms backwards;"`:''}>${inner}</div></div>`;
 }
 SCREENS.vob = () => {
   const g=S.game;
@@ -2064,61 +2072,29 @@ SCREENS.jamais = () => `<div class="pad fade">${gameHead("Je n'ai jamais", `<div
 function jamaisAns(did){ haptic('tap'); if(did)drink(S.turn,1); nextTurn(); jamaisPick(); render(); }
 
 /* ============================ TU PRÉFÈRES (vote de groupe) ============================ */
-function startPref(){ S.game={used:new Set(), p:null, votes:[], voter:0, phase:'vote'}; prefPick(); go('pref'); }
-function prefPick(){ const g=S.game; if(g.used.size>=PREF.length)g.used.clear(); let i; do{i=Math.random()*PREF.length|0;}while(g.used.has(i)); g.used.add(i); g.p=PREF[i]; g.votes=[]; g.voter=0; g.phase='vote'; }
+// Une question par joueur : il choisit, il défend son choix, et le suivant a la sienne.
+function startPref(){ S.game={used:new Set(), p:null, choix:null, phase:'vote'}; prefPick(); go('pref'); }
+function prefPick(){ const g=S.game; if(g.used.size>=PREF.length)g.used.clear(); let i; do{i=Math.random()*PREF.length|0;}while(g.used.has(i)); g.used.add(i); g.p=PREF[i]; g.choix=null; g.phase='vote'; }
 SCREENS.pref = () => {
-  const g=S.game;
-  const COL=['#7B57F2','#F0A93C'];
-  if(g.phase==='vote'){
-    const v=S.players[g.voter];
-    const opt=(i,letter)=>`<button class="pop" onclick="prefVote(${i})" style="border:none;cursor:pointer;border-radius:24px;padding:24px 20px;text-align:left;background:linear-gradient(180deg,#FFFFFF,#F2EEFB);color:var(--ink);box-shadow:0 6px 0 #CDC5E8,0 16px 26px rgba(24,12,62,.28),inset 0 2px 0 #fff;display:flex;align-items:center;gap:15px;transition:transform .07s,box-shadow .07s;" onpointerdown="this.style.transform='translateY(4px)';this.style.boxShadow='0 2px 0 #CDC5E8,0 8px 14px rgba(24,12,62,.22),inset 0 2px 0 #fff'" onpointerup="this.style.transform='';this.style.boxShadow=''">
+  const g=S.game, v=cur(), COL=['#7B57F2','#F0A93C'], fait=g.phase==='result';
+  const opt=(i,letter)=>{ const pris=g.choix===i;
+    return `<button ${fait?'disabled':`onclick="prefVote(${i})"`} style="border:none;cursor:${fait?'default':'pointer'};border-radius:24px;padding:24px 20px;text-align:left;background:linear-gradient(180deg,#FFFFFF,#F2EEFB);color:var(--ink);box-shadow:0 6px 0 #CDC5E8,0 16px 26px rgba(24,12,62,.28),inset 0 2px 0 #fff${pris?',0 0 0 4px #FFD33F':''};display:flex;align-items:center;gap:15px;transition:transform .15s,opacity .15s;${fait&&!pris?'opacity:.38;':''}">
         <div style="width:48px;height:48px;flex:none;border-radius:15px;background:${COL[i]};color:#fff;display:flex;align-items:center;justify-content:center;font-family:var(--d);font-weight:800;font-size:23px;">${letter}</div>
-        <div style="font-family:var(--f);font-weight:800;font-size:${Math.min(20,qz(g.p[i]))}px;line-height:1.35;text-wrap:pretty;">${nb(g.p[i])}</div></button>`;
-    const dots=S.players.map((p,i)=>`<span style="width:9px;height:9px;border-radius:50%;background:${i<g.voter?'#FFC93C':(i===g.voter?'#fff':'rgba(255,255,255,.28)')};"></span>`).join('');
-    return `<div class="pad fade">${gameHead('Tu préfères', `<div class="pill">${g.voter+1}/${S.players.length}</div>`)}
-     <div style="display:flex;flex-direction:column;align-items:center;gap:9px;margin:4px 0 2px;">${avatar(v,76)}${Room.active?turnBanner():`<div style="font-family:var(--d);font-weight:800;color:#fff;font-size:22px;">${v.name} vote</div>`}
-       <div style="display:flex;gap:6px;">${dots}</div></div>
+        <div style="font-family:var(--f);font-weight:800;font-size:${Math.min(20,qz(g.p[i]))}px;line-height:1.35;text-wrap:pretty;">${nb(g.p[i])}</div></button>`; };
+  return `<div class="pad fade">${gameHead('Tu préfères', '<div style="width:44px;"></div>')}
+     <div style="display:flex;flex-direction:column;align-items:center;gap:9px;margin:4px 0 2px;">${avatar(v,76)}${Room.active?turnBanner():`<div style="font-family:var(--d);font-weight:800;color:#fff;font-size:22px;">${v.name}</div>`}</div>
      <div class="gamebody" style="justify-content:center;gap:12px;">
        ${opt(0,'A')}
        <div class="center" style="font-family:var(--d);font-weight:800;font-size:16px;color:rgba(255,255,255,.8);">OU</div>
        ${opt(1,'B')}
-       <div class="sub center" style="font-size:12px;color:rgba(255,255,255,.55);">${Room.active?'Chacun vote depuis son téléphone':'Passe le téléphone après ton vote'}</div>
-     </div></div>`;
-  }
-  // révélation : la minorité boit
-  const nA=g.votes.filter(x=>x===0).length, nB=g.votes.length-nA;
-  const tie=nA===nB, minority= tie?-1:(nA<nB?0:1);
-  const pct=[Math.round(nA/g.votes.length*100), Math.round(nB/g.votes.length*100)];
-  const side=(i)=>{
-    const who=S.players.filter((p,k)=>g.votes[k]===i);
-    const isMin=minority===i;
-    return `<div style="border-radius:22px;padding:16px 15px;background:${isMin?'rgba(255,120,105,.18)':'rgba(255,255,255,.10)'};border:1px solid ${isMin?'rgba(255,140,125,.5)':'rgba(255,255,255,.14)'};">
-      <div style="display:flex;align-items:center;gap:10px;">
-        <div style="width:34px;height:34px;flex:none;border-radius:11px;background:${COL[i]};color:#fff;display:flex;align-items:center;justify-content:center;font-family:var(--d);font-weight:800;font-size:17px;">${i?'B':'A'}</div>
-        <div style="flex:1;font-family:var(--f);font-weight:800;font-size:15px;color:#fff;line-height:1.25;">${g.p[i]}</div>
-        <div style="font-family:var(--d);font-weight:800;font-size:22px;color:${isMin?'#FF9A8B':'#fff'};">${pct[i]}%</div></div>
-      <div style="height:9px;border-radius:99px;background:rgba(0,0,0,.22);margin:11px 0 10px;overflow:hidden;"><div data-grow="${pct[i]}%" style="width:0;height:100%;background:${COL[i]};border-radius:99px;transition:width .6s cubic-bezier(.2,.9,.3,1) .15s;"></div></div>
-      <div style="display:flex;flex-wrap:wrap;gap:5px;min-height:30px;">${who.length?who.map(p=>avatarInline(p,30)).join(''):'<span class="sub" style="font-size:12px;">personne</span>'}</div></div>`;
-  };
-  const verdict = tie
-    ? `<b style="font-family:var(--f);font-size:19px;color:#FFD37A;">Égalité parfaite — tout le monde boit 1 !</b>`
-    : `<b style="font-family:var(--f);font-size:19px;color:#FF9A8B;">La minorité boit 2 gorgées</b>`;
-  return `<div class="pad fade">${gameHead('Tu préfères', `<div class="pill">Résultat</div>`)}${Room.active?turnBanner():''}
-   <div class="gamebody" style="justify-content:center;gap:12px;">
-     ${side(0)}${side(1)}
-     <div class="drop center" style="margin-top:4px;">${verdict}</div>
-   </div>
-   <button class="btn primary" onclick="prefNext()">Question suivante</button></div>`;
+     </div>
+     ${fait?`<div class="sub center" style="font-weight:700;margin-bottom:12px;">${v.name} défend son choix devant la table.</div><button class="btn primary" onclick="prefNext()">Au joueur suivant</button>`
+       :`<button class="btn" onclick="prefVote(-1)">Je refuse de choisir&nbsp;<span style="color:#FFD33F;font-size:21px;">(2)</span></button>`}</div>`;
 };
 function prefVote(i){
-  const g=S.game; if(g.phase!=='vote') return; haptic('tap'); g.votes.push(i); g.voter++;
-  if(g.voter>=S.players.length){
-    const nA=g.votes.filter(x=>x===0).length, nB=g.votes.length-nA;
-    if(nA===nB) S.players.forEach((p,k)=>drink(k,1));
-    else { const min=nA<nB?0:1; S.players.forEach((p,k)=>{ if(g.votes[k]===min) drink(k,2); }); }
-    g.phase='result'; haptic('ok');
-  }
-  render();
+  const g=S.game; if(g.phase!=='vote') return; haptic('tap');
+  if(i<0){ drink(S.turn,2); nextTurn(); prefPick(); render(); return; }
+  g.choix=i; g.phase='result'; render();
 }
 function prefNext(){ if(S.game.phase!=='result') return; nextTurn(); prefPick(); render(); }
 
@@ -2394,7 +2370,6 @@ S.profileThen = null;   // action en attente après la saisie du profil ('host' 
 /* --- Qui a le droit de jouer maintenant ? --- */
 function expectedActorIndex(){
   const g=S.game;
-  if(S.screen==='pref' && g && g.phase==='vote') return g.voter;
   if(S.screen==='pmu'  && g && g.phase==='bet')  return g.betTurn;
   // Bluff de la Pyramide : la main passe à celui qui cible, puis à celui qui tranche
   if(S.screen==='bus' && g && g.phase==='pyr' && g.pyr){ if(g.pyr.sub==='target') return g.pyr.claimant; if(g.pyr.sub==='verdict') return g.pyr.target; }
@@ -2782,17 +2757,14 @@ function actorGone(){
 function skipTurn(){
   const g=S.game;
   S.reveal=null;
-  if(S.screen==='pref' && g && g.phase==='vote'){
-    g.votes.push(0); g.voter++;                       // vote neutre pour l'absent
-    if(g.voter>=S.players.length) prefVote(0);
-    render(); return;
-  }
+  if(S.screen==='pref' && g) prefPick();
+  if(S.screen==='ftd' && g) ftdCarte(g.deck, g.tombees);
   if(S.screen==='pmu' && g && g.phase==='bet'){ pmuChoose(0); return; }
   if(S.screen==='bus' && g && g.phase==='pyr' && g.pyr && g.pyr.sub!=='idle'){ g.pyr.sub='idle'; render(); return; }
   if(S.screen==='echelle') S.game={card:null, guess:5, phase:'draw'};   // le suivant a déjà vu la carte
   if(S.screen==='bus' && g) g.win=false;
   if(S.screen==='palmier' && g){ g.phase=g.phase==='setup'?'setup':'draw'; g.card=null; g.res=null; }
-  if(S.screen==='purple' && g){ g.cards=[]; g.last=null; }
+  if(S.screen==='purple' && g){ g.cards=[]; g.serie=0; g.rate=false; g.last=null; }
   for(let k=0;k<S.players.length;k++){
     nextTurn();
     const p=S.players[S.turn];

@@ -85,7 +85,7 @@ export class Home extends Base {
 /* ===== Scènes au pixel : 1 unité = 100 px, calées sur leur emplacement ===== */
 class Px extends Base { constructor() { super([1, 1], [0, 0, 0], [0, 0, 1], 24); this.px100 = true; this.behind = true; } size() { } }
 
-/* Carte-question : le texte (HTML) se lit par-dessus ; la carte se jette et se pioche en 3D */
+/* Carte-question : le texte (HTML) se lit par-dessus ; elle suit l'inclinaison du téléphone */
 export class Quiz extends Px {
   constructor() { super(); this.halo = new T.Mesh(new T.PlaneGeometry(1, 1), new T.MeshBasicMaterial({ map: glowTex(), color: '#8C5CFF', transparent: true, opacity: .45, depthWrite: false })); this.halo.position.z = -1; this.s.add(this.halo); this.p = 1; }
   size(w, h) {
@@ -97,12 +97,10 @@ export class Quiz extends Px {
     g.add(body, m);
     return g;
   }
-  set(d, first) { if (this.id === d.id) return; const had = this.id; this.id = d.id; this.p = 0; if (had && !first && this.cur) { if (this.out) this.out.removeFromParent(); this.out = this.cur; this.q = 0; this.cur = this.build(...this.wh); this.s.add(this.cur); } }
-  tick(dt, t) {
-    if (!this.cur) return; this.p = Math.min(1, this.p + dt / .62); const e = easeOut(this.p), c = this.cur, i = Math.sin(t * .9);
-    c.position.set((1 - e) * 1.3, -(1 - e) * 4.2 + i * .015, -(1 - e) * 1.2 + Math.sin(this.p * Math.PI) * .8); c.rotation.set(i * .012 + this.py * -.05, Math.PI * (1 - easeIO(this.p)) + this.px * .09, -(1 - e) * .35);
-    if (this.out) { this.q += dt / .42; const o = easeIO(Math.min(1, this.q)); this.out.position.set(-5.4 * o, .6 * o, .4 + o * .6); this.out.rotation.set(0, -.6 * o, .5 * o); if (this.q >= 1) { this.out.removeFromParent(); this.out = null; } }
-    this.busy = this.p < 1 || !!this.out;
+  set(d) { if (this.id !== d.id) { this.id = d.id; this.p = 0; } }
+  tick(dt, t) {                                   // nouvelle question : la carte arrive en douceur, avec son texte
+    if (!this.cur) return; this.p = Math.min(1, this.p + dt / .3); const e = easeOut(this.p);
+    this.cur.scale.setScalar(.95 + .05 * e); this.cur.position.set(0, (e - 1) * .1 + Math.sin(t * .9) * .015, 0); this.cur.rotation.set(this.py * -.05, this.px * .09, 0); this.busy = this.p < 1;
   }
 }
 
