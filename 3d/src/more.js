@@ -2,7 +2,7 @@
 import * as T from 'three';
 import { SVGLoader } from 'three/examples/jsm/loaders/SVGLoader.js';
 import { RoundedBoxGeometry } from 'three/examples/jsm/geometries/RoundedBoxGeometry.js';
-import { CARD, PALM, makeCard, makeBottle, makeCup, makeGround, makeDust, damp, rnd, easeOut, easeIO, gold, clay, roundShape, canvasTex, glowTex, moon, memo } from './kit.js';
+import { CARD, PALM, makeCard, makeBottle, makeCup, makeGround, makeDust, damp, rnd, easeOut, easeIO, gold, clay, roundShape, canvasTex, alphaTex, glowTex, moon, memo } from './kit.js';
 import { Base, key } from './scenes.js';
 import GLYPH from './logo-glyphs.json';
 
@@ -33,10 +33,10 @@ export class Home extends Base {
     this.moon = new T.Mesh(new T.ExtrudeGeometry(ms, { depth: .12, bevelEnabled: true, bevelSize: .04, bevelThickness: .05, bevelSegments: 5, curveSegments: 30 }), new T.MeshPhysicalMaterial({ color: '#FFCB45', emissive: '#FFA51E', emissiveIntensity: .6, roughness: .35, clearcoat: .6 })); this.moon.scale.setScalar(.7); S.add(this.moon);
     const add = (map, c, x, y, z, w, h, o) => { const m = new T.Mesh(new T.PlaneGeometry(w, h), new T.MeshBasicMaterial({ map, color: c, transparent: true, opacity: o, depthWrite: false, blending: T.AdditiveBlending, side: T.DoubleSide })); m.position.set(x, y, z); m.renderOrder = -5; S.add(m); return m; };
     this.mglow = add(glowTex(), '#FFB84A', .1, 6.3, -1.6, 4, 4, 0); this.aura = add(glowTex(), '#8C5CFF', 0, 1.9, -2.6, 9, 9, .5);
-    const beam = canvasTex(64, 256, (c, w, h) => { const g = c.createLinearGradient(0, 0, 0, h); g.addColorStop(0, 'rgba(255,255,255,.9)'); g.addColorStop(1, 'rgba(255,255,255,0)'); for (let i = 0; i < w; i++) { c.globalAlpha = Math.pow(Math.sin(i / (w - 1) * Math.PI), 2); c.fillStyle = g; c.fillRect(i, 0, 1, h); } });
+    const beam = alphaTex(64, 256, (x, y) => Math.pow(Math.sin(x * Math.PI), 2) * Math.pow(y, 1.4) * T.MathUtils.smoothstep(1 - y, 0, .22));
     this.beams = [-.42, -.12, .2, .5].map((a, i) => { const m = add(beam, i % 2 ? '#FFD9A0' : '#B79CFF', .1, 6.3, -1.9 - i * .1, 1.5, 9, .1); m.geometry.translate(0, -4.5, 0); m.a = a; return m; });
     /* palmiers : silhouettes discrètes, trois plans */
-    const pg = new T.ShapeGeometry(PALM.flatMap(shapes)); pg.translate(-50, -98, 0); pg.scale(1, -1, 1);
+    const pg = new T.ShapeGeometry([...PALM, 'M46 97 L54 97 L54 330 L46 330 Z'].flatMap(shapes)); pg.translate(-50, -98, 0); pg.scale(1, -1, 1);
     this.palms = [[-2.35, -.4, -2.4, .043, '#1C0A5C'], [2.5, -.4, -3, .046, '#1C0A5C'], [-3.7, .1, -5.6, .052, '#250F78'], [3.8, .2, -6.2, .054, '#250F78'], [1.9, .9, -9.5, .042, '#2E158E'], [-2.1, .8, -10, .044, '#2E158E']].map(([x, y, z, s, c], i) => { const m = new T.Mesh(pg, new T.MeshBasicMaterial({ color: c, side: T.DoubleSide })); m.position.set(x, y - .3, z); m.scale.set(i % 2 ? -s : s, s, s); S.add(m); return m; });
     /* table laquée : les objets sont doublés en miroir sous un plateau légèrement transparent */
     const top = new T.Mesh(new T.CylinderGeometry(2.7, 2.7, .02, 96), new T.MeshPhysicalMaterial({ color: '#3B1796', roughness: .16, clearcoat: 1, clearcoatRoughness: .08, transparent: true, opacity: .8, envMapIntensity: .5 })); top.position.y = -.012; top.receiveShadow = true; top.renderOrder = 9; S.add(top);

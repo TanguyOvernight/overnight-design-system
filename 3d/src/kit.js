@@ -59,11 +59,13 @@ export const faceTex = (v, s) => memo('f' + v + '-' + s, () => canvasTex(CW, CH,
   corner(); c.save(); c.translate(w, h); c.rotate(Math.PI); corner(); c.restore();
   suitPath(c, s, w / 2, h / 2, 92);
 }));
-/* Mini-carte sans valeur (Purple ne révèle que la couleur) */
-export const glowTex = () => memo('glow', () => canvasTex(128, 128, c => {
-  const g = c.createRadialGradient(64, 64, 0, 64, 64, 64); g.addColorStop(0, 'rgba(255,255,255,1)'); g.addColorStop(.4, 'rgba(255,255,255,.35)'); g.addColorStop(1, 'rgba(255,255,255,0)');
-  c.fillStyle = g; c.fillRect(0, 0, 128, 128);
-}));
+/* Halos calculés pixel par pixel, jamais via un canvas 2D : Safari bruite la relecture des
+   canvas, et ce bruit devient un grain coloré visible dans les zones presque transparentes. */
+export function alphaTex(w, h, f) {
+  const d = new Uint8Array(w * h * 4); for (let y = 0; y < h; y++) for (let x = 0; x < w; x++) { const i = (y * w + x) * 4; d[i] = d[i + 1] = d[i + 2] = 255; d[i + 3] = Math.round(255 * Math.max(0, Math.min(1, f((x + .5) / w, (y + .5) / h)))); }
+  const t = new T.DataTexture(d, w, h); t.magFilter = t.minFilter = T.LinearFilter; t.colorSpace = T.SRGBColorSpace; t.needsUpdate = true; return t;
+}
+export const glowTex = () => memo('glow', () => alphaTex(128, 128, (x, y) => { const r = Math.min(1, Math.hypot(x - .5, y - .5) * 2); return Math.pow(1 - r, 2.2); }));
 
 /* ---------- cartes ---------- */
 export const CARD = { w: 1, h: 1.4, t: .026 };
@@ -150,7 +152,7 @@ export function makeBottle(level = .8) {
   }, false);
   const A = 2.2, wrap = (r, m, o) => { const q = new T.Mesh(new T.CylinderGeometry(r, r, 1, 40, 1, true, -A / 2, A), m); q.position.y = .79; q.renderOrder = o; g.add(q); };
   wrap(.619, new T.MeshStandardMaterial({ color: '#2A0F73', roughness: .6, transparent: true, opacity: .86 }), 6);
-  wrap(.624, new T.MeshPhysicalMaterial({ color: '#FFB93A', emissive: '#7A4300', emissiveIntensity: .35, metalness: .8, roughness: .3, alphaMap: alpha, alphaTest: .4 }), 7);
+  wrap(.624, new T.MeshPhysicalMaterial({ color: '#FFB93A', emissive: '#7A4300', emissiveIntensity: .35, metalness: .8, roughness: .3, alphaMap: alpha, transparent: true, alphaTest: .02 }), 7);
   return g;
 }
 
@@ -161,7 +163,7 @@ export function makeCup(color = '#1C1540') {
   const m = new T.Mesh(new T.LatheGeometry(pts, 48), clay(color, { side: T.DoubleSide, roughness: .38, clearcoat: .7 })); m.castShadow = m.receiveShadow = true;
   const l = new T.Mesh(new T.CircleGeometry(.53, 36), new T.MeshPhysicalMaterial({ color: '#C65BFF', emissive: '#7A22C9', emissiveIntensity: .45, roughness: .15 })); l.rotation.x = -Math.PI / 2; l.position.y = 1.08;
   const al = canvasTex(256, 256, c => { c.fillStyle = '#000'; c.fillRect(0, 0, 256, 256); moon(c, 120, 132, 78, '#fff'); c.fillStyle = '#fff'; star(c, 190, 60, 18); }, false);
-  const d = new T.Mesh(new T.CylinderGeometry(.571, .473, .72, 30, 1, true, -.62, 1.24), new T.MeshPhysicalMaterial({ color: '#FFB93A', emissive: '#6A3A00', emissiveIntensity: .3, metalness: .8, roughness: .3, alphaMap: al, alphaTest: .4 })); d.position.y = .73;
+  const d = new T.Mesh(new T.CylinderGeometry(.571, .473, .72, 30, 1, true, -.62, 1.24), new T.MeshPhysicalMaterial({ color: '#FFB93A', emissive: '#6A3A00', emissiveIntensity: .3, metalness: .8, roughness: .3, alphaMap: al, transparent: true, alphaTest: .02 })); d.position.y = .73;
   g.add(m, l, d); return g;
 }
 

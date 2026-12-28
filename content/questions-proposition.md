@@ -1,5 +1,7 @@
 # Drinkeur — proposition de questions (à valider)
 
+> Règle de ton : la question met à nu celui qui répond. Elle ne demande jamais qui on aime le moins, et ne classe pas les joueurs.
+
 ## Tu préfères (45)
 
 ### Loyauté & trahison
@@ -7,15 +9,15 @@
 2. Que ton pote sorte avec ton ex, sans se cacher | L'apprendre dans cinq ans, de la bouche de ton ex
 3. Mentir au tribunal pour sauver un pote coupable | Dire la vérité et l'envoyer en prison
 4. Rater l'enterrement du père d'un pote | Y aller et te faire virer le lendemain
-5. Découvrir que tes potes ont un groupe sans toi | Découvrir qu'ils y parlent de toi tous les jours
-6. Sauver un seul pote ici, et choisir lequel | Tirer au sort, et perdre peut-être ton préféré
+5. Que tes potes sachent tout de tes galères d'argent | Qu'ils sachent tout de tes galères de cœur
+6. Demander de l'aide et te sentir en dette | Couler en silence en disant « ça va »
 7. Perdre ton plus vieux pote sur une dispute idiote | T'excuser à genoux alors que tu as raison
 8. Être la personne qu'on n'appelle jamais | Être celle qu'on n'appelle que pour des services
 9. Dire à un pote que son bébé n'est pas de lui | Te taire et devenir le parrain ou la marraine
-10. Être trahi(e) par la personne à ta gauche | Trahir la personne à ta droite sans te faire griller
+10. Garder un secret qui te ronge pour protéger un pote | Le trahir en étant sûr(e) que c'est pour son bien
 
 ### Argent & morale
-11. 100 000 € pour toi, et un pote ici perd son job | Refuser, et ce pote apprend que tu as hésité
+11. 100 000 € gagnés grâce à un gros mensonge | Rester fauché(e), mais dormir tranquille
 12. Hériter de tout et te brouiller avec ta famille | Tout leur laisser et les voir flamber ton héritage
 13. Prêter 5 000 € à un pote et ne jamais les revoir | Refuser, et le voir se faire expulser
 14. Être riche grâce à un métier qui ruine des gens | Galérer à vie dans un métier qui en sauve
@@ -33,18 +35,18 @@
 24. Être trompé(e) une nuit avec un corps parfait | Être trompé(e) deux ans par messages, sans contact
 25. Que ta moitié choisisse sa mère à chaque dispute | Qu'elle te choisisse et te le reproche à vie
 26. Rompre par texto après dix ans de couple | Rester un an de plus par lâcheté
-27. Que tes potes détestent ta moitié sans te le dire | Qu'ils te le disent la veille du mariage
+27. Que ta moitié et tes potes ne se supportent pas | Qu'ils deviennent si proches que tu te sens de trop
 
 ### Vérité & ego
-28. Entendre ce que tes potes disent quand tu pars | Qu'ils entendent ce que tu dis d'eux
-29. Savoir qui ici te trouve le moins intéressant | Que cette personne sache que tu le sais
+28. Réentendre toutes les conversations sur toi | Que chacun réentende tout ce que tu as dit
+29. Savoir exactement comment les autres te voient | Garder l'image que tu te fais de toi
 30. Être la personne la plus bête de la table | Être la plus brillante, et que personne ne te supporte
 31. Réussir ta vie et que tes parents s'en foutent | La rater et qu'ils fassent semblant d'être fiers
 32. Être admiré(e) toute ta vie pour un mensonge | Être détesté(e) pour une vérité que personne ne croit
 33. Que tout le monde te trouve gentil(le) mais fade | Que tout le monde te trouve odieux mais fascinant
 34. Avoir raison et finir la soirée tout(e) seul(e) | T'écraser devant quelqu'un qui dit n'importe quoi
 35. Avoir plafonné à 25 ans et le savoir | Réussir à 70 ans, sans plus personne à épater
-36. Classer tes potes ici du plus au moins aimé | Découvrir ta place dans le classement de chacun
+36. Revivre ta plus belle année sans rien y changer | Effacer ta pire année et ce qu'elle t'a appris
 37. Que tes enfants te ressemblent en tout point | Qu'ils fassent tout pour ne jamais te ressembler
 
 ### Mort & temps qui passe
@@ -52,58 +54,58 @@
 39. Trois personnes en larmes à ton enterrement | Trois cents personnes, toutes là pour le buffet
 40. Que ta moitié se remette en couple un mois après | Qu'elle reste seule trente ans à cause de toi
 41. Savoir que tu meurs dans un an, sans le dire | Que tous tes proches le sachent, et te le cachent
-42. Débrancher un proche sans connaître son avis | Le laisser branché dix ans sans savoir s'il souffre
-43. Tuer quelqu'un par accident sans que ça se sache | Être condamné(e) à tort pour la mort de quelqu'un
-44. Que tes derniers mots soient une insulte à ta mère | Que les siens soient un reproche pour toi
-45. Que tes potes t'oublient un an après ta mort | Qu'ils ne s'en remettent jamais, à cause de toi
+42. Passer dix ans à réussir et rater tes proches | Être là pour eux et rater ta carrière
+43. Connaître la date de ta mort | Connaître la date de celle de la personne que tu aimes
+44. Dire enfin tout à tes parents, tant qu'ils sont là | Garder pour toi ce qui leur ferait de la peine
+45. Laisser une grande œuvre et aucun proche | Être oublié(e) vite, mais avoir été très aimé(e)
 
 ## Vérités deep (45)
 
 ### Autour de la table (18)
-1. Quelle vérité {autre} aurait besoin d'entendre, et pourquoi personne n'a le courage de la dire ?
-2. Si {autre} et {autre2} se fâchaient à mort demain, tu garderais qui ? Pas le droit de dire « les deux ».
-3. {autre} t'appelle à 4h du matin : « j'ai fait une connerie grave ». Quelle est ta limite exacte ?
-4. Tu connaîtrais {autre} ce soir pour la première fois : tu chercherais à devenir son pote ? Sois honnête.
-5. Qu'est-ce que {autre} a réussi et qui t'a fait plus mal que plaisir ?
-6. Tu confies ton enfant à {autre} ou à {autre2} pendant dix ans. Qui, et qu'est-ce qui t'inquiète chez l'autre ?
-7. Quel choix de vie de {autre} tu fais semblant de soutenir ?
-8. Dans dix ans, {autre} fait encore partie de ta vie, oui ou non ? Qu'est-ce qui vous aura séparés ?
-9. Qui, entre {autre} et {autre2}, a le plus changé en mal depuis votre rencontre ? Donne un exemple.
-10. Quel service tu as rendu à {autre} et que tu lui factures encore en silence ?
-11. De quoi {autre} se plaint tout le temps alors que c'est entièrement de sa faute ?
-12. {F} apprend ce soir que sa moitié la trompe, et tu le savais. Tu lui dis quoi, là, en face ?
-13. {H} te demande si sa vie te fait envie. Quelle est la vraie réponse ?
-14. Quelle excuse tu dois à {autre} depuis longtemps ? Tu peux la faire maintenant, ou boire.
-15. À qui, entre {autre} et {autre2}, tu cacherais que tu as gagné au Loto ? Pourquoi ?
-16. Qui, à cette table, tu as le plus sous-estimé ? Et qui tu as surestimé ?
-17. Quelle place tu penses avoir dans ce groupe ? Les autres te diront si tu rêves.
-18. Qu'est-ce que {autre} croit cacher à tout le monde, alors que ça crève les yeux ?
+1. Quelle vérité {autre} t'a dite, et que tu as mis des années à accepter ?
+2. Qu'est-ce que tu as appris de {autre} sans jamais le lui avouer ?
+3. Jusqu'où tu irais si {autre} t'appelait à 4h du matin en disant « j'ai fait une connerie grave » ?
+4. Si tu rencontrais {autre} ce soir pour la première fois, qu'est-ce qui te donnerait envie de revenir lui parler ?
+5. Quelle réussite de {autre} t'a donné envie de bouger dans ta propre vie ?
+6. Si {autre} élevait ton enfant, qu'est-ce qu'il ou elle lui transmettrait mieux que toi ?
+7. Quel choix de vie de {autre} tu n'aurais jamais eu le courage de faire ?
+8. Qu'est-ce qui pourrait vous éloigner, {autre} et toi, d'ici dix ans ?
+9. En quoi {autre} t'a changé(e), que tu l'aies voulu ou non ?
+10. Quel service {autre} t'a rendu sans mesurer à quel point ça comptait ?
+11. Quelle peur tu partages avec {autre} sans que vous en ayez jamais parlé ?
+12. Qu'est-ce que tu dirais à {F} si tu apprenais avant elle que sa moitié la trompe ?
+13. Dis à {H} ce que tu regrettes le plus dans ta vie.
+14. Quelle excuse tu dois à {autre} depuis longtemps ?
+15. Entre {autre} et {autre2}, à qui tu annoncerais en premier une très mauvaise nouvelle ?
+16. Qui, à cette table, t'a déjà aidé(e) sans même le savoir ?
+17. À quel moment tu t'es senti(e) vraiment à ta place dans ce groupe ?
+18. Quelle question tu voudrais que {autre} te pose, parce que tu n'oses pas en parler de toi-même ?
 
 ### Toi, sans avocat (14)
-19. Dans l'histoire de qui c'est toi, le méchant ? Et cette personne a-t-elle raison ?
+19. Dans l'histoire de qui c'est toi, le méchant ?
 20. Quelle qualité on t'attribue alors que c'est juste de la peur du conflit ?
-21. Pour quelle somme tu couperais les ponts avec ton meilleur pote ? Un chiffre, pas un discours.
+21. Pour quelle somme tu renoncerais à ce en quoi tu crois le plus ?
 22. Quelle limite tu t'étais juré de ne jamais franchir, et qui n'a pas tenu longtemps ?
 23. Qu'est-ce que tu reproches aux autres et que tu fais en pire ?
-24. Qui a payé les conséquences d'une de tes erreurs à ta place ? Cette personne le sait ?
+24. Qui a payé à ta place les conséquences d'une de tes erreurs ?
 25. De quel malheur chez quelqu'un d'autre tu as profité, même un tout petit peu ?
 26. Quelle conviction tu défends en public et trahis dès que ça te coûte quelque chose ?
 27. Quand as-tu été lâche au moment précis où quelqu'un comptait sur toi ?
 28. Quelle blessure tu ressors parce qu'elle t'arrange bien ?
-29. Tu as déjà aidé quelqu'un surtout pour qu'il te soit redevable ? Raconte.
+29. Qui tu as déjà aidé surtout pour qu'on te soit redevable ?
 30. Quel succès tu racontes en oubliant toujours de citer la personne qui t'a aidé(e) ?
-31. Quelle personne tu as aimé voir échouer ? On veut le prénom, pas le contexte.
+31. Quel échec tu caches encore, alors qu'il t'a construit(e) ?
 32. Quelle injustice t'a avantagé(e), et tu as soigneusement fermé ta gueule ?
 
 ### Couple, famille, temps qui passe (13)
 33. Quelle phrase d'un de tes parents te gâche encore des journées entières ?
-34. Tu as déjà attendu que l'autre fasse une erreur pour avoir une bonne excuse de partir ? Raconte.
+34. Raconte la fois où tu as attendu que l'autre fasse une erreur pour avoir une bonne raison de partir.
 35. Quel défaut de tes parents tu te vois attraper, année après année ?
 36. Qui t'a aimé(e) correctement, et que tu as traité n'importe comment ?
 37. Si ta moitié, actuelle ou future, entendait tout ce que tu dis de tes relations, elle partirait à quelle phrase ?
-38. Qui as-tu gardé sous le coude pendant que tu cherchais mieux ? Cette personne l'a compris ?
-39. Tu préviens qui en premier si ta vie s'écroule ce soir ? Et qui va mal prendre de ne pas être ce nom ?
-40. À quel moment ta vie a pris le mauvais virage, et qui tu accuses à ta place ?
+38. Qui tu as gardé sous le coude pendant que tu cherchais mieux ?
+39. Si ta vie s'écroulait ce soir, tu appellerais qui en premier ?
+40. À quel moment ta vie a pris un virage que tu regrettes encore ?
 41. Quel rêve tu as abandonné en racontant que « finalement, ça m'intéressait plus » ?
 42. Quelle personne encore vivante as-tu déjà enterrée dans ta tête ?
 43. De quoi as-tu honte dans ta famille, et que tu as déjà maquillé devant nous ?
@@ -113,8 +115,8 @@
 ## Je n'ai jamais… (30)
 
 1. laissé quelqu'un d'autre se faire engueuler pour une connerie que j'avais faite.
-2. gardé un pote surtout parce qu'il avait une voiture, un appart ou une piscine.
-3. dit du mal d'une personne assise à cette table pendant la dernière semaine.
+2. dit « ça va » à un pote alors que tout s'écroulait.
+3. écrit un long message à quelqu'un sans jamais l'envoyer.
 4. su qu'un couple d'amis se trompait et mangé avec eux comme si de rien n'était.
 5. encouragé une rupture parce qu'elle m'arrangeait.
 6. commencé une relation avant d'avoir fini la précédente.
@@ -124,9 +126,9 @@
 10. ignoré un pote qui allait mal parce que ça me saoulait ce soir-là.
 11. dit « je suis content(e) pour toi » avec la rage au ventre.
 12. provoqué une dispute de couple pour pouvoir sortir tranquille.
-13. trouvé le bébé d'un ami franchement moche et crié au miracle.
+13. souri toute une soirée en ayant envie de pleurer.
 14. piqué dans le portefeuille de mes parents à un âge où je n'avais plus d'excuse.
-15. testé la loyauté d'un pote avec un faux secret.
+15. menti à un pote pour le protéger, et regretté ensuite.
 16. pris le parti de quelqu'un en sachant parfaitement qu'il avait tort.
 17. fait semblant de dormir pour éviter une conversation de couple.
 18. lancé une rumeur puis joué la surprise en la voyant revenir.
@@ -139,21 +141,21 @@
 25. imaginé la vie que j'aurais avec la moitié d'un pote.
 26. fait un don ou une bonne action surtout pour que ça se sache.
 27. filtré les appels d'un parent pendant des semaines pour le punir.
-28. laissé un pote rentrer avec quelqu'un que je savais être une catastrophe.
-29. attendu qu'un pote soit au plus bas pour me sentir mieux dans ma vie.
-30. dit « je ne t'en veux pas » en préparant déjà ma vengeance.
+28. laissé partir quelqu'un sans lui dire ce que je ressentais.
+29. attendu que ça aille vraiment mal pour demander de l'aide.
+30. dit « je ne t'en veux pas » alors que j'y pense encore.
 
-## Actions / gages (12)
+## Actions / gages (la sortie en gorgées est sur le bouton « Je bois »)
 
-1. Classe toute la table, du plus au moins fiable avec un secret, à voix haute. Ou 5 gorgées.
-2. Présente tes excuses à {autre} pour un vrai truc, sans blague et sans « mais ». Ou 4 gorgées.
-3. Fais l'éloge funèbre de {autre}, 30 secondes : deux qualités, un dossier. Ou 3 gorgées.
-4. {autre} te pose trois questions, tu réponds par oui ou non, sans te justifier. Ou 4 gorgées.
-5. Raconte un vrai dossier et un faux sur toi. Si la table démasque le faux, tu bois 3 gorgées. Pas envie ? 4 gorgées.
-6. Rejoue ta pire rupture en version honnête : {autre} joue ton ex, tu joues ton propre rôle. Ou 4 gorgées.
-7. Tu as une minute pour convaincre la table que {autre} mérite mieux que sa vie actuelle. Ou 3 gorgées.
-8. Tout le monde ferme les yeux et pointe la personne la plus fausse ici. La plus visée s'explique, ou boit 4 gorgées.
-9. Lis à voix haute ton dernier message à {autre}, ou au groupe, avec le ton que tu avais en tête. Ou 3 gorgées.
-10. Procès express : {autre} t'accuse d'un vrai défaut, {autre2} te défend, la table vote. Ou tu bois 4 gorgées.
-11. Envoie « merci, je te le dis jamais assez » à quelqu'un que tu négliges. Ou 5 gorgées.
-12. Dis à chaque personne ici ce que tu lui envies, en la regardant. Tu sautes quelqu'un : 2 gorgées par personne.
+1. Dis à la table une chose que tu n'as jamais dite à personne ici.
+2. Présente tes excuses à {autre} pour un vrai truc, sans blague et sans « mais ».
+3. Improvise le discours de mariage de {autre} en 30 secondes.
+4. {autre} te pose trois questions, tu réponds par oui ou non, sans te justifier.
+5. Raconte un vrai dossier et un faux sur toi, et laisse la table deviner lequel est vrai.
+6. Rejoue ta pire rupture en version honnête : {autre} joue ton ex, tu joues ton propre rôle.
+7. Laisse un vocal à {autre}, à réécouter dans un an, où tu lui dis ce qui compte.
+8. Tout le monde ferme les yeux et pointe la personne à qui il confierait sa vie.
+9. Lis à voix haute ton dernier message à {autre}, ou au groupe, avec le ton que tu avais en tête.
+10. Avoue un vrai défaut et laisse {autre} te défendre comme un avocat.
+11. Envoie « merci, je te le dis jamais assez » à quelqu'un que tu négliges.
+12. Dis à trois personnes ici ce que tu admires chez elles, en les regardant.
