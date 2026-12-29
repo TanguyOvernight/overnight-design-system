@@ -222,6 +222,7 @@
   @media (prefers-reduced-motion:reduce){.home-scene *{animation:none !important;}}
   @media (prefers-reduced-motion:reduce){.cflip,.drop,.breathe,.fade,.pop{animation:none !important;}}
   /* Setup : quand le clavier iOS est ouvert, on replie le haut + le CTA et on colle la liste au-dessus du clavier */
+  #nm::placeholder{color:rgba(255,255,255,.55);}
   .su-hide{transition:opacity .18s ease;}
   .su-sheet{transition:top .22s ease,bottom .22s ease;}
   .su-cta{transition:transform .22s ease,opacity .18s ease;}
@@ -932,28 +933,28 @@ SCREENS.home = () => `<div class="fade" style="position:absolute;inset:0;${on3d(
 
 SCREENS.setup = () => {
   const n=S.players.length;
-  const capsule=(p,i)=>`<div class="${i===S.justAdded?'pop':''}" style="height:88px;border-radius:999px;margin-bottom:14px;padding:0 18px 0 5px;display:flex;align-items:center;gap:14px;background:linear-gradient(180deg,rgba(126,89,240,.70),rgba(91,59,188,.70));box-shadow:inset 0 1px 0 rgba(255,255,255,.16),0 10px 20px rgba(0,0,0,.14);">
-    <div style="position:relative;flex:none;border-radius:50%;">${avatar(p,80)}
+  const capsule=(p,i)=>`<div class="${i===S.justAdded?'pop':''}" style="height:72px;border-radius:999px;margin-bottom:10px;padding:0 16px 0 5px;display:flex;align-items:center;gap:14px;background:linear-gradient(180deg,rgba(126,89,240,.70),rgba(91,59,188,.70));box-shadow:inset 0 1px 0 rgba(255,255,255,.16),0 10px 20px rgba(0,0,0,.14);">
+    <div style="position:relative;flex:none;border-radius:50%;">${avatar(p,62)}
       <button onclick="openAvatar(${i})" aria-label="Changer d'avatar" style="position:absolute;right:-3px;bottom:-3px;width:28px;height:28px;border-radius:50%;background:#fff;border:none;display:flex;align-items:center;justify-content:center;box-shadow:0 2px 7px rgba(0,0,0,.35);cursor:pointer;"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="var(--indigo)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4z"/></svg></button></div>
-    <b style="flex:1;font-family:var(--f);font-size:22px;font-weight:800;color:#fff;">${p.name}</b>
+    <b style="flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-family:var(--f);font-size:20px;font-weight:800;color:#fff;">${p.name}</b>
     <button onclick="rmPlayer(${i})" style="width:38px;height:38px;border-radius:50%;background:rgba(255,255,255,.18);color:#fff;font-size:22px;font-weight:900;border:none;flex:none;cursor:pointer;">×</button></div>`;
   return `<div class="fade night-bg" style="position:absolute;inset:0;${NIGHT}">
-    <button onclick="go('home')" style="position:absolute;top:max(54px,env(safe-area-inset-top));left:24px;${ROUNDBTN}">${CHEV}</button>
-    <div class="su-hide" style="position:absolute;top:96px;left:0;right:0;text-align:center;">
-      <div style="font-family:var(--d);font-size:15px;font-weight:800;letter-spacing:.5px;color:#F472D6;text-transform:uppercase;">Party mode</div>
-      <div style="font-family:var(--d);font-size:28px;font-weight:800;color:#fff;text-transform:uppercase;margin-top:8px;">Ajoute les joueurs</div></div>
-    <div class="su-hide" style="position:absolute;top:150px;left:0;right:0;height:150px;pointer-events:none;overflow:hidden;">
-      <div style="position:absolute;left:-16px;bottom:-12px;opacity:.28;">${svgPalm(148,false,'#8B6BEE')}</div>
-      <div style="position:absolute;right:-22px;bottom:-26px;opacity:.20;">${svgPalm(116,true,'#8B6BEE')}</div>
+    <button onclick="go('home')" style="position:absolute;top:max(20px,env(safe-area-inset-top));left:20px;${ROUNDBTN}">${CHEV}</button>
+    <div class="su-hide" style="position:absolute;top:max(20px,env(safe-area-inset-top));left:68px;right:68px;height:44px;display:flex;flex-direction:column;justify-content:center;text-align:center;">
+      <div style="font-family:var(--d);font-size:13px;line-height:1.2;font-weight:800;letter-spacing:.5px;color:#F472D6;text-transform:uppercase;">Party mode</div>
+      <div style="font-family:var(--d);font-size:22px;line-height:1.2;font-weight:800;color:#fff;text-transform:uppercase;white-space:nowrap;">Ajoute les joueurs</div></div>
+    <div class="su-hide" style="position:absolute;bottom:0;left:0;right:0;height:270px;pointer-events:none;overflow:hidden;">
+      <div style="position:absolute;left:-34px;bottom:0;opacity:.22;">${svgPalm(250,false,'#8B6BEE')}</div>
+      <div style="position:absolute;right:-40px;bottom:-20px;opacity:.16;">${svgPalm(200,true,'#8B6BEE')}</div>
     </div>
-    <div class="su-sheet" style="position:absolute;left:0;right:0;top:300px;bottom:0;border-radius:38px 38px 0 0;background:linear-gradient(180deg,rgba(112,73,220,.45),rgba(38,18,105,.28));box-shadow:inset 0 1px 0 rgba(255,255,255,.16),0 -10px 30px rgba(0,0,0,.12);border:1px solid rgba(255,255,255,.10);border-bottom:none;padding:30px 26px calc(128px + env(safe-area-inset-bottom));overflow-y:auto;-webkit-overflow-scrolling:touch;">
+    <div class="su-sheet" data-keep="setup" style="position:absolute;left:0;right:0;top:calc(max(20px,env(safe-area-inset-top)) + 60px);bottom:0;border-radius:38px 38px 0 0;background:linear-gradient(180deg,rgba(112,73,220,.45),rgba(38,18,105,.28));box-shadow:inset 0 1px 0 rgba(255,255,255,.16),0 -10px 30px rgba(0,0,0,.12);border:1px solid rgba(255,255,255,.10);border-bottom:none;padding:22px 20px calc(112px + env(safe-area-inset-bottom));overflow-y:auto;-webkit-overflow-scrolling:touch;">
       ${S.players.map((p,i)=>capsule(p,i)).join('')}
-      <div style="height:80px;border-radius:24px;border:2px dashed rgba(205,187,255,.34);background:rgba(255,255,255,.04);display:flex;align-items:center;gap:14px;padding:0 14px;">
+      <div style="height:72px;border-radius:999px;border:2px dashed rgba(205,187,255,.34);background:rgba(255,255,255,.04);display:flex;align-items:center;gap:14px;padding:0 14px;">
         <button onclick="addPlayer()" style="width:52px;height:52px;border-radius:50%;background:rgba(156,116,255,.26);border:none;color:#CDBBFF;font-size:30px;font-weight:800;flex:none;cursor:pointer;">+</button>
         <input id="nm" placeholder="Ajouter un joueur" value="${S.nameDraft.replace(/"/g,'&quot;')}" oninput="S.nameDraft=this.value" onkeydown="if(event.key==='Enter')addPlayer()" style="flex:1;background:transparent;border:none;outline:none;font-family:var(--f);font-size:20px;font-weight:800;color:#fff;"></div>
     </div>
-    ${n<2?`<div class="su-hide" style="position:absolute;left:0;right:0;bottom:calc(126px + env(safe-area-inset-bottom));text-align:center;font-family:var(--b);font-weight:700;font-size:13px;color:rgba(255,255,255,.66);">Ajoute au moins 2 joueurs</div>`:''}
-    <button onclick="newParty()" class="su-cta" style="position:absolute;left:28px;right:28px;bottom:calc(38px + env(safe-area-inset-bottom));height:78px;border-radius:999px;background:linear-gradient(180deg,#FFDB4D,#F0A92A);color:#4A2458;font-family:var(--d);font-size:23px;font-weight:800;letter-spacing:.3px;border:none;box-shadow:0 18px 28px rgba(0,0,0,.28);cursor:pointer;${n<2?'opacity:.5;pointer-events:none;filter:saturate(.7);':''}">C'EST PARTI</button>
+    ${n<2?`<div class="su-hide" style="position:absolute;left:0;right:0;bottom:calc(102px + env(safe-area-inset-bottom));text-align:center;font-family:var(--b);font-weight:700;font-size:13px;color:rgba(255,255,255,.66);">Ajoute au moins 2 joueurs</div>`:''}
+    <button onclick="newParty()" class="su-cta" style="position:absolute;left:28px;right:28px;bottom:calc(26px + env(safe-area-inset-bottom));height:64px;border-radius:999px;background:linear-gradient(180deg,#FFDB4D,#F0A92A);color:#4A2458;font-family:var(--d);font-size:23px;font-weight:800;letter-spacing:.3px;border:none;box-shadow:0 18px 28px rgba(0,0,0,.28);cursor:pointer;${n<2?'opacity:.5;pointer-events:none;filter:saturate(.7);':''}">C'EST PARTI</button>
   </div>`;
 };
 
@@ -2102,7 +2103,7 @@ function prefNext(){ if(S.game.phase!=='result') return; nextTurn(); prefPick();
 function startGame(id){
   ({bus:startBus, purple:startPurple, ftd:startFtd, palmier:startPalmier, pmu:startPmu, echelle:startEchelle, tape:startTape, vob:startVob, jamais:startJamais, pref:startPref})[id]();
 }
-function addPlayer(){ const n=(S.nameDraft||'').trim(); if(!n)return; haptic('tap'); S.players.push({name:n.slice(0,16), color:COLORS[S.players.length%COLORS.length], gorgees:0}); S.justAdded=S.players.length-1; S.nameDraft=''; saveSession(); render(); S.justAdded=null; const i=document.getElementById('nm'); if(i)i.focus(); }
+function addPlayer(){ const n=(S.nameDraft||'').trim(); if(!n)return; haptic('tap'); S.players.push({name:n.slice(0,16), color:COLORS[S.players.length%COLORS.length], gorgees:0}); S.justAdded=S.players.length-1; S.nameDraft=''; saveSession(); render(); S.justAdded=null; const i=document.getElementById('nm'); if(i){ i.focus(); const f=i.closest('.su-sheet'); if(f) f.scrollTop=f.scrollHeight; } }
 function rmPlayer(i){ S.justAdded=null; S.players.splice(i,1); saveSession(); render(); }
 function resetAll(){ S.players.forEach(p=>p.gorgees=0); S.turn=0; go('home'); }
 function newParty(){ if(S.players.length<2)return; S.players.forEach(p=>p.gorgees=0); S.turn=0; go('hub'); }
