@@ -64,6 +64,6 @@ Le test doit afficher `ERREURS JS: AUCUNE`. (Voir `demo/test.mjs`.)
 - Si tu ne fais que des visuels/notes : dépose-les (PR ou fichiers dans `mockups/codex/`), l'humain les relaie à Claude qui implémente.
 
 ## 7. État actuel (jeux jouables dans la démo)
-Le Bus · Palmier (+ mini-jeu d'adresse) · Tarot belge (2 à 5 joueurs) · Fuck the Dealer · PMU · Purple · L'Échelle ·
+Le Bus · Palmier (+ mini-jeu d'adresse) · Tarot belge (2 à 5 joueurs) · Kinito · Paranoïa (dès 3 joueurs) · Fuck the Dealer · PMU · Purple · L'Échelle ·
 Tape la carte · Vérité ou Bois (144 questions, 10 rounds, choix de durée) · Je n'ai jamais · Tu préfères.
 À faire : La Pyramide (bluff, multi-device), synchro multi-téléphones (Supabase), portage Expo.
