@@ -259,7 +259,7 @@
 </style>
 <script src="config.js?v=1655bf90"></script>
 <script src="qr.js?v=7501f386"></script>
-<script src="net.js?v=748057c8"></script>
+<script src="net.js?v=8bfa79df"></script>
 </head>
 <body>
 <div id="splash">
@@ -286,15 +286,15 @@ const app = () => document.getElementById('app');
 /* --- App installée (iPhone) : la page est annoncée plus courte que l'écran --- */
 const trou=()=>caleEcran.g||0;
 function caleEcran(){
+  const so=document.getElementById('sonde');   // encoche : iOS l'annonce parfois après le lancement. Sans encoche, pas de flou.
+  if(navigator.standalone===true && so && parseFloat(getComputedStyle(so).paddingTop)>40) document.documentElement.classList.add('installee');
   const f=document.activeElement; if(f && /^(INPUT|TEXTAREA)$/.test(f.tagName)) return;   // clavier ouvert : la hauteur ne veut rien dire
   const d=navigator.standalone===true && innerHeight>innerWidth ? Math.max(screen.height,screen.width)-innerHeight : 0;
   const g=d>=20 && d<=100 ? d : 0; if(g===caleEcran.g) return; caleEcran.g=g;
   const r=document.documentElement; r.classList.toggle('courte',g>0); r.style.setProperty('--trou',g+'px'); r.style.setProperty('--ecran',g?(innerHeight+g)+'px':'100dvh');
   return true;
 }
-{ const p=document.getElementById('sonde');   // seulement avec une encoche : sans elle, pas de flou
-  if(navigator.standalone===true && p && parseFloat(getComputedStyle(p).paddingTop)>40) document.documentElement.classList.add('installee'); }
-caleEcran();
+caleEcran(); [300,1500].forEach(t=>setTimeout(caleEcran,t));
 ['resize','orientationchange','pageshow'].forEach(n=>addEventListener(n,()=>setTimeout(()=>{ if(caleEcran() && !NON_GAME_SCREENS.includes(S.screen)) render(); },60)));
 /* Hauteur équivalente d'un écran sans encoche : ce dont les jeux disposent vraiment */
 function hJeu(){
@@ -2587,8 +2587,8 @@ SCREENS.online = () => {
       <button class="btn" style="margin-top:11px;${cfg?'':'opacity:.5;pointer-events:none;'}" onclick="go('join')">Rejoindre avec un code</button>
     </div>
     <div class="spacer"></div>
+    ${S.net.error?`<div class="sub center" style="margin-bottom:12px;color:#FF9A8B;font-size:15px;">${S.net.error}</div>`:''}
     <button class="btn" onclick="enterParty()">Jouer sur ce téléphone</button>
-    ${S.net.error?`<div class="sub center" style="margin-top:12px;color:#FF9A8B;font-size:13px;">${S.net.error}</div>`:''}
   </div>`;
 };
 
@@ -2654,6 +2654,15 @@ function lobbyCopy(){
 function myIndex(){ return Math.max(0, Room.players.findIndex(p=>p.pid===Room.me.pid)); }
 
 /* --- Actions salon --- */
+// Connexion ratée : on revient à l'écran qui affiche l'erreur (le profil, lui, ne la montre pas).
+function netEchec(e, ecran){
+  console.warn('Online :', e.message);
+  Room.leave().catch(()=>{});
+  S.net.error = e.message==='CONFIG_MANQUANTE' ? 'Mode Online non configuré (config.js).'
+    : navigator.onLine===false ? 'Pas de connexion internet. Reconnecte-toi, puis réessaie.'
+    : 'Le serveur des salons ne répond pas. Réessaie dans un instant, ou jouez sur un seul téléphone.';
+  S.screen=ecran; render();
+}
 function netHost(){
   if(Room.active){
     showModal({emoji:'⚠️',title:'Quitter le salon en cours ?',
@@ -2670,8 +2679,7 @@ function netHost(){
     hideLoader(); S.net.status='ok'; S.players=Room.players; S.screen='lobby'; render();
   }).catch(e=>{
     hideLoader(); S.net.status='idle';
-    S.net.error = e.message==='CONFIG_MANQUANTE' ? "Mode Online non configuré (config.js)." : ("Connexion impossible : "+e.message);
-    render();
+    netEchec(e,'online');
   });
 }
 function joinStep(){
@@ -2698,8 +2706,7 @@ function netJoin(){
     hideLoader(); S.net.status='ok'; S.players=Room.players; S.screen='lobby'; render();
   }).catch(e=>{
     hideLoader(); S.net.status='idle';
-    S.net.error = e.message==='CONFIG_MANQUANTE' ? "Mode Online non configuré (config.js)." : ("Salon introuvable : "+e.message);
-    render();
+    netEchec(e,'join');
   });
 }
 // Mode conseillé selon le jeu : les jeux de questions vont plus vite si le MJ enchaîne.
@@ -2796,6 +2803,19 @@ function netResume(){
   }
   return false;
 }
+
+/* --- Nouvelle version en ligne : iOS garde l'app ouverte en mémoire pendant des jours.
+   Au retour sur l'accueil (jamais en partie ni en salon), on recharge si la page a changé. --- */
+(function(){
+  if(!/^https?:$/.test(location.protocol)) return;
+  let ref=null;
+  const etag=()=>fetch(location.pathname,{method:'HEAD',cache:'no-store'}).then(r=>r.ok?(r.headers.get('etag')||'').replace(/^W\//,''):'').catch(()=>'');
+  etag().then(e=>{ ref=e; });
+  document.addEventListener('visibilitychange', ()=>{
+    if(document.hidden || !ref) return;
+    etag().then(e=>{ if(e && e!==ref && S.screen==='home' && !Room.active) location.reload(); });
+  });
+})();
 
 /* --- Écran verrouillé / app changée : on ne quitte JAMAIS la partie ---
    iOS coupe les WebSockets en arrière-plan. Au retour, on redemande une
