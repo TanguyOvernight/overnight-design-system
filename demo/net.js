@@ -76,11 +76,14 @@
         }
         var s = document.createElement('script');
         s.src = LIB_CDNS[i++];
+        var fini = false, suivant = function () { if (fini) return; fini = true; clearTimeout(t); next(); };
+        var t = setTimeout(suivant, 8000);   // un CDN muet ne doit pas bloquer la création du salon
         s.onload = function () {
+          if (fini) return; fini = true; clearTimeout(t);
           if (root.supabase && root.supabase.createClient) resolve(root.supabase);
           else next();
         };
-        s.onerror = next;
+        s.onerror = suivant;
         document.head.appendChild(s);
       })();
     });
