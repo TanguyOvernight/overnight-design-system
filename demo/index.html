@@ -1118,8 +1118,8 @@ SCREENS.bus = () => {
         <h2 style="font-size:22px;color:#fff;">Mode de jeu</h2>
       <div style="display:flex;flex-direction:column;gap:10px;margin-top:14px;">
        ${modeBtn('partage','La Pyramide','À plusieurs, une carte chacun son tour. Tu rates, tu bois, et tu avances quand même.')}
-       ${modeBtn('infini','Recommencer','Au moindre raté, tu repars à l’étape 1, jusqu’à réussir les 4 cartes d’affilée.')}
-       ${modeBtn('normal','Solo','Tu enchaînes les 4 cartes. Si tu rates, tu bois et ça passe au suivant.')}
+       ${modeBtn('infini','Bus magique','Au moindre raté, tu repars à l’étape 1, jusqu’à réussir les 4 cartes d’affilée.')}
+       ${modeBtn('normal','Début de pyramide','Tu enchaînes les 4 cartes. Si tu rates, tu bois et ça passe au suivant.')}
       </div></div>`;
     return `<div class="pad fade">${gameHead('Le Bus', '<div style="width:44px;"></div>')}${choixNote()}<div class="gamebody">${mid}</div></div>`;
   }
@@ -1264,7 +1264,7 @@ SCREENS.bus = () => {
     else if(p.step===3) actions=`<div class="row"><button class="btn" onclick="busGuess('in')">Intérieur</button><button class="btn" onclick="busGuess('out')">Extérieur</button></div>`;
     else actions=`<div class="row" style="flex-wrap:wrap;">${SUITS.map((s,i)=>`<button class="btn" style="flex:1 1 40%;color:${i===1||i===2?'#FFD2CC':'#fff'};" onclick="busGuess(${i})">${s}</button>`).join('')}</div>`;
   }
-  const tag = g.mode==='partage'?'Partagé':(g.mode==='infini'?'Infini':'Normal');
+  const tag = g.mode==='partage'?'Pyramide':(g.mode==='infini'?'Magique':'Début');
   return `<div class="pad fade">${gameHead('Le Bus', `<div class="pill">${p.step}/4 · ${tag}</div>`)}
     ${turnBanner()}
     <div style="display:flex;justify-content:center;gap:7px;margin-bottom:6px;">${dots}</div>
