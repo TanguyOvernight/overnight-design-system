@@ -35,6 +35,8 @@ export function moon(c, x, y, r, col) {
   d.globalCompositeOperation = 'destination-out'; d.beginPath(); d.arc(m + r * .43, m - r * .33, r * .83, 0, 7); d.fill();
   c.drawImage(o, x - m, y - m);
 }
+/* Lune centrée à l'œil : à mi-chemin entre son contour et son centre de gravité (elle pèse en bas à gauche) */
+export const lune = (c, x, y, r, col) => moon(c, x + r * .17, y - r * .12, r, col);
 const cache = {};
 const memo = (k, f) => cache[k] || (cache[k] = f());
 const CW = 360, CH = 504;
@@ -45,7 +47,7 @@ export const backTex = dark => memo('back' + dark, () => canvasTex(CW, CH, (c, w
   c.strokeStyle = c.fillStyle = '#fff';
   c.lineWidth = 6; rr(c, 20, 20, w - 40, h - 40, 26); c.stroke();
   c.globalAlpha = .4; c.lineWidth = 2.5; rr(c, 33, 33, w - 66, h - 66, 18); c.stroke(); c.globalAlpha = 1;
-  moon(c, w / 2 - 6, h / 2, 80, '#fff');
+  lune(c, w / 2, h / 2, 80, '#fff');
   star(c, w / 2, 92, 24); star(c, w / 2, h - 92, 24);
   for (const [x, y] of [[84, 148], [276, 148], [84, 356], [276, 356]]) star(c, x, y, 14);
 }));
@@ -162,7 +164,7 @@ export function makeCup(color = '#1C1540') {
   const pts = [[.001, .04], [.4, .04], [.42, .06], [.6, 1.3], [.655, 1.315], [.66, 1.36], [.62, 1.385], [.575, 1.36], [.39, .1], [.001, .1]].map(p => V(p[0], p[1]));
   const m = new T.Mesh(new T.LatheGeometry(pts, 48), clay(color, { side: T.DoubleSide, roughness: .38, clearcoat: .7 })); m.castShadow = m.receiveShadow = true;
   const l = new T.Mesh(new T.CircleGeometry(.53, 36), new T.MeshPhysicalMaterial({ color: '#C65BFF', emissive: '#7A22C9', emissiveIntensity: .45, roughness: .15 })); l.rotation.x = -Math.PI / 2; l.position.y = 1.08;
-  const al = canvasTex(256, 256, c => { c.fillStyle = '#000'; c.fillRect(0, 0, 256, 256); moon(c, 120, 132, 78, '#fff'); c.fillStyle = '#fff'; star(c, 190, 60, 18); }, false);
+  const al = canvasTex(256, 256, c => { c.fillStyle = '#000'; c.fillRect(0, 0, 256, 256); moon(c, 138, 122, 78, '#fff'); c.fillStyle = '#fff'; star(c, 208, 50, 18); }, false);
   const d = new T.Mesh(new T.CylinderGeometry(.571, .473, .72, 30, 1, true, -.62, 1.24), new T.MeshPhysicalMaterial({ color: '#FFB93A', emissive: '#6A3A00', emissiveIntensity: .3, metalness: .8, roughness: .3, alphaMap: al, transparent: true, alphaTest: .02 })); d.position.y = .73;
   g.add(m, l, d); return g;
 }

@@ -2,7 +2,7 @@
 import * as T from 'three';
 import { SVGLoader } from 'three/examples/jsm/loaders/SVGLoader.js';
 import { RoundedBoxGeometry } from 'three/examples/jsm/geometries/RoundedBoxGeometry.js';
-import { CARD, PALM, makeCard, makeBottle, makeCup, makeGround, makeDust, damp, rnd, easeOut, easeIO, gold, clay, roundShape, canvasTex, alphaTex, glowTex, moon, memo } from './kit.js';
+import { CARD, PALM, makeCard, makeBottle, makeCup, makeGround, makeDust, damp, rnd, easeOut, easeIO, gold, clay, roundShape, canvasTex, alphaTex, glowTex, lune, memo } from './kit.js';
 import { Base, key } from './scenes.js';
 import GLYPH from './logo-glyphs.json';
 
@@ -93,7 +93,7 @@ export class Quiz extends Px {
   }
   build(w, h) {
     const g = new T.Group(), body = new T.Mesh(new T.ExtrudeGeometry(roundShape(w, h, .3), { depth: .05, bevelEnabled: true, bevelSize: .02, bevelThickness: .02, bevelSegments: 3, curveSegments: 14 }), [clay('#4B28AE', { roughness: .6, clearcoat: .15 }), clay('#5E38C8')]);
-    body.position.z = -.05; const mt = memo('mt', () => canvasTex(256, 256, c => moon(c, 124, 128, 92, '#FFC64A'))), m = new T.Mesh(new T.PlaneGeometry(1.1, 1.1), new T.MeshBasicMaterial({ map: mt, transparent: true })); m.rotation.y = Math.PI; m.position.z = -.076;
+    body.position.z = -.05; const mt = memo('mt', () => canvasTex(256, 256, c => lune(c, 128, 128, 92, '#FFC64A'))), m = new T.Mesh(new T.PlaneGeometry(1.1, 1.1), new T.MeshBasicMaterial({ map: mt, transparent: true })); m.rotation.y = Math.PI; m.position.z = -.076;
     g.add(body, m);
     return g;
   }

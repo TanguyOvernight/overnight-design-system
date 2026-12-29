@@ -3,10 +3,11 @@
 import * as T from 'three';
 import { Deck, Palm, Race, Purple, Props } from './scenes.js';
 import { Home, Quiz, Podium, Hand, Pyr } from './more.js';
+import { Dice, Coin } from './dice.js';
 import { makeHorse } from './horse.js';
 
 const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
-const make = { deck: () => new Deck(), palm: () => new Palm(), race: () => new Race(), purple: () => new Purple(), fan: () => new Props('fan'), still: () => new Props('still'), home: () => new Home(), quiz: () => new Quiz(), podium: () => new Podium(), hand: () => new Hand(), pyr: () => new Pyr() };
+const make = { deck: () => new Deck(), palm: () => new Palm(), race: () => new Race(), purple: () => new Purple(), fan: () => new Props('fan'), still: () => new Props('still'), home: () => new Home(), quiz: () => new Quiz(), podium: () => new Podium(), hand: () => new Hand(), pyr: () => new Pyr(), dice: () => new Dice(), coin: () => new Coin() };
 let R, cv, env, act = null, slot = null, last = 0, raf = 0, odd = 0, slow = 0, dpr = Math.min(2, window.devicePixelRatio || 1), size = '', par = [0, 0];
 const scenes = {};
 

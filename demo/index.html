@@ -9,7 +9,7 @@
 <meta name="apple-mobile-web-app-capable" content="yes" />
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
 <meta name="apple-mobile-web-app-title" content="Drinkeur" />
-<link rel="preload" as="script" href="scene3d.js?v=3ff36fcd" />
+<link rel="preload" as="script" href="scene3d.js?v=71b9c172" />
 <link rel="manifest" href="manifest.webmanifest" />
 <link rel="apple-touch-icon" href="assets/icon-192.png" />
 <link rel="icon" href="assets/icon-192.png" />
@@ -84,6 +84,8 @@
   #app .tb-main button{padding:0;background:none;border-radius:9px;transition:transform .12s;} #app .tb-main button.on{transform:translateY(-14px);}
   .tb-dit{font-family:var(--d);font-weight:800;font-size:21px;color:#fff;text-align:center;line-height:1.25;text-wrap:balance;}
   .tb-num{display:flex;justify-content:center;gap:10px;} #app .tb-num .chip{width:54px;height:58px;font-family:var(--d);font-weight:800;font-size:24px;color:#fff;} #app .tb-num .chip:disabled{background:rgba(255,255,255,.06);color:rgba(255,255,255,.3);box-shadow:none;cursor:default;}
+  .kin-num{display:grid;grid-template-columns:repeat(7,1fr);gap:6px;} #app .kin-num .chip{min-width:0;height:44px;padding:0;font-family:var(--d);font-weight:800;font-size:18px;color:#fff;} #app .kin-num .chip.on{background:#FFD33F;color:#3A1D5C;}
+  .pa-qui{display:flex;flex-wrap:wrap;justify-content:center;gap:12px 8px;} #app .pa-qui button{width:76px;padding:0;background:none;border:none;box-shadow:none;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:6px;} .pa-qui b{font-family:var(--f);font-weight:800;font-size:13.5px;color:#fff;max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;}
   .tb-bil{display:flex;align-items:center;gap:12px;padding:9px 4px;} .tb-bil div:nth-child(2){flex:1;min-width:0;} .tb-bil b{font-family:var(--f);font-weight:800;font-size:16px;color:#fff;display:block;} .tb-bil i{font-family:var(--b);font-style:normal;font-weight:600;font-size:13px;color:rgba(255,255,255,.82);} .tb-bil strong{font-family:var(--d);font-weight:800;font-size:17px;text-align:right;flex:none;}
   .pad{position:relative;z-index:1;padding:max(20px,var(--sat)) 20px calc(20px + var(--sab));flex:1;display:flex;flex-direction:column;min-height:0;}
   h1{font-family:var(--d);font-weight:800;letter-spacing:-.4px;line-height:1.05;}
@@ -172,6 +174,7 @@
   .tour i{display:block;font-family:var(--b);font-style:normal;font-weight:700;font-size:12px;line-height:1.25;opacity:.8;}
   .tour.moi{background:linear-gradient(180deg,#FFE370,#F0A92A);color:#3A2A06;box-shadow:0 4px 0 #C07C10,0 10px 22px rgba(10,4,40,.35);}
   .nethint{position:absolute;left:50%;transform:translateX(-50%);bottom:calc(104px + var(--sab));z-index:84;width:max-content;max-width:86%;text-align:center;padding:11px 20px;border-radius:18px;background:#1B0B52;border:1px solid rgba(255,255,255,.2);box-shadow:0 12px 26px rgba(0,0,0,.4);color:#fff;font-family:var(--f);font-weight:800;font-size:14px;animation:pop .2s ease;pointer-events:none;}
+  @keyframes apparait{from{opacity:0;visibility:hidden;}to{opacity:1;visibility:visible;}}
   @keyframes qin{from{opacity:0;transform:translateY(8px);}to{opacity:1;transform:none;}}
   .pmu-carte{animation:pmuflip .5s cubic-bezier(.2,.9,.3,1) both;}
   @keyframes pmuflip{0%{transform:perspective(600px) rotateY(90deg) scale(.9);}55%{transform:perspective(600px) rotateY(-8deg) scale(1.1);}100%{transform:none;}}
@@ -399,6 +402,8 @@ function desc3d(){
   if(S.screen==='echelle') return {card:g.phase==='result'||(g.phase==='vu'&&!echelleAveugle())?g.card:null, ok:g.phase==='result'?g.guess===g.card.v:null, pop:g.phase==='result'};
   if(S.screen==='palmier') return {phase:g.phase, stack:g.stack, ok:g.res?g.res.ok:null, tol:palmTol(g.stack), mine:myTurn(), bx:()=>S.game?S.game.bx:0};
   if(S.screen==='pmu') return g.side ? {pos:g.pos, side:g.side, winner:g.winner, second:g.second} : null;
+  if(S.screen==='kinito') return {n:g.n, open:kinVu(), d:kinVu()?g.d:null};
+  if(S.screen==='parano') return {n:g.n, f:g.phase==='res'?g.face:null, id:'pa'+g.n};
   if(S.screen==='purple') return {pot:g.pot, cards:g.cards.slice(-3).map(c=>c.c)};
   return {};
 }
@@ -983,8 +988,10 @@ const GAMES = [
  {id:'pmu', nom:'PMU', desc:'Parie sur ton enseigne et gagne la course.', t:'P', col:'#F0A93C'},
  {id:'purple', nom:'Purple', desc:'Rouge, noir ou purple ?', t:'P', col:'#8B5CF6'},
  {id:'tarot', nom:'Tarot belge', desc:'Annonce tes plis, tiens parole. De 2 à 5 joueurs.', t:'T', img:'lune2', col:'#C23B6B'},
+ {id:'kinito', nom:'Kinito', desc:'Annonce tes dés, vrai ou bluff.', t:'K', col:'#1597A8'},
  {id:'vob', nom:'Action ou Vérité', desc:'Réponds, fais le gage, ou bois.', t:'A', col:'#FF6F6F'},
  {id:'jamais', nom:"Je n'ai jamais", desc:"Avoue si tu l'as déjà fait… ou bois.", t:'J', col:'#46C2B0'},
+ {id:'parano', nom:'Paranoïa', desc:'Un prénom tombe. La question, peut-être jamais.', t:'P', col:'#3B2F8F'},
  {id:'echelle', nom:"C'est un 10 mais…", desc:'Fais deviner la note, de 1 à 10.', t:'10', img:'dix', col:'#4F86E0'},
  {id:'pref', nom:'Tu préfères', desc:'Choisis ton camp entre deux options.', t:'T', col:'#F0A93C'},
 ];
@@ -1113,10 +1120,10 @@ SCREENS.hub = () => `<div class="pad fade">
     <div class="pill" style="background:rgba(255,255,255,.16);flex:none;">${S.players.length}</div>
   </div>
   <div class="panel" style="padding:10px;flex:1;overflow:auto;min-height:0;">
-    <div class="cap" style="color:var(--purple);padding:8px 8px 4px;">Jeux de cartes</div>
-    ${GAMES.filter(g=>['bus','palmier','ftd','pmu','purple','tarot','echelle'].includes(g.id)).map((g,i)=>gameRow(g,i)).join('')}
+    <div class="cap" style="color:var(--purple);padding:8px 8px 4px;">Cartes et dés</div>
+    ${GAMES.filter(g=>['bus','palmier','ftd','pmu','purple','tarot','kinito','echelle'].includes(g.id)).map((g,i)=>gameRow(g,i)).join('')}
     <div class="cap" style="color:var(--purple);padding:16px 8px 4px;">Jeux de questions</div>
-    ${GAMES.filter(g=>['vob','jamais','pref'].includes(g.id)).map((g,i)=>gameRow(g,i)).join('')}
+    ${GAMES.filter(g=>['vob','parano','jamais','pref'].includes(g.id)).map((g,i)=>gameRow(g,i)).join('')}
   </div>
   <div class="navdock" style="margin-top:16px;grid-template-columns:1fr 1fr;">
     <button class="navitem active" onclick="go('home')"><span class="navicon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V20a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V9.5"/><path d="M9.5 21v-6h5v6"/></svg></span>Accueil</button>
@@ -1196,6 +1203,8 @@ function quoiFaire(moi){
   if(sc==='bus' && g.phase==='memo') return moi?'mémorise tes cartes':'mémorise ses cartes';
   if(sc==='echelle' && !mj && (g.phase==='vu'||g.phase==='guess')) return moi?(g.phase==='vu'?'valide quand '+esc(cur().name)+' a deviné':'entre le chiffre de '+esc(cur().name)):'note la réponse de '+esc(cur().name);
   if(sc==='tarot'){ const t={annonce:['annonce tes plis','annonce ses plis'],jeu:['pose une carte','pose une carte'],excuse:['combien vaut ton Excuse ?','choisit la valeur de l’Excuse'],pli:['tu ramasses le pli','ramasse le pli'],bilan:['à toi de distribuer les cartes','distribue les cartes']}[g.phase]; return t?t[moi?0:1]:''; }
+  if(sc==='kinito'){ const t={setup:['à toi de lancer','lance les dés'],regarde:['annonce ton score','regarde ses dés'],juge:['tu y crois ?','décide s’il y a bluff'],bilan:['à toi de relancer','relance les dés']}[g.phase]; return t?t[moi?0:1]:''; }
+  if(sc==='parano'){ const t={setup:['à toi de tirer','tire une question'],lit:['choisis quelqu’un','lit sa question'],piece:['lance la pièce','lance la pièce'],res:['passe à la suite','passe à la suite']}[g.phase]; return t?t[moi?0:1]:''; }
   if(mj) return Room.isHost ? 'tu pilotes' : (moi?'réponds à voix haute':'');
   return moi?'à toi de jouer':'';
 }
@@ -2420,9 +2429,219 @@ SCREENS.tarot = () => {
   return page(`${tbTable(dedans?moi:-1)}${dit?`<div class="tb-dit">${dit}</div>`:''}${attend}`, act, undefined, main);
 };
 
+/* ============================ KINITO ============================
+   Deux dés sous un gobelet. On annonce son score, vrai ou faux ; le suivant relance pour
+   faire mieux, ou soulève le gobelet. S.turn = celui qui doit agir, g.par = celui qui a annoncé.
+   g.d (les vrais dés) n'est montré qu'à celui qui a lancé, tant que le gobelet est baissé. */
+const KIN=[31,32,41,42,43,51,52,53,54,61,62,63,64,65,11,22,33,44,55,66,21];   // du plus faible au plus fort
+const kinRang=v=>KIN.indexOf(v);
+const kinNom=v=>v===21?'Kinito':v%11===0?'Double '+v/11:String(v);
+const kinScore=d=>Math.max(...d)*10+Math.min(...d);
+function deHTML(v,w){
+  const P={1:[[50,50]],2:[[28,28],[72,72]],3:[[28,28],[50,50],[72,72]],4:[[28,28],[72,72],[28,72],[72,28]],5:[[28,28],[72,72],[28,72],[72,28],[50,50]],6:[[28,24],[72,24],[28,50],[72,50],[28,76],[72,76]]}[v];
+  return `<svg viewBox="0 0 100 100" width="${w}" height="${w}" role="img" aria-label="Dé : ${v}" style="flex:none;border-radius:${Math.round(w*.22)}px;background:linear-gradient(160deg,#fff,#EDE8FB);box-shadow:0 ${Math.round(w*.08)}px 0 #CDC5E8;">${P.map(([x,y])=>`<circle cx="${x}" cy="${y}" r="${v===1?13:9}" fill="#3B1F9E"/>`).join('')}</svg>`;
+}
+function startKinito(){
+  if(S.turn>=S.players.length) S.turn=0;
+  S.game={phase:'setup', n:0, d:[2,1], annonce:null, par:null, bilan:null}; S.kinSel=null; go('kinito');
+}
+function kinJette(){ const g=S.game, r=()=>1+(Math.random()*6|0); g.d=[r(),r()]; g.n++; g.phase='regarde'; haptic('tap'); }
+function kinitoLancer(){
+  const g=S.game; if(!g||(g.phase!=='setup'&&g.phase!=='bilan')) return;
+  g.annonce=null; g.par=null; g.bilan=null; kinJette(); render();
+}
+function kinitoAnnoncer(v){
+  const g=S.game; if(!g||g.phase!=='regarde'||kinRang(v)<0||(g.annonce&&kinRang(v)<=kinRang(g.annonce))) return;
+  g.annonce=v; g.par=S.turn; g.phase='juge'; nextTurn(); haptic('tap'); render();
+}
+// Il y croit : il prend le gobelet et doit annoncer mieux. Un Kinito ne se bat pas, il se boit.
+function kinitoCroire(){
+  const g=S.game; if(!g||g.phase!=='juge') return;
+  if(g.annonce===21){ kinFin(S.turn,2,true); render(); return; }
+  kinJette(); render();
+}
+function kinitoMenteur(){
+  const g=S.game; if(!g||g.phase!=='juge') return;
+  const vrai=kinRang(kinScore(g.d))>=kinRang(g.annonce);
+  kinFin(vrai?S.turn:g.par, g.annonce===21?4:2, false); render();
+}
+function kinFin(i,bois,passe){
+  const g=S.game; g.bilan={i, bois, passe, juge:S.turn, ment:kinRang(kinScore(g.d))<kinRang(g.annonce)};
+  drink(i,bois); g.phase='bilan'; S.turn=i; haptic('ok');
+}
+// Joueur déconnecté : son annonce se fait toute seule, sinon la main passe au suivant
+function presentApres(i,sauf){ const n=S.players.length; for(let k=1;k<=n;k++){ const j=(i+k)%n; if(j!==sauf && S.players[j].online!==false) return j; } return -1; }
+function kinitoAuto(){
+  const g=S.game;
+  if(g.phase==='regarde'){ const v=kinScore(g.d); kinitoAnnoncer(!g.annonce||kinRang(v)>kinRang(g.annonce)?v:KIN[kinRang(g.annonce)+1]); if(!actorGone()) return; }
+  const j=presentApres(S.turn,g.phase==='juge'?g.par:-1);
+  if(j>=0) S.turn=j; else { g.phase='setup'; g.annonce=null; S.turn=Math.max(0,presentApres(S.turn,-1)); }
+  render();
+}
+function kinitoSel(v){ S.kinSel={n:S.game.n,v}; haptic('tap'); render(); }
+/* Le résultat attend la fin de l'animation, une seule fois par lancer */
+function apres(cle,ms){ if(apres.c!==cle){ apres.c=cle; apres.t=Date.now(); } const e=Date.now()-apres.t; return on3d()&&e<ms?`animation:apparait .25s ease ${ms-e}ms backwards;`:''; }
+const kinVu=()=>{ const g=S.game; return g.phase==='setup'||g.phase==='bilan'||(g.phase==='regarde'&&myTurn()); };
+SCREENS.kinito = () => {
+  const g=S.game, ph=g.phase, actif=myTurn(), H=hJeu();
+  const scene=reste=>{ const h=Math.round(Math.max(104,Math.min(300,H-reste)));
+    return s3d('dice',h+'px',`<div style="height:${h}px;display:flex;align-items:center;justify-content:center;gap:16px;flex:none;">${kinVu()?g.d.map(v=>deHTML(v,Math.min(84,h-20))).join(''):`<div style="transform:rotate(180deg);">${cssCup(Math.min(96,Math.round(h/1.5)),'linear-gradient(180deg,#4A2EA0,#7C5CF0)',0)}</div>`}</div>`); };
+  const page=(mid,act,ban)=>`<div class="pad fade">${gameHead('Kinito',ph==='setup'?'<div style="width:44px;"></div>':`<div class="pill">${g.annonce&&ph!=='bilan'?'À battre : '+(g.annonce===21?'21':kinNom(g.annonce).replace('Double ','D')):S.players.length+' joueurs'}</div>`)}${ban===undefined?turnBanner():ban}<div class="gamebody">${mid}</div>${act||'<div style="height:60px;flex:none;"></div>'}</div>`;
+  if(ph==='setup'){
+    const regle=(t,d)=>`<div><b style="font-family:var(--d);font-size:18px;color:#fff;">${t}</b><div class="sub" style="font-size:14.5px;">${d}</div></div>`;
+    return page(`${scene(520)}
+      ${regle('Lance et annonce','Toi seul vois tes dés. Tu annonces ton score, vrai ou faux.')}
+      ${regle('Crois-le ou accuse-le','Le suivant relance et doit annoncer mieux, ou il soulève le gobelet. Celui qui a tort boit 2.')}
+      ${regle('L’ordre','De 31 à 65, puis les doubles, puis le 21 : c’est le Kinito, imbattable. Avec lui, l’accusation coûte 4.')}`,
+      `<button class="btn primary" onclick="kinitoLancer()">Lancer les dés</button>`);
+  }
+  const qui=S.players[g.par]||GHOST, nom=esc(qui.name), gros=(t,c)=>`<div style="font-family:var(--d);font-weight:800;font-size:clamp(38px,7vh,58px);line-height:1;text-align:center;color:${c||'#FFD33F'};">${t}</div>`;
+  if(ph==='regarde'){
+    if(!actif) return page(`${scene(360)}<div class="tb-dit">${esc(cur().name)} regarde sous le gobelet${g.annonce?`<div class="sub" style="margin-top:8px;">Il faut annoncer mieux que ${kinNom(g.annonce)}.</div>`:''}</div>`);
+    const vrai=kinScore(g.d), choix=KIN.filter(v=>!g.annonce||kinRang(v)>kinRang(g.annonce));
+    const sel=S.kinSel&&S.kinSel.n===g.n&&choix.includes(S.kinSel.v)?S.kinSel.v:choix.includes(vrai)?vrai:choix[0], a=apres('kin'+g.n,1750);
+    return page(`${scene(430)}<div style="${a}"><div class="tb-dit" style="margin-bottom:12px;">Tu as ${kinNom(vrai)}${choix.includes(vrai)?'':', il faut bluffer'}</div>
+      <div class="kin-num">${choix.map(v=>`<button class="chip${v===sel?' on':''}" onclick="kinitoSel(${v})" aria-label="${kinNom(v)}">${v}</button>`).join('')}</div></div>`,
+      `<div style="${a}"><button class="btn primary" onclick="kinitoAnnoncer(${sel})">Annoncer ${kinNom(sel)}</button></div>`);
+  }
+  if(ph==='juge'){
+    const k=g.annonce===21;
+    return page(`${scene(420)}<div class="tb-dit">${nom} annonce</div>${gros(kinNom(g.annonce))}${actif?`<div class="sub center">${k?'Personne ne peut faire mieux. Bois 2, ou accuse et risque 4.':'Si tu y crois, tu relances et tu dois annoncer mieux.'}</div>`:''}`,
+      actif?`<div class="row"><button class="btn" onclick="kinitoCroire()">${k?'Je bois 2':'J’y crois'}</button><button class="btn coral" onclick="kinitoMenteur()">Menteur !</button></div>`:'');
+  }
+  const b=g.bilan, p=S.players[b.i]||GHOST, s=kinScore(g.d);
+  return page(`${scene(400)}<div style="${apres('kinb'+g.n,420)}">${gros(b.passe?'C’était '+(b.ment?'faux':'vrai'):b.ment?'Bluff !':'C’était vrai',b.ment?'#FF9A8B':'#7BE8C0')}
+    <div class="tb-dit" style="margin-top:14px;">${esc(p.name)} boit ${tbS(b.bois)}</div><div class="sub center" style="margin-top:6px;">${nom} annonçait ${kinNom(g.annonce)}, il y avait ${kinNom(s)}.</div></div>`,
+    actif?`<button class="btn primary" onclick="kinitoLancer()">Relancer les dés</button>`:'');
+};
+
+/* ============================ PARANOÏA ============================
+   g.lec lit une question que lui seul voit et désigne quelqu'un ; la pièce décide si la
+   table apprend la question (étoile) ou si elle reste secrète (lune) et que l'autre boit. */
+const PARANO=[
+ "Qui ici retournerait avec son ex dès ce soir si l'occasion se présentait ?",
+ "Qui ici serait capable de tout quitter demain sans prévenir personne ?",
+ "Pour qui de la table pourrais-tu avoir un vrai coup de cœur si vous vous rencontriez aujourd'hui ?",
+ "Qui ici cache le mieux que ça ne va pas en ce moment ?",
+ "À qui de la table confierais-tu un secret qui peut détruire ta vie ?",
+ "Qui ici sait quelque chose sur toi que tu regrettes d'avoir raconté ?",
+ "Qui ici a le plus changé depuis que tu le connais ?",
+ "Qui ici mentirait à la police pour te protéger ?",
+ "Qui ici te manquerait le plus si vous ne vous parliez plus ?",
+ "Qui ici pourrait mener une double vie sans que personne ne s'en rende compte ?",
+ "Avec qui de la table passerais-tu une nuit si personne ne devait jamais l'apprendre ?",
+ "Qui ici embrasse le mieux, d'après toi ?",
+ "Qui ici a déjà eu des sentiments pour quelqu'un de cette table ?",
+ "Qui ici a la vie amoureuse la plus compliquée ?",
+ "Qui ici pardonnerait une infidélité sans jamais l'avouer à ses potes ?",
+ "Qui ici tomberait amoureux d'une personne déjà en couple ?",
+ "Qui ici se marierait sur un coup de tête à Las Vegas ?",
+ "Qui ici dirait « je t'aime » en premier, et beaucoup trop tôt ?",
+ "Qui ici a sûrement un fantasme que personne n'oserait imaginer ?",
+ "Avec qui de la table ferais-tu semblant d'être en couple pendant une semaine ?",
+ "Qui ici te plairait si tu le croisais dans un bar sans le connaître ?",
+ "Qui ici pense encore à une histoire terminée depuis des années ?",
+ "Qui ici a déjà pensé à toi autrement que comme un ami ?",
+ "Qui ici finirait la soirée avec la personne la plus improbable de la fête ?",
+ "Qui ici ferait le meilleur parent, à ton avis ?",
+ "Qui ici aura la vie que tout le monde lui enviera dans dix ans ?",
+ "Qui ici deviendra riche sans jamais le dire à la table ?",
+ "Qui ici pourrait disparaître un an et revenir avec un nouveau prénom ?",
+ "Qui ici pourrait rejoindre une secte et finir par la diriger ?",
+ "Avec qui de la table braquerais-tu une banque ?",
+ "Qui ici craquerait en premier pendant un interrogatoire ?",
+ "Qui ici saurait faire disparaître un corps sans paniquer ?",
+ "Qui ici survivrait le plus longtemps à la fin du monde ?",
+ "Qui ici mangerait les autres en premier après un crash en montagne ?",
+ "Qui ici ferait un discours d'enterrement qui ferait rire tout le monde ?",
+ "Qui ici a une réponse toute prête à « Où étais-tu hier soir ? »",
+ "Qui ici garde un secret depuis le début de la soirée ?",
+ "À qui de la table prêterais-tu dix mille euros sans rien signer ?",
+ "Qui ici choisirait l'argent plutôt que l'amour, sans hésiter longtemps ?",
+ "Qui ici a déjà menti à toute la table en gardant son sérieux ?",
+ "Qui ici dit le plus souvent que tout va bien alors que c'est faux ?",
+ "Qui ici aurait besoin d'entendre « je suis fier de toi » ce soir ?",
+ "Chez qui de la table irais-tu à trois heures du matin si tout s'écroulait ?",
+ "Qui ici t'a déjà aidé sans savoir à quel point ça comptait ?",
+ "De qui de la table as-tu déjà envié la vie en secret ?",
+ "Avec qui de la table échangerais-tu ta vie pendant un mois ?",
+ "Qui ici te connaît mieux que ta propre famille ?",
+ "Qui ici serait ton premier choix pour élever ton enfant à ta place ?",
+ "À qui de la table n'as-tu jamais osé dire quelque chose d'important ?",
+ "Avec qui de la table aimerais-tu être beaucoup plus proche ?",
+ "Qui ici peut faire basculer une soirée calme en nuit blanche ?",
+ "Qui ici raconte les meilleures histoires en changeant la moitié des détails ?",
+ "Qui ici serait le plus difficile à remplacer dans le groupe ?",
+ "Qui ici ferait un excellent dictateur, juste et bien habillé ?",
+ "Qui ici pourrait séduire tes parents en moins de dix minutes ?",
+ "Avec qui de la table partirais-tu vivre à l'autre bout du monde ?",
+ "Qui ici aurait le procès le plus passionnant à suivre ?",
+ "Qui ici a déjà rêvé de quelqu'un de cette table sans le raconter ?",
+ "Qui ici ferait un pacte avec le diable, mais en négociant bien ?",
+ "Qui ici sera encore ton ami dans trente ans, quoi qu'il arrive ?"
+];
+function paranoPlaces(){
+  if((Room.active?Room.players:S.players).length>=3) return true;
+  setTimeout(()=>showModal({title:'Il manque du monde', msg:'Paranoïa se joue à partir de 3 joueurs, sinon il n’y a plus de mystère.', cta:'Choisir un autre jeu'}),60); return false;
+}
+function startParano(){
+  if(!paranoPlaces()){ go('hub'); return; }
+  if(S.turn>=S.players.length) S.turn=0;
+  S.game={phase:'setup', n:0, used:new Set(), q:null, lec:S.turn, vise:null, face:null}; S.paVu=null; go('parano');
+}
+function paPioche(){ const g=S.game; if(g.used.size>=PARANO.length) g.used.clear(); let i; do{ i=Math.random()*PARANO.length|0; }while(g.used.has(i)); g.used.add(i); g.q=i; g.n++; g.vise=null; g.face=null; g.lec=S.turn; g.phase='lit'; }
+function paranoSuite(){
+  const g=S.game; if(!g||(g.phase!=='setup'&&g.phase!=='res')) return;
+  if(g.phase==='res'){ S.turn=(g.lec+1)%S.players.length; }
+  paPioche(); haptic('tap'); render();
+}
+function paranoDesigne(i){
+  const g=S.game; if(!g||g.phase!=='lit'||i===S.turn||!S.players[i]) return;
+  g.vise=i; g.phase='piece'; S.turn=i; haptic('tap'); render();
+}
+function paranoPiece(){
+  const g=S.game; if(!g||g.phase!=='piece') return;
+  g.face=Math.random()<.5?1:0; g.phase='res'; if(g.face) drink(g.vise,2); haptic('ok'); render();
+}
+function paranoAuto(){
+  const g=S.game;
+  if(g.phase==='piece'){ paranoPiece(); return; }
+  if(g.phase==='res'){ paranoSuite(); return; }
+  S.turn=Math.max(0,presentApres(S.turn,-1)); if(g.phase==='lit') paPioche(); render();
+}
+function paranoVoir(){ S.paVu=S.game.n; haptic('tap'); render(); }
+SCREENS.parano = () => {
+  const g=S.game, ph=g.phase, actif=myTurn(), H=hJeu();
+  const page=(mid,act,ban)=>`<div class="pad fade">${gameHead('Paranoïa','<div style="width:44px;"></div>')}${ban===undefined?turnBanner():ban}<div class="gamebody">${mid}</div>${act||'<div style="height:60px;flex:none;"></div>'}</div>`;
+  const piece=reste=>{ const h=Math.round(Math.max(110,Math.min(280,H-reste)));
+    return s3d('coin',h+'px',`<div style="height:${h}px;display:flex;align-items:center;justify-content:center;flex:none;"><div style="width:${h-24}px;height:${h-24}px;border-radius:50%;background:#FFC23D;box-shadow:inset 0 0 0 7px #E9A21F,0 8px 0 #C27A10;display:flex;align-items:center;justify-content:center;"><svg viewBox="0 0 100 100" width="58%" fill="#B4660A">${ph==='res'&&g.face?'<path d="M62 14a38 38 0 1 0 24 58A42 42 0 0 1 62 14z"/>':'<path d="M50 6Q55 45 94 50Q55 55 50 94Q45 55 6 50Q45 45 50 6z"/>'}</svg></div></div>`); };
+  if(ph==='setup'){
+    const regle=(t,d)=>`<div><b style="font-family:var(--d);font-size:18px;color:#fff;">${t}</b><div class="sub" style="font-size:14.5px;">${d}</div></div>`;
+    return page(`${piece(500)}
+      ${regle('Une question pour toi seul','Tu la lis en silence, puis tu réponds par un prénom à voix haute.')}
+      ${regle('La pièce décide','Étoile : tout le monde découvre la question. Lune : elle reste secrète, et la personne nommée boit 2.')}
+      ${regle('La règle d’or','On ne raconte jamais une question restée secrète.')}`,
+      `<button class="btn primary" onclick="paranoSuite()">Tirer une question</button>`);
+  }
+  const lec=S.players[g.lec]||GHOST, vise=S.players[g.vise]||GHOST;
+  if(ph==='lit'){
+    if(!actif) return page(`${citedBanner(lec,esc(lec.name)+' lit sa question')}<div class="sub center">Un prénom va tomber. Peut-être le tien.</div>`);
+    if(!Room.active && S.paVu!==g.n) return page(`${citedBanner(lec,'Passe le téléphone à '+esc(lec.name))}<div class="sub center">La question est pour toi seul. Les autres ne regardent pas.</div>`,`<button class="btn primary" onclick="paranoVoir()">Voir ma question</button>`,'');
+    return page(`${carteQ('pa'+g.n,'26px 22px',`<div style="font-family:var(--f);font-weight:800;font-size:clamp(20px,3vh,26px);line-height:1.36;text-wrap:balance;color:#fff;">${nb(PARANO[g.q])}</div>`)}
+      <div class="sub center">Dis ton choix à voix haute, puis touche-le.</div>
+      <div class="pa-qui">${S.players.map((p,i)=>i===S.turn?'':`<button onclick="paranoDesigne(${i})">${avatar(p,56)}<b>${esc(p.name)}</b></button>`).join('')}</div>`,' ');
+  }
+  if(ph==='piece') return page(`${piece(420)}<div class="tb-dit">${esc(lec.name)} a répondu : ${esc(vise.name)}</div><div class="sub center">Étoile, on découvre la question.<br>Lune, elle reste secrète et ${esc(vise.name)} boit 2.</div>`,
+    actif?`<button class="btn amber" onclick="paranoPiece()">Lancer la pièce</button>`:'');
+  const a=apres('pa'+g.n,1350);
+  return page(`${piece(440)}<div style="${a}text-align:center;">${g.face?`<div class="tb-dit" style="font-size:26px;">Lune : ça reste secret</div><div class="sub center" style="margin-top:10px;font-size:15px;">${esc(vise.name)} boit 2 gorgées sans savoir pourquoi.</div>`
+    :`<div class="cap" style="color:#FFCF7A;">${esc(lec.name)} a répondu ${esc(vise.name)} à</div><div style="font-family:var(--f);font-weight:800;font-size:clamp(20px,3vh,25px);line-height:1.36;text-wrap:balance;color:#fff;margin-top:12px;">${nb(PARANO[g.q])}</div>`}</div>`,
+    actif?`<div style="${a}"><button class="btn primary" onclick="paranoSuite()">Question suivante</button></div>`:'');
+};
+
 /* ============================ ROUTAGE ============================ */
 function startGame(id){
-  ({bus:startBus, purple:startPurple, ftd:startFtd, palmier:startPalmier, pmu:startPmu, echelle:startEchelle, tape:startTape, tarot:startTarot, vob:startVob, jamais:startJamais, pref:startPref})[id]();
+  ({bus:startBus, purple:startPurple, ftd:startFtd, palmier:startPalmier, pmu:startPmu, echelle:startEchelle, tape:startTape, tarot:startTarot, kinito:startKinito, parano:startParano, vob:startVob, jamais:startJamais, pref:startPref})[id]();
 }
 function addPlayer(){ const n=(S.nameDraft||'').trim(); if(!n)return; haptic('tap'); S.players.push({name:n.slice(0,16), color:COLORS[S.players.length%COLORS.length], gorgees:0}); S.justAdded=S.players.length-1; S.nameDraft=''; saveSession(); render(); S.justAdded=null; const i=document.getElementById('nm'); if(i){ i.focus(); const f=i.closest('.su-sheet'); if(f) f.scrollTop=f.scrollHeight; } }
 function rmPlayer(i){ S.justAdded=null; S.players.splice(i,1); saveSession(); render(); }
@@ -2631,7 +2850,7 @@ function postRender(){
   // 3) « +N gorgées » flottant quand un score monte
   const snap={}; S.players.forEach(pl=>{ snap[pl.pid||pl.name]=pl.gorgees||0; });
   const old=window.__scoreSnap||null, memeEcran=window.__scoreEcran===S.screen;
-  if(old && memeEcran && enJeu && S.screen!=='tarot'){   // au Tarot, le bilan dit déjà qui boit quoi
+  if(old && memeEcran && enJeu && !['tarot','kinito','parano'].includes(S.screen)){   // ici, le bilan dit déjà qui boit quoi
     let spawns=0;
     S.players.forEach(pl=>{
       const k=pl.pid||pl.name, d=(pl.gorgees||0)-(old[k]!=null?old[k]:(pl.gorgees||0));
@@ -2758,7 +2977,7 @@ const NET_ACTIONS = ['busGuess','busNext','busSetMode','palmierTirer','palmierBa
   'purpleGuess','purpleNext','echelleTirer','echelleSetGuess','echelleToGuess','echelleReveal',
   'echelleNext','vobAns','vobSetCat','vobSetCount','jamaisAns','prefVote','prefNext','startGame',
   'chooseGame','pickControl','launchPending','skipTurn','pmuMise','pmuStartRace','busChoosePyr','busPyrFlip','busPyrEnd',
-  'tarotDonner','tarotAnnonce','tarotPoser','tarotExcuse','tarotRamasser','tarotFin','tarotRejouer','busMemoShow','busMemoNext','pyrClaim','pyrTarget','pyrVerdict'];
+  'tarotDonner','tarotAnnonce','tarotPoser','tarotExcuse','tarotRamasser','tarotFin','tarotRejouer','kinitoLancer','kinitoAnnoncer','kinitoCroire','kinitoMenteur','paranoSuite','paranoDesigne','paranoPiece','busMemoShow','busMemoNext','pyrClaim','pyrTarget','pyrVerdict'];
 const ORIG = {};
 // Actions que l'hôte garde en permanence, même quand ce n'est pas son tour
 const HOTE_LIBRE = ['startGame','chooseGame','pickControl','launchPending','skipTurn','palmSetRules','pyrClaim','pyrTarget','pyrVerdict'];
@@ -2965,9 +3184,10 @@ function netJoin(){
 const CONTROL_HINT = { vob:'host', jamais:'host', echelle:'host',
                        pref:'turn', bus:'turn', palmier:'turn', ftd:'turn', purple:'turn' };
 // Jeux sans choix de pilotage : le MJ mène la course, chacun garde ses actions perso
-const CONTROL_FORCE = { pmu:'host', tarot:'turn' };
+const CONTROL_FORCE = { pmu:'host', tarot:'turn', kinito:'turn', parano:'turn' };
 function chooseGame(id){
   if(id==='tarot' && (!Room.active || Room.isHost) && !tarotPlaces()) return;
+  if(id==='parano' && (!Room.active || Room.isHost) && !paranoPlaces()) return;
   if(!Room.active) return startGame(id);        // un seul téléphone : rien à demander
   if(!Room.isHost) return;                      // seul l'hôte lance
   if(CONTROL_FORCE[id]){ S.net.control = CONTROL_FORCE[id]; return startGame(id); }
@@ -3103,6 +3323,8 @@ function actorGone(){
 function skipTurn(){
   const g=S.game;
   S.reveal=null;
+  if(S.screen==='kinito' && g){ kinitoAuto(); return; }
+  if(S.screen==='parano' && g){ paranoAuto(); return; }
   if(S.screen==='tarot' && g){ tarotAuto(); return; }   // ses cartes jouent pour lui, la manche continue
   if(S.screen==='pref' && g) prefPick();
   if(S.screen==='ftd' && g) ftdCarte(g.deck, g.tombees);
@@ -3210,7 +3432,7 @@ if(!netResume()) render();
 
 /* La 3D (~150 Ko compressés) se charge après l'accueil, sans le ralentir. */
 addEventListener('d3ready', ()=>{ const ae=document.activeElement; if(!(ae && /^(INPUT|TEXTAREA)$/.test(ae.tagName)) && (S.screen==='home' || S.screen==='scores' || !NON_GAME_SCREENS.includes(S.screen))) render(); });
-{ const sc=document.createElement('script'); sc.src='scene3d.js?v=3ff36fcd'; sc.async=true; document.head.appendChild(sc); }
+{ const sc=document.createElement('script'); sc.src='scene3d.js?v=71b9c172'; sc.async=true; document.head.appendChild(sc); }
 
 </script>
 </body>
