@@ -15,7 +15,7 @@ const back = k => 1 + 2.4 * Math.pow(k - 1, 3) + 1.4 * Math.pow(k - 1, 2);
 const LOGO_W = 3.72;
 export class Home extends Base {
   constructor() {
-    super([4.55, 9.8], [0, 2.3, 0], [0, .07, 1], 32); this.bleed = 0; this.fade = [0, 0, 0, 0]; const S = this.s;
+    super([4.55, 9.8], [0, 2.3, 0], [0, .07, 1], 32); this.bleed = 0; this.doux = true; this.fade = [0, 0, 0, 0]; const S = this.s;
     this.key.position.set(-4, 9, 7); this.key.intensity = 2.1; const sc = this.key.shadow.camera; sc.top = 8; sc.bottom = -6; sc.left = -6; sc.right = 6; sc.far = 30;
     /* logo : contours de la police du jeu, graissés par le biseau puis extrudés sur un arc */
     this.logo = new T.Group(); this.logo.position.set(0, 5.12, .2); S.add(this.logo); this.let = [];

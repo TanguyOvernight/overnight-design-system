@@ -44,7 +44,7 @@ function draw(dt, t) {
   const BLEED = act.bleed, W = w + BLEED * 2, H = ht + BLEED * 2, k = W + 'x' + H + '@' + dpr;
   if (k !== size) { size = k; R.setPixelRatio(dpr); R.setSize(W, H);
     /* le débord fond en transparence : aucun halo ni ombre coupé net */
-    const f = act.fade, m = f[3] ? `linear-gradient(90deg,transparent,#000 ${f[1]}px,#000 calc(100% - ${f[1]}px),transparent)` : '', v = `linear-gradient(180deg,${f[0] ? 'transparent' : '#000'},#000 ${f[0]}px,#000 calc(100% - ${f[2]}px),${f[2] ? 'transparent' : '#000'})`;
+    const f = [act.fade[0] || (act.doux && r.top - h.top > 4 ? 44 : 0), ...act.fade.slice(1)], m = f[3] ? `linear-gradient(90deg,transparent,#000 ${f[1]}px,#000 calc(100% - ${f[1]}px),transparent)` : '', v = `linear-gradient(180deg,${f[0] ? 'transparent' : '#000'},#000 ${f[0]}px,#000 calc(100% - ${f[2]}px),${f[2] ? 'transparent' : '#000'})`;
     cv.style.webkitMaskImage = cv.style.maskImage = m ? m + ',' + v : v; cv.style.webkitMaskComposite = 'source-in'; cv.style.maskComposite = 'intersect'; cv.style.borderRadius = act.radius || '0'; }
   cv.style.zIndex = act.behind ? '0' : '3'; fitPx(w, ht);
   const x = r.left - h.left - BLEED, y = r.top - h.top - BLEED; cv.style.transform = `translate(${x}px,${y}px)`;
