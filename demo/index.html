@@ -85,7 +85,14 @@
   .tb-dit{font-family:var(--d);font-weight:800;font-size:21px;color:#fff;text-align:center;line-height:1.25;text-wrap:balance;}
   .tb-num{display:flex;justify-content:center;gap:10px;} #app .tb-num .chip{width:54px;height:58px;font-family:var(--d);font-weight:800;font-size:24px;color:#fff;} #app .tb-num .chip:disabled{background:rgba(255,255,255,.06);color:rgba(255,255,255,.3);box-shadow:none;cursor:default;}
   .kin-num{display:grid;grid-template-columns:repeat(7,1fr);gap:6px;} #app .kin-num .chip{min-width:0;height:44px;padding:0;font-family:var(--d);font-weight:800;font-size:18px;color:#fff;} #app .kin-num .chip.on{background:#FFD33F;color:#3A1D5C;}
-  .pa-qui{display:flex;flex-wrap:wrap;justify-content:center;gap:12px 8px;} #app .pa-qui button{width:76px;padding:0;background:none;border:none;box-shadow:none;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:6px;} .pa-qui b{font-family:var(--f);font-weight:800;font-size:13.5px;color:#fff;max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;}
+  .pa-qui{display:flex;flex-wrap:wrap;justify-content:center;gap:12px 8px;} #app .pa-qui button,.pa-qui>div{width:76px;padding:0;background:none;border:none;box-shadow:none;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:6px;} .pa-qui b{font-family:var(--f);font-weight:800;font-size:13.5px;color:#fff;max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;}
+  #app .pa-qui.dense{gap:8px 4px;} #app .pa-qui.dense button,.pa-qui.dense>div{width:60px;gap:4px;} .pa-qui.dense b{font-size:12px;}
+  .pa-qui .on>:first-child{box-shadow:0 0 0 4px #FFD33F;} #app .pa-qui .on b{color:#FFD33F;} .en-mise{position:absolute;right:-9px;bottom:-5px;min-width:30px;height:30px;padding:0 6px;border-radius:99px;background:#FFD33F;color:#3A1D5C;font-family:var(--d);font-weight:800;font-style:normal;font-size:18px;line-height:30px;text-align:center;} #app .pa-qui button.off{opacity:.5;}
+  .emo{line-height:1.1;text-align:center;font-family:"Apple Color Emoji","Segoe UI Emoji","Noto Color Emoji",sans-serif;flex:none;}
+  #app .en-th{display:flex;align-items:center;gap:16px;width:100%;min-height:84px;padding:14px 18px;border:none;border-radius:24px;text-align:left;background:linear-gradient(180deg,#FFFFFF,#F2EEFB);color:var(--ink);box-shadow:0 6px 0 #CDC5E8,0 14px 22px rgba(24,12,62,.26);font-family:var(--f);font-weight:800;font-size:19px;line-height:1.3;} button.en-th{cursor:pointer;transition:transform .1s;} button.en-th:active{transform:scale(.98);}
+  .en-pas{display:flex;align-items:center;justify-content:center;gap:22px;} .en-pas>div{min-width:104px;} #app .en-pas .iconbtn{width:56px;height:56px;font-size:28px;font-weight:800;color:#fff;}
+  .en-cad{position:relative;align-self:center;flex:none;display:flex;align-items:center;justify-content:center;} .en-cad svg{position:absolute;inset:0;transform:rotate(-90deg);} .en-cad circle{fill:none;stroke-width:9;stroke:rgba(255,255,255,.14);} .en-cad #enBar{stroke:#FFD33F;stroke-linecap:round;} .en-cad b{position:relative;font-family:var(--d);font-weight:800;line-height:1;color:#fff;} .en-cad.fin #enBar{stroke:#FF6B5E;} .en-cad.fin b{color:#FF9A8B;}
+  #app .en-un{height:clamp(72px,13vh,112px);font-size:24px;}
   .tb-bil{display:flex;align-items:center;gap:12px;padding:9px 4px;} .tb-bil div:nth-child(2){flex:1;min-width:0;} .tb-bil b{font-family:var(--f);font-weight:800;font-size:16px;color:#fff;display:block;} .tb-bil i{font-family:var(--b);font-style:normal;font-weight:600;font-size:13px;color:rgba(255,255,255,.82);} .tb-bil strong{font-family:var(--d);font-weight:800;font-size:17px;text-align:right;flex:none;}
   .pad{position:relative;z-index:1;padding:max(20px,var(--sat)) 20px calc(20px + var(--sab));flex:1;display:flex;flex-direction:column;min-height:0;}
   h1{font-family:var(--d);font-weight:800;letter-spacing:-.4px;line-height:1.05;}
@@ -991,8 +998,9 @@ const GAMES = [
  {id:'kinito', nom:'Kinito', desc:'Annonce tes dés, vrai ou bluff.', t:'K', col:'#1597A8'},
  {id:'vob', nom:'Action ou Vérité', desc:'Réponds, fais le gage, ou bois.', t:'A', col:'#FF6F6F'},
  {id:'jamais', nom:"Je n'ai jamais", desc:"Avoue si tu l'as déjà fait… ou bois.", t:'J', col:'#46C2B0'},
- {id:'parano', nom:'Paranoïa', desc:'Un prénom tombe. La question, peut-être jamais.', t:'P', col:'#3B2F8F'},
+ {id:'parano', nom:'Paranoïa', desc:'Réponds à une question par un prénom. Elle sera révélée, ou pas.', t:'P', col:'#3B2F8F'},
  {id:'echelle', nom:"C'est un 10 mais…", desc:'Fais deviner la note, de 1 à 10.', t:'10', img:'dix', col:'#4F86E0'},
+ {id:'encheres', nom:'Les Enchères', desc:'Promets plus que les autres, puis prouve-le.', t:'E', col:'#4FA83A'},
  {id:'pref', nom:'Tu préfères', desc:'Choisis ton camp entre deux options.', t:'T', col:'#F0A93C'},
 ];
 
@@ -1122,8 +1130,8 @@ SCREENS.hub = () => `<div class="pad fade">
   <div class="panel" style="padding:10px;flex:1;overflow:auto;min-height:0;">
     <div class="cap" style="color:var(--purple);padding:8px 8px 4px;">Cartes et dés</div>
     ${GAMES.filter(g=>['bus','palmier','ftd','pmu','purple','tarot','kinito','echelle'].includes(g.id)).map((g,i)=>gameRow(g,i)).join('')}
-    <div class="cap" style="color:var(--purple);padding:16px 8px 4px;">Jeux de questions</div>
-    ${GAMES.filter(g=>['vob','parano','jamais','pref'].includes(g.id)).map((g,i)=>gameRow(g,i)).join('')}
+    <div class="cap" style="color:var(--purple);padding:16px 8px 4px;">Questions et défis</div>
+    ${GAMES.filter(g=>['vob','encheres','parano','jamais','pref'].includes(g.id)).map((g,i)=>gameRow(g,i)).join('')}
   </div>
   <div class="navdock" style="margin-top:16px;grid-template-columns:1fr 1fr;">
     <button class="navitem active" onclick="go('home')"><span class="navicon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V20a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V9.5"/><path d="M9.5 21v-6h5v6"/></svg></span>Accueil</button>
@@ -1205,6 +1213,7 @@ function quoiFaire(moi){
   if(sc==='tarot'){ const t={annonce:['annonce tes plis','annonce ses plis'],jeu:['pose une carte','pose une carte'],excuse:['combien vaut ton Excuse ?','choisit la valeur de l’Excuse'],pli:['tu ramasses le pli','ramasse le pli'],bilan:['à toi de distribuer les cartes','distribue les cartes']}[g.phase]; return t?t[moi?0:1]:''; }
   if(sc==='kinito'){ const t={setup:['à toi de lancer','lance les dés'],regarde:['annonce ton score','regarde ses dés'],juge:['tu y crois ?','décide s’il y a bluff'],bilan:['à toi de relancer','relance les dés']}[g.phase]; return t?t[moi?0:1]:''; }
   if(sc==='parano'){ const t={setup:['à toi de tirer','tire une question'],lit:['choisis quelqu’un','lit sa question'],piece:['lance la pièce','lance la pièce'],res:['passe à la suite','passe à la suite']}[g.phase]; return t?t[moi?0:1]:''; }
+  if(sc==='encheres'){ const t={setup:['à toi de commencer','commence'],theme:['choisis un thème','choisit un thème'],pret:['lance le chrono','lance le chrono'],chrono:['compte les réponses','compte les réponses'],bilan:['à toi de choisir','choisit le prochain thème'],rien:['à toi de choisir','choisit le prochain thème']}[g.phase]; return t?t[moi?0:1]:''; }
   if(mj) return Room.isHost ? 'tu pilotes' : (moi?'réponds à voix haute':'');
   return moi?'à toi de jouer':'';
 }
@@ -2486,7 +2495,7 @@ SCREENS.kinito = () => {
   const g=S.game, ph=g.phase, actif=myTurn(), H=hJeu();
   const scene=reste=>{ const h=Math.round(Math.max(104,Math.min(300,H-reste)));
     return s3d('dice',h+'px',`<div style="height:${h}px;display:flex;align-items:center;justify-content:center;gap:16px;flex:none;">${kinVu()?g.d.map(v=>deHTML(v,Math.min(84,h-20))).join(''):`<div style="transform:rotate(180deg);">${cssCup(Math.min(96,Math.round(h/1.5)),'linear-gradient(180deg,#4A2EA0,#7C5CF0)',0)}</div>`}</div>`); };
-  const page=(mid,act,ban)=>`<div class="pad fade">${gameHead('Kinito',ph==='setup'?'<div style="width:44px;"></div>':`<div class="pill">${g.annonce&&ph!=='bilan'?'À battre : '+(g.annonce===21?'21':kinNom(g.annonce).replace('Double ','D')):S.players.length+' joueurs'}</div>`)}${ban===undefined?turnBanner():ban}<div class="gamebody">${mid}</div>${act||'<div style="height:60px;flex:none;"></div>'}</div>`;
+  const page=(mid,act,ban)=>`<div class="pad${fondu('ki'+g.n+ph)}">${gameHead('Kinito',ph==='setup'?'<div style="width:44px;"></div>':`<div class="pill">${g.annonce&&ph!=='bilan'?'À battre : '+(g.annonce===21?'21':kinNom(g.annonce).replace('Double ','D')):S.players.length+' joueurs'}</div>`)}${ban===undefined?turnBanner():ban}<div class="gamebody">${mid}</div>${act||'<div style="height:60px;flex:none;"></div>'}</div>`;
   if(ph==='setup'){
     const regle=(t,d)=>`<div><b style="font-family:var(--d);font-size:18px;color:#fff;">${t}</b><div class="sub" style="font-size:14.5px;">${d}</div></div>`;
     return page(`${scene(520)}
@@ -2618,20 +2627,20 @@ SCREENS.parano = () => {
   if(ph==='setup'){
     const regle=(t,d)=>`<div><b style="font-family:var(--d);font-size:18px;color:#fff;">${t}</b><div class="sub" style="font-size:14.5px;">${d}</div></div>`;
     return page(`${piece(500)}
-      ${regle('Une question pour toi seul','Tu la lis en silence, puis tu réponds par un prénom à voix haute.')}
-      ${regle('La pièce décide','Étoile : tout le monde découvre la question. Lune : elle reste secrète, et la personne nommée boit 2.')}
+      ${regle('Une question, un prénom','Un joueur lit une question en secret et y répond à voix haute par le prénom de quelqu’un ici.')}
+      ${regle('Révélée ou pas ?','La personne nommée lance la pièce. Étoile : la question est révélée à tous. Lune : elle reste secrète, et la personne boit 2.')}
       ${regle('La règle d’or','On ne raconte jamais une question restée secrète.')}`,
       `<button class="btn primary" onclick="paranoSuite()">Tirer une question</button>`);
   }
   const lec=S.players[g.lec]||GHOST, vise=S.players[g.vise]||GHOST;
   if(ph==='lit'){
-    if(!actif) return page(`${citedBanner(lec,esc(lec.name)+' lit sa question')}<div class="sub center">Un prénom va tomber. Peut-être le tien.</div>`);
+    if(!actif) return page(`${citedBanner(lec,esc(lec.name)+' lit une question secrète')}<div class="sub center">La réponse sera le prénom de quelqu’un ici. Peut-être le tien.</div>`);
     if(!Room.active && S.paVu!==g.n) return page(`${citedBanner(lec,'Passe le téléphone à '+esc(lec.name))}<div class="sub center">La question est pour toi seul. Les autres ne regardent pas.</div>`,`<button class="btn primary" onclick="paranoVoir()">Voir ma question</button>`,'');
     return page(`${carteQ('pa'+g.n,'26px 22px',`<div style="font-family:var(--f);font-weight:800;font-size:clamp(20px,3vh,26px);line-height:1.36;text-wrap:balance;color:#fff;">${nb(PARANO[g.q])}</div>`)}
-      <div class="sub center">Dis ton choix à voix haute, puis touche-le.</div>
-      <div class="pa-qui">${S.players.map((p,i)=>i===S.turn?'':`<button onclick="paranoDesigne(${i})">${avatar(p,56)}<b>${esc(p.name)}</b></button>`).join('')}</div>`,' ');
+      <div class="sub center">Réponds par un prénom à voix haute, puis touche-le.</div>
+      <div class="pa-qui${S.players.length>9?' dense':''}">${S.players.map((p,i)=>i===S.turn?'':`<button onclick="paranoDesigne(${i})">${avatar(p,S.players.length>9?44:56)}<b>${esc(p.name)}</b></button>`).join('')}</div>`,' ');
   }
-  if(ph==='piece') return page(`${piece(420)}<div class="tb-dit">${esc(lec.name)} a répondu : ${esc(vise.name)}</div><div class="sub center">Étoile, on découvre la question.<br>Lune, elle reste secrète et ${esc(vise.name)} boit 2.</div>`,
+  if(ph==='piece') return page(`${piece(420)}<div class="tb-dit">${esc(lec.name)} a répondu : ${esc(vise.name)}</div><div class="sub center">Mais à quelle question ?<br>Étoile, elle est révélée. Lune, elle reste secrète et ${esc(vise.name)} boit 2.</div>`,
     actif?`<button class="btn amber" onclick="paranoPiece()">Lancer la pièce</button>`:'');
   const a=apres('pa'+g.n,1350);
   return page(`${piece(440)}<div style="${a}text-align:center;">${g.face?`<div class="tb-dit" style="font-size:26px;">Lune : ça reste secret</div><div class="sub center" style="margin-top:10px;font-size:15px;">${esc(vise.name)} boit 2 gorgées sans savoir pourquoi.</div>`
@@ -2639,9 +2648,175 @@ SCREENS.parano = () => {
     actif?`<div style="${a}"><button class="btn primary" onclick="paranoSuite()">Question suivante</button></div>`:'');
 };
 
+/* ============================ LES ENCHÈRES ============================
+   S.turn choisit un thème parmi trois. En ligne, tout le monde mise en même temps contre la montre,
+   et une mise tardive rajoute du temps ; sur un seul téléphone, on enchérit à voix haute.
+   g.par = le plus offrant, g.mises[i] = dernière mise de chacun, S.turn = celui qui compte les réponses. */
+const ENCH=[
+ ['🍺','Des marques de bière'],['🍸','Des cocktails'],['🥃','Des alcools forts'],['🍷','Des vins ou des régions viticoles'],['🧀','Des fromages'],
+ ['🍕','Des ingrédients de pizza'],['🍝','Des sortes de pâtes'],['🍫','Des marques de chocolat ou de bonbons'],['🍟','Des chaînes de fast-food'],['🥐','Des choses qu’on achète en boulangerie'],
+ ['🍓','Des fruits'],['🥦','Des légumes'],['🍦','Des parfums de glace'],['🌶️','Des sauces'],['🥞','Des spécialités de région française'],
+ ['🧃','Des boissons sans alcool'],['🌮','Des plats étrangers'],['🥣','Des marques de céréales ou de gâteaux'],['🍳','Des façons de cuisiner un œuf'],['🧂','Des épices et des herbes'],
+ ['🌍','Des pays d’Afrique'],['🗽','Des villes américaines'],['🏯','Des pays d’Asie'],['🏰','Des capitales d’Europe'],['🚇','Des stations de métro'],
+ ['🏖️','Des îles'],['🏔️','Des montagnes ou des stations de ski'],['🌊','Des fleuves et des rivières'],['🇫🇷','Des villes françaises de plus de 100 000 habitants'],['💃','Des pays où l’on parle espagnol'],
+ ['🎬','Des films avec un acteur français'],['🦸','Des super-héros'],['🐭','Des films d’animation'],['📺','Des séries que tu as vues en entier'],['🔪','Des films d’horreur'],
+ ['⚡','Des personnages de Harry Potter'],['🐉','Des personnages de Game of Thrones'],['🕵️','Des enquêteurs de fiction'],['👑','Des princesses ou princes de fiction'],['🦹','Des méchants de cinéma'],
+ ['🎤','Des rappeurs français'],['🎸','Des groupes de rock'],['🎶','Des chansons avec un prénom dans le titre'],['💔','Des chansons de rupture'],['🎹','Des instruments de musique'],
+ ['🪩','Des tubes que tout le monde hurle en soirée'],['🎧','Des chanteuses françaises'],['🎅','Des chansons de Noël'],['📻','Des artistes des années 80'],['🕺','Des styles de danse'],
+ ['⚽','Des clubs de foot européens'],['🎾','Des joueurs et joueuses de tennis'],['🏅','Des sports olympiques'],['🏎️','Des marques de voitures'],['🥊','Des sports de combat'],
+ ['🏆','Des champions français, tous sports confondus'],['🎮','Des jeux vidéo'],['👾','Des Pokémon'],['🎲','Des jeux de société'],['🃏','Des jeux de cartes'],
+ ['👟','Des marques de vêtements'],['👜','Des marques de luxe'],['💄','Des choses qu’on trouve dans une trousse de maquillage'],['🛋️','Des objets qu’on trouve dans un salon'],['🧰','Des outils'],
+ ['🐶','Des races de chien'],['🦁','Des animaux de la savane'],['🐟','Des animaux marins'],['🐦','Des oiseaux'],['🌸','Des fleurs'],
+ ['🧠','Des parties du corps, sans jamais montrer'],['🩺','Des spécialités de médecin'],['🗳️','Des ministres, actuels ou anciens'],['🏛️','Des présidents français'],['📚','Des romans et leur auteur'],
+ ['🎨','Des peintres'],['⚗️','Des éléments du tableau périodique'],['🧜','Des dieux et créatures de la mythologie'],['🇬🇧','Des verbes irréguliers anglais'],['💼','Des métiers qui finissent en « eur »'],
+ ['🔤','Des mots de plus de dix lettres'],['🌀','Des mots qui riment avec « bouteille »'],['🤬','Des insultes que ta grand-mère pourrait dire'],['👶','Des prénoms qui commencent par M'],['🚪','Des excuses pour quitter une soirée'],
+ ['😏','Des techniques de drague'],['🔥','Des positions sexuelles'],['🍆','Des façons de parler du sexe masculin'],['🍑','Des façons de parler des fesses'],['🛏️','Des endroits où faire l’amour, sauf un lit'],
+ ['💋','Des qualités qui te font craquer chez quelqu’un'],['🚩','Des signaux d’alerte à un premier rendez-vous'],['💍','Des couples célèbres'],['🤥','Des mensonges que tout le monde raconte'],['😱','Des peurs et des phobies'],
+ ['🥹','Des choses que tu admires chez les gens de cette table'],['🙈','Des moments gênants que tu as vécus'],['🤮','Des signes que quelqu’un a trop bu'],['💪','Des pompes'],['🦵','Des squats'],
+ ['🍻','Des bars ou des boîtes de ta ville'],['🥂','Des raisons de trinquer'],['🍾','Des marques de champagne ou de whisky'],['🧉','Des ingrédients qu’on trouve derrière un bar'],['🍔','Des choses qu’on met dans un burger'],
+ ['🥗','Des ingrédients de salade'],['🍣','Des plats japonais'],['🥖','Des sandwichs ou des garnitures de sandwich'],['🍰','Des desserts'],['🍬','Des bonbons de ton enfance'],
+ ['🥩','Des morceaux de viande'],['🌭','Des choses qu’on mange à trois heures du matin'],['🥜','Des choses à grignoter à l’apéro'],['☕','Des façons de commander un café'],['🍯','Des choses qu’on tartine'],
+ ['🍽️','Des chefs ou des émissions de cuisine'],['🥫','Des plats d’étudiant fauché'],['🍋','Des aliments jaunes'],['🟢','Des choses vertes qui ne se mangent pas'],['🔴','Des drapeaux qui contiennent du rouge'],
+ ['🗺️','Des pays qui commencent par une voyelle'],['🐨','Des animaux qu’on trouve en Australie'],['🗼','Des monuments de Paris'],['🏝️','Des destinations de vacances au soleil'],['✈️','Des compagnies aériennes'],
+ ['🚂','Des gares françaises'],['🚲','Des moyens de transport'],['🧳','Des choses qu’on oublie toujours dans sa valise'],['🏕️','Des choses à emporter en camping'],['🏜️','Des choses à prendre sur une île déserte'],
+ ['💶','Des monnaies du monde'],['🗣️','Des langues étrangères'],['👋','Des façons de dire bonjour dans d’autres langues'],['🎥','Des réalisateurs et réalisatrices'],['🍿','Des films que tout le monde a vus sauf toi'],
+ ['🚢','Des films qui font pleurer'],['🤣','Des comédies françaises'],['😂','Des humoristes'],['🧙','Des personnages du Seigneur des anneaux'],['🚀','Des films ou séries dans l’espace'],
+ ['🧛','Des monstres célèbres'],['🧟','Des façons de survivre à une invasion de zombies'],['🦖','Des dinosaures'],['🤖','Des robots célèbres'],['🐱','Des animaux célèbres de fiction'],
+ ['🎭','Des acteurs et actrices français'],['🌟','Des acteurs et actrices américains'],['📖','Des personnages de bande dessinée'],['🎩','Des magiciens ou des tours de magie'],['🏠','Des émissions de télé-réalité'],
+ ['🎙️','Des animateurs et animatrices télé'],['📰','Des journaux et des magazines'],['🎷','Des chansons qui parlent d’alcool'],['🎼','Des génériques de dessin animé à chanter'],['👯','Des duos ou des groupes de musique'],
+ ['🥁','Des rappeurs américains'],['🎇','Des festivals'],['🎵','Des chansons avec une couleur dans le titre'],['🏀','Des joueurs de basket'],['⛹️','Des sports qui se jouent avec un ballon'],
+ ['🥅','Des joueurs de l’équipe de France de foot'],['🏉','Des nations qui jouent au rugby'],['🏋️','Des exercices de musculation'],['🧘','Des façons de se détendre'],['🎯','Des jeux de bar'],
+ ['🍄','Des personnages de Mario'],['🧩','Des jeux de cour de récréation'],['🧸','Des jouets de ton enfance'],['🎒','Des choses qu’on trouve dans un cartable'],['🏫','Des matières scolaires'],
+ ['✏️','Des excuses pour un devoir non rendu'],['🕶️','Des accessoires de mode'],['👗','Des vêtements'],['💇','Des coupes de cheveux'],['💅','Des choses qu’on fait avant un rendez-vous'],
+ ['🧴','Des produits de salle de bain'],['🛒','Des supermarchés et des grandes enseignes'],['🧹','Des tâches ménagères'],['🔌','Des appareils électroménagers'],['🌳','Des arbres'],
+ ['🐞','Des insectes'],['🐍','Des animaux qui te feraient fuir'],['🌧️','Des mots pour parler du mauvais temps'],['🪐','Des planètes et des objets du ciel'],['♈','Des signes du zodiaque et leur défaut'],
+ ['🔬','Des scientifiques célèbres'],['⚔️','Des guerres ou des batailles'],['🤴','Des rois et des reines'],['🧑‍⚖️','Des choses interdites par la loi'],['🕳️','Des endroits où cacher un corps'],
+ ['💸','Des façons de perdre beaucoup d’argent'],['🎰','Des choses à faire si tu gagnais au loto'],['🤡','Des phrases qu’on dit quand on a trop bu'],['🥴','Des remèdes contre la gueule de bois'],['💏','Des endroits pour un premier baiser'],
+ ['🫦','Des surnoms qu’on donne au lit'],['🧷','Des moyens de contraception'],['👀','Des phrases à ne jamais dire au lit'],['💌','Des raisons de recontacter son ex'],['🫂','Des souvenirs avec quelqu’un de cette table']
+];
+const ENCH_SEC=60, ENCH_BOIT=3, ENCH_VOTE=20, ENCH_PLUS=10;
+function startEncheres(){
+  if(S.turn>=S.players.length) S.turn=0;
+  S.game={phase:'setup', n:0, used:new Set(), trois:[], theme:null, chef:S.turn, mise:0, mises:[], par:null, vs:0, vn:0, c:0, ok:null}; S.enMise=null; S.enC=null; go('encheres');
+}
+function enchTirer(){
+  const g=S.game; if(!g||!['setup','bilan','rien'].includes(g.phase)) return;
+  if(ENCH.length-g.used.size<3) g.used.clear();
+  g.trois=shuffle(ENCH.map((_,i)=>i).filter(i=>!g.used.has(i))).slice(0,3); g.trois.forEach(i=>g.used.add(i));
+  Object.assign(g,{phase:'theme', theme:null, chef:S.turn, mise:0, mises:[], par:null, c:0, ok:null}); g.n++; haptic('tap'); render();
+}
+function enchTheme(i){ const g=S.game; if(!g||g.phase!=='theme'||!g.trois.includes(i)) return; g.theme=i; g.phase='mise'; g.vs=ENCH_VOTE; g.vn=0; haptic('tap'); render(); }
+const enLibre=()=>S.screen==='encheres'&&!!S.game&&S.game.phase==='mise';   // tout le monde peut agir
+function enchMiser(k,i){
+  const g=S.game; if(!g||g.phase!=='mise'||i===g.par||!S.players[i]||!(k>g.mise&&k<=99)) return;
+  g.mise=k; g.par=i; g.mises[i]=k;
+  const r=enTic.k===enTour()?enReste():g.vs; if(r<ENCH_PLUS){ g.vs=Math.max(0,r)+ENCH_PLUS; g.vn++; }   // le temps de surenchérir
+  haptic('tap'); render();
+}
+// Fin du vote : décidée par l'hôte seul, pour que tout le monde s'arrête au même moment
+function enVoteFin(){
+  const g=S.game;
+  if(g.par==null){ g.phase='rien'; S.turn=(g.chef+1)%S.players.length; }
+  else { const j=presentApres(g.par,g.par); g.phase='pret'; g.c=0; S.turn=j>=0?j:(g.par+1)%S.players.length; }
+  haptic('ok'); render(); Room.pushState();
+}
+// Un seul téléphone : on enchérit à voix haute, puis on note qui a promis le plus et combien
+function enchQui(i){ S.enQui={n:S.game.n,i}; haptic('tap'); render(); }
+function enchOral(){
+  const g=S.game; if(Room.active||!g||g.phase!=='mise'||!S.enQui||S.enQui.n!==g.n||!S.players[S.enQui.i]) return;
+  const v=enMiseVal(); g.par=S.enQui.i; g.mise=v; g.c=0; g.phase='chrono'; haptic('ok'); render();
+}
+function enchChrono(){ const g=S.game; if(!g||g.phase!=='pret') return; g.c=0; g.phase='chrono'; haptic('tap'); render(); }
+function enchCompter(k){ const g=S.game; if(!g||g.phase!=='chrono'||!(k>=0&&k<=g.mise)) return; g.c=k; if(k===g.mise) enFin(true); render(); }
+function enchStop(){ const g=S.game; if(!g||g.phase!=='chrono') return; enFin(false); render(); }
+function enFin(ok){ const g=S.game; g.ok=ok; g.phase='bilan'; if(!ok) drink(g.par,ENCH_BOIT); S.turn=(g.chef+1)%S.players.length; haptic(ok?'win':'ok'); }
+function enchAuto(){
+  const g=S.game, j=presentApres(S.turn,['pret','chrono'].includes(g.phase)&&g.par!=null?g.par:-1);
+  if(j>=0){ S.turn=j; if(g.phase==='chrono') g.phase='pret'; } else { g.phase='setup'; S.turn=Math.max(0,presentApres(S.turn,-1)); }
+  render();
+}
+/* Réglages du seul téléphone qui joue : la mise en préparation, et le compte (affiché sans attendre le réseau) */
+function enMiseVal(){ const g=S.game, d=g.mise?g.mise+1:Room.active?3:5; return S.enMise&&S.enMise.n===g.n?Math.max(g.mise+1,S.enMise.v):d; }
+// Garder le doigt appuyé fait défiler le nombre
+function enchTient(d){ enchLache(); enchTient.t=setTimeout(()=>{ enchTient.i=setInterval(()=>S.screen==='encheres'&&S.game.phase==='mise'?enchPlus(d):enchLache(),110); },420); }
+function enchLache(){ clearTimeout(enchTient.t); clearInterval(enchTient.i); }
+['pointerup','pointercancel','blur'].forEach(n=>addEventListener(n,enchLache));
+function enchPlus(d){ S.enMise={n:S.game.n, v:Math.max(S.game.mise+1,Math.min(99,enMiseVal()+d))}; haptic('tap'); render(); }
+function enCompte(){ const g=S.game; return g.phase==='chrono'&&myTurn()&&S.enC&&S.enC.n===enTour()?S.enC.v:g.c; }
+function enchTap(d){ const v=Math.max(0,enCompte()+d); S.enC={n:enTour(),v}; haptic('tap'); enchCompter(v); if(S.game.phase==='chrono') render(); }
+/* Chronos (vote et défi) : chaque téléphone affiche le sien. L'hôte clôt le vote, celui qui compte clôt le défi. */
+const enTour=()=>{ const g=S.game; return g.phase==='mise'?'v'+g.n+'-'+g.vn:g.n+'-'+S.turn; };
+const enDuree=()=>S.game.phase==='mise'?S.game.vs:ENCH_SEC;
+function enReste(){ return Math.max(0,enTic.d-(Date.now()-enTic.t)/1000); }
+const enPart=r=>100-100*Math.min(1,r/(S.game.phase==='mise'?ENCH_VOTE:ENCH_SEC));
+function enTic(){
+  const on=S.screen==='encheres'&&S.game&&['mise','chrono'].includes(S.game.phase);
+  if(!on){ clearInterval(enTic.i); enTic.i=null; enTic.k=null; return; }
+  if(enTic.k!==enTour()){ enTic.k=enTour(); enTic.t=Date.now(); enTic.d=enDuree(); enTic.s=null; if(S.game.phase==='chrono') S.enC=null; }
+  if(!enTic.i) enTic.i=setInterval(enTic,100);
+  const r=enReste(), s=document.getElementById('enSec'), b=document.getElementById('enBar'), c=document.getElementById('enCad');
+  if(s) s.textContent=Math.ceil(r); if(b) b.style.strokeDashoffset=enPart(r); if(c) c.classList.toggle('fin',r<=5);
+  if(r<=5 && r>0 && enTic.s!==Math.ceil(r)){ enTic.s=Math.ceil(r); haptic('tap'); }   // les 5 dernières secondes se sentent
+  if(r>0 || enTic.f===enTic.k) return;
+  if(S.game.phase==='mise'){ if(Room.active&&Room.isHost){ enTic.f=enTic.k; enVoteFin(); } }
+  else if(myTurn()){ enTic.f=enTic.k; enchStop(); }
+}
+/* L'écran n'apparaît en fondu qu'une fois par étape : toucher « + » ne doit pas le faire clignoter */
+function fondu(cle){ if(fondu.c===cle) return ''; fondu.c=cle; return ' fade'; }
+SCREENS.encheres = () => {
+  const g=S.game, ph=g.phase, actif=myTurn(), H=hJeu(), petit=H<640;
+  const seul=!Room.active;
+  const page=(mid,act,ban)=>`<div class="pad${fondu('en'+g.n+ph)}">${gameHead('Les Enchères','<div style="width:44px;"></div>')}${ban===undefined?turnBanner():ban}<div class="gamebody">${mid}</div>${act||'<div style="height:60px;flex:none;"></div>'}</div>`;
+  const emo=(e,t)=>`<div class="emo" aria-hidden="true" style="font-size:${t}px;">${e}</div>`;
+  if(ph==='setup'){
+    const regle=(t,d)=>`<div><b style="font-family:var(--d);font-size:18px;color:#fff;">${t}</b><div class="sub" style="font-size:14.5px;">${d}</div></div>`;
+    return page(`<div style="display:flex;justify-content:center;gap:18px;margin-bottom:${petit?4:18}px;">${['🍺','🎤','🔥'].map(e=>emo(e,petit?44:64)).join('')}</div>
+      ${regle('Choisis un thème','Trois thèmes sortent, tu en gardes un pour toute la table.')}
+      ${seul?regle('Enchérit qui veut, à voix haute','Puis touche le profil de celui qui promet le plus, et mets son nombre.')
+        :regle('Mise qui veut',`Pendant ${ENCH_VOTE} secondes, chacun peut monter quand il veut, ou passer. Une mise de dernière minute rajoute ${ENCH_PLUS} secondes.`)}
+      ${regle('Prouve-le',`Le plus offrant a une minute. S’il y arrive, il distribue ${ENCH_BOIT} gorgées. Sinon, il les boit.`)}`,
+      actif?`<button class="btn primary" onclick="enchTirer()">Voir les thèmes</button>`:'');
+  }
+  if(ph==='theme') return page(`<div class="tb-dit" style="margin-bottom:${petit?4:12}px;">${actif?'Choisis ton thème':esc(cur().name)+' choisit un thème'}</div>
+    ${g.trois.map(i=>{ const h=`${emo(ENCH[i][0],petit?38:46)}<span>${nb(ENCH[i][1])}</span>`; return actif?`<button class="en-th" onclick="enchTheme(${i})">${h}</button>`:`<div class="en-th">${h}</div>`; }).join('')}`,' ');
+  const [e,t]=ENCH[g.theme], par=S.players[g.par]||GHOST;
+  const cadran=(d,f)=>{ const r=enTic.k===enTour()?enReste():enDuree(); return `<div id="enCad" class="en-cad${r<=5?' fin':''}" role="timer" style="width:${d}px;height:${d}px;"><svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="44"/><circle id="enBar" cx="50" cy="50" r="44" pathLength="100" stroke-dasharray="100 100" style="stroke-dashoffset:${enPart(r)};"/></svg><b id="enSec" style="font-size:${f}px;">${Math.ceil(r)}</b></div>`; };
+  const tete=k=>`${emo(e,petit?k*.68:k)}<div class="tb-dit" style="font-size:23px;">${nb(t)}</div>`;
+  const gros=(x,c)=>`<div style="font-family:var(--d);font-weight:800;font-size:clamp(44px,9vh,76px);line-height:1;text-align:center;color:${c||'#FFD33F'};">${x}</div>`;
+  if(ph==='mise'){
+    const v=enMiseVal(), bt=d=>`onclick="enchPlus(${d})" onpointerdown="enchTient(${d})" oncontextmenu="return false"`;
+    const pas=`<div class="en-pas"><button class="iconbtn" ${bt(-1)} aria-label="Un de moins" ${v<=g.mise+1?'disabled style="opacity:.35;"':''}>−</button>${gros(v,'#fff')}<button class="iconbtn" ${bt(1)} aria-label="Un de plus">+</button></div>`;
+    const dense=S.players.length>8, serre=petit||dense, titre=`<div class="tb-dit" style="font-size:${serre?19:22}px;">${e} ${nb(t)}</div>`;
+    const haut=serre?`<div style="display:flex;align-items:center;justify-content:center;gap:16px;">${cadran(74,31)}<div style="flex:0 1 auto;">${titre}</div></div>`:`${titre}${cadran(124,54)}`;
+    const q=seul?(S.enQui&&S.enQui.n===g.n&&S.players[S.enQui.i]?S.enQui.i:-1):g.par==null?-1:g.par, ta=dense?44:petit?48:58;
+    const tete2=(p,i)=>`<span style="position:relative;border-radius:50%;">${avatar(p,ta)}${g.mises[i]?`<em class="en-mise">${g.mises[i]}</em>`:''}</span><b>${!seul&&p.pid===Room.me.pid?'Toi':esc(p.name)}</b>`;
+    const gens=`<div class="pa-qui${dense?' dense':''}">${S.players.map((p,i)=>seul?`<button onclick="enchQui(${i})" class="${i===q?'on':q>=0?'off':''}" aria-pressed="${i===q}">${tete2(p,i)}</button>`:`<div class="${i===q?'on':''}">${tete2(p,i)}</div>`).join('')}</div>`;
+    if(seul) return page(`${haut}<div class="sub center" style="font-size:15px;">Enchérissez à voix haute. Qui promet le plus ?</div>${gens}${pas}`,
+      `<button class="btn primary" ${q<0?'disabled style="opacity:.45;"':'onclick="enchOral()"'}>${q<0?'Choisis le plus offrant':'Prouve-le !'}</button>`,'');
+    const moi=S.players.findIndex(p=>p.pid===Room.me.pid), mene=moi===g.par;
+    return page(`${haut}${gens}${mene?`<div class="sub center" style="font-size:15px;min-height:56px;display:flex;align-items:center;justify-content:center;">Tu mènes. Les autres peuvent encore monter.</div>`:pas}`,
+      `<button class="btn primary" ${mene?'disabled style="opacity:.45;"':`onclick="enchMiser(${v},${moi})"`}>${mene?'Tu en promets '+g.mise:'J’en fais '+v}</button>`,
+      g.par==null?tourPastille(S.players[g.chef]||GHOST,'Les enchères sont ouvertes',false,'mise qui veut'):tourPastille(par,mene?'Tu mènes':esc(par.name)+' mène',mene,'avec '+g.mise));
+  }
+  if(ph==='rien') return page(`${tete(72)}${gros('Personne n’ose','#FF9A8B').replace('clamp(44px,9vh,76px)','clamp(34px,6vh,46px)')}<div class="tb-dit">On change de thème, personne ne boit.</div>`,
+    actif?`<button class="btn primary" onclick="enchTirer()">Voir trois thèmes</button>`:'');
+  if(ph==='pret') return page(`${tete(84)}${gros(g.mise)}<div class="sub center" style="font-size:16px;">${esc(par.name)} a une minute.<br>${esc(cur().name)} compte les bonnes réponses.</div>`,
+    actif?`<button class="btn primary" onclick="enchChrono()">Lancer le chrono</button>`:'');
+  if(ph==='chrono'){
+    return page(`<div class="tb-dit" style="font-size:21px;">${e} ${nb(t)}</div>
+      ${cadran(petit?112:168,petit?48:72)}
+      ${gros(`${enCompte()}<span style="color:rgba(255,255,255,.55);font-size:.55em;"> sur ${g.mise}</span>`)}
+      ${actif?`<button class="btn amber en-un" onclick="enchTap(1)">Bonne réponse</button>`:`<div class="sub center">${esc(par.name)} répond, ${esc(cur().name)} compte.</div>`}`,
+      actif?`<div class="row"><button class="btn" onclick="enchTap(-1)" ${enCompte()?'':'disabled style="opacity:.35;"'}>Retirer un</button><button class="btn" onclick="enchStop()">Abandon</button></div>`:'', seul?tourPastille(par,esc(par.name)+' relève le défi',false,''):undefined);
+  }
+  return page(`${tete(petit?56:72)}${gros(g.ok?'Promesse tenue':'Raté',g.ok?'#7BE8C0':'#FF9A8B').replace('clamp(44px,9vh,76px)','clamp(36px,6vh,48px)')}
+    <div class="sub center" style="font-size:16px;">${esc(par.name)} en avait promis ${g.mise}${g.ok?'':`, et en a donné ${g.c}`}.</div><div class="tb-dit">${esc(par.name)} ${g.ok?'distribue':'boit'} ${tbS(ENCH_BOIT)}</div>`,
+    actif?`<button class="btn primary" onclick="enchTirer()">Voir trois thèmes</button>`:'');
+};
+
 /* ============================ ROUTAGE ============================ */
 function startGame(id){
-  ({bus:startBus, purple:startPurple, ftd:startFtd, palmier:startPalmier, pmu:startPmu, echelle:startEchelle, tape:startTape, tarot:startTarot, kinito:startKinito, parano:startParano, vob:startVob, jamais:startJamais, pref:startPref})[id]();
+  ({bus:startBus, purple:startPurple, ftd:startFtd, palmier:startPalmier, pmu:startPmu, echelle:startEchelle, tape:startTape, tarot:startTarot, kinito:startKinito, parano:startParano, encheres:startEncheres, vob:startVob, jamais:startJamais, pref:startPref})[id]();
 }
 function addPlayer(){ const n=(S.nameDraft||'').trim(); if(!n)return; haptic('tap'); S.players.push({name:n.slice(0,16), color:COLORS[S.players.length%COLORS.length], gorgees:0}); S.justAdded=S.players.length-1; S.nameDraft=''; saveSession(); render(); S.justAdded=null; const i=document.getElementById('nm'); if(i){ i.focus(); const f=i.closest('.su-sheet'); if(f) f.scrollTop=f.scrollHeight; } }
 function rmPlayer(i){ S.justAdded=null; S.players.splice(i,1); saveSession(); render(); }
@@ -2831,7 +3006,7 @@ window.onNetFx=function(f){
 };
 /* Effets post-rendu : barres qui se remplissent, annonce de tour, gorgées flottantes */
 function postRender(){
-  fxLayer(); sync3d();
+  fxLayer(); sync3d(); enTic();
   if(S.screen!=='palmier') S.palmUI=null;
   // En ligne, l'action passe par l'hôte : c'est ici que le balancier démarre chez celui qui joue
   if(S.screen==='palmier' && S.game && S.game.phase==='balance' && !S.timer && myTurn()) startSwing();
@@ -2850,7 +3025,7 @@ function postRender(){
   // 3) « +N gorgées » flottant quand un score monte
   const snap={}; S.players.forEach(pl=>{ snap[pl.pid||pl.name]=pl.gorgees||0; });
   const old=window.__scoreSnap||null, memeEcran=window.__scoreEcran===S.screen;
-  if(old && memeEcran && enJeu && !['tarot','kinito','parano'].includes(S.screen)){   // ici, le bilan dit déjà qui boit quoi
+  if(old && memeEcran && enJeu && !['tarot','kinito','parano','encheres'].includes(S.screen)){   // ici, le bilan dit déjà qui boit quoi
     let spawns=0;
     S.players.forEach(pl=>{
       const k=pl.pid||pl.name, d=(pl.gorgees||0)-(old[k]!=null?old[k]:(pl.gorgees||0));
@@ -2930,7 +3105,7 @@ function expectedActor(){ return S.players[expectedActorIndex()]; }
 //   'host' = le MJ pilote tout (utile pour les jeux de questions, évite d'attendre)
 function controlMode(){ return (S.net && S.net.control) || 'turn'; }
 function myTurn(){
-  if(!Room.active) return true;
+  if(!Room.active || enLibre()) return true;
   // PMU, phase pari : chacun mise pour SOI, quel que soit le mode de pilotage
   if(S.screen==='pmu' && S.game && S.game.phase==='bet'){
     const a=S.players[S.game.betTurn]; return !!(a && a.pid===Room.me.pid);
@@ -2977,10 +3152,10 @@ const NET_ACTIONS = ['busGuess','busNext','busSetMode','palmierTirer','palmierBa
   'purpleGuess','purpleNext','echelleTirer','echelleSetGuess','echelleToGuess','echelleReveal',
   'echelleNext','vobAns','vobSetCat','vobSetCount','jamaisAns','prefVote','prefNext','startGame',
   'chooseGame','pickControl','launchPending','skipTurn','pmuMise','pmuStartRace','busChoosePyr','busPyrFlip','busPyrEnd',
-  'tarotDonner','tarotAnnonce','tarotPoser','tarotExcuse','tarotRamasser','tarotFin','tarotRejouer','kinitoLancer','kinitoAnnoncer','kinitoCroire','kinitoMenteur','paranoSuite','paranoDesigne','paranoPiece','busMemoShow','busMemoNext','pyrClaim','pyrTarget','pyrVerdict'];
+  'tarotDonner','tarotAnnonce','tarotPoser','tarotExcuse','tarotRamasser','tarotFin','tarotRejouer','kinitoLancer','kinitoAnnoncer','kinitoCroire','kinitoMenteur','paranoSuite','paranoDesigne','paranoPiece','enchTirer','enchTheme','enchMiser','enchChrono','enchCompter','enchStop','busMemoShow','busMemoNext','pyrClaim','pyrTarget','pyrVerdict'];
 const ORIG = {};
 // Actions que l'hôte garde en permanence, même quand ce n'est pas son tour
-const HOTE_LIBRE = ['startGame','chooseGame','pickControl','launchPending','skipTurn','palmSetRules','pyrClaim','pyrTarget','pyrVerdict'];
+const HOTE_LIBRE = ['startGame','chooseGame','pickControl','launchPending','skipTurn','enchMiser','palmSetRules','pyrClaim','pyrTarget','pyrVerdict'];
 let enAction = 0;                            // >0 : appel interne d'une action par une autre
 function agir(name,args){ enAction++; try{ return ORIG[name].apply(null,args); } finally{ enAction--; } }
 NET_ACTIONS.forEach(name=>{
@@ -3006,6 +3181,7 @@ Room.handleAction = function(a){
   // seul l'acteur attendu peut faire avancer la partie (l'hôte, lui, peut toujours)
   // Bluff de la Pyramide : chacun agit pour SOI (réclamer, cibler, trancher), pas selon le tour
   const PYR_SOI={
+    enchMiser:(args)=>{ const pl=S.players[args[1]]; return !!(pl && pl.pid===a.pid); },   // aux Enchères aussi
     pyrClaim:(args)=>{ const pl=S.players[args[0]]; return !!(pl && pl.pid===a.pid); },
     pyrTarget:()=>{ const g2=S.game, cl=g2&&g2.pyr&&S.players[g2.pyr.claimant]; return !!(cl && cl.pid===a.pid); },
     pyrVerdict:()=>{ const g2=S.game, tg=g2&&g2.pyr&&S.players[g2.pyr.target]; return !!(tg && tg.pid===a.pid); }
@@ -3184,7 +3360,7 @@ function netJoin(){
 const CONTROL_HINT = { vob:'host', jamais:'host', echelle:'host',
                        pref:'turn', bus:'turn', palmier:'turn', ftd:'turn', purple:'turn' };
 // Jeux sans choix de pilotage : le MJ mène la course, chacun garde ses actions perso
-const CONTROL_FORCE = { pmu:'host', tarot:'turn', kinito:'turn', parano:'turn' };
+const CONTROL_FORCE = { pmu:'host', tarot:'turn', kinito:'turn', parano:'turn', encheres:'turn' };
 function chooseGame(id){
   if(id==='tarot' && (!Room.active || Room.isHost) && !tarotPlaces()) return;
   if(id==='parano' && (!Room.active || Room.isHost) && !paranoPlaces()) return;
@@ -3315,7 +3491,7 @@ function netResume(){
 const NON_GAME_SCREENS = ['home','online','join','lobby','avatars','setup','hub','scores','gamemode'];
 // Le joueur attendu a-t-il disparu ? (déconnexion en plein tour)
 function actorGone(){
-  if(!Room.active) return false;
+  if(!Room.active || enLibre()) return false;
   const a=expectedActor();
   return !!(a && a.online===false);
 }
@@ -3325,6 +3501,7 @@ function skipTurn(){
   S.reveal=null;
   if(S.screen==='kinito' && g){ kinitoAuto(); return; }
   if(S.screen==='parano' && g){ paranoAuto(); return; }
+  if(S.screen==='encheres' && g){ enchAuto(); return; }
   if(S.screen==='tarot' && g){ tarotAuto(); return; }   // ses cartes jouent pour lui, la manche continue
   if(S.screen==='pref' && g) prefPick();
   if(S.screen==='ftd' && g) ftdCarte(g.deck, g.tombees);
