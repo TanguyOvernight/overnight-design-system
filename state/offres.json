@@ -1,6 +1,6 @@
 {
  "_doc": "Source de vérité du job board artifact. Chaque run quotidien : ajouter les NOUVELLES offres publiées au brief, mettre à jour st (ouverte/fermee/incertaine) et jours des suivies, puis python3 state/build_board.py et republier l'artifact (même URL). Champs : d=date publication brief, b=n° brief, s=cible|solide|avoir, st=ouverte|fermee|incertaine, t=titre, c=entreprise, l=lieu, tx=taux, ct=contrat, xp=expérience exigée, u=lien verbatim (null=à retrouver), n=note/accroche, g=GenAI, cl=mention Claude, dl=deadline, suivi=pin re-checké quotidiennement, depuis=date première apparition pour les suivies",
- "maj": "2026-12-28",
+ "maj": "2026-12-29",
  "offres": [
   {
    "d": "2026-10-03",
@@ -8311,7 +8311,7 @@
    "b": 112,
    "st": "ouverte",
    "cl": false,
-   "dl": "2026-12-30",
+   "dl": "2026-12-31",
    "s": "solide",
    "t": "Responsable communication - Recherche et Initiatives stratégiques",
    "c": "EPFL (Vice-présidence recherche et initiatives stratégiques)",
@@ -8743,6 +8743,38 @@
    ],
    "inf": [
     "Rôle de gestion et de gouvernance plutôt que de création"
+   ],
+   "at": ""
+  },
+  {
+   "d": "2026-12-29",
+   "b": 118,
+   "st": "ouverte",
+   "cl": false,
+   "dl": "2027-01-28",
+   "s": "avoir",
+   "t": "Secrétaire municipal·e adjoint·e / chargé·e de communication",
+   "c": "Commune de Belmont-sur-Lausanne",
+   "l": "Belmont-sur-Lausanne",
+   "dist": "3.5 km",
+   "tx": "100%",
+   "ct": "CDI, dès avril 2027",
+   "xp": "n.p.",
+   "lg": "FR",
+   "g": false,
+   "u": "https://www.jobup.ch/fr/emplois/detail/f1c9996c-e254-489f-8aa1-bc45e4b0ee13/",
+   "n": "Seconder le secrétaire municipal (pilotage du greffe, budget, préavis, rapport de gestion, séances de la Municipalité) et coordonner la communication institutionnelle de la commune.",
+   "fit": {
+    "m": 1,
+    "da": 0,
+    "ia": 0,
+    "pct": 35
+   },
+   "ms": [
+    "Communication institutionnelle"
+   ],
+   "inf": [
+    "Poste surtout administratif (greffe municipal)"
    ],
    "at": ""
   }

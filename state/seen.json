@@ -1,7 +1,7 @@
 {
  "_doc": "État persistant de déduplication. vus = liens/ids déjà rencontrés par source. postees = offres envoyées dans Slack. La clé primaire est toujours le lien/id, jamais la date.",
  "maj": "2026-11-27",
- "dernier_brief": 117,
+ "dernier_brief": 118,
  "vus": {
   "jobup": [
    "https://www.jobup.ch/fr/emplois/detail/e0d84c8f-749d-4fc8-bfe4-c2d090384441/",
@@ -1645,7 +1645,8 @@
    "dc483113-5e85-4e26-a4cc-bb911e4eb557",
    "863a632e-2a51-4eff-aca0-87ae88de9d72",
    "372271a2-feda-4b47-9e36-8f53af9ecebd",
-   "23fb48ed-7378-4ad4-a3b4-231695d7cf33"
+   "23fb48ed-7378-4ad4-a3b4-231695d7cf33",
+   "f1c9996c-e254-489f-8aa1-bc45e4b0ee13"
   ],
   "ats_employeurs": [
    "https://recrutement.eben-hezer.ch/jobs/7602918-responsable-communication-et-recherche-de-fonds",
@@ -6276,7 +6277,10 @@
    "lausanne-aquatique-comm-2512",
    "eirene-uganda-2612",
    "alpiq-growth-specialist-2612",
-   "hirondelle-assistant-comm-2712"
+   "hirondelle-assistant-comm-2712",
+   "workana-ssm-2912",
+   "neuralconcept-techmkt-2912",
+   "spataro-onlinemkt-2912"
   ],
   "lever": [
    "3d1597a7-4535-4f22-8554-9a4a5df242b9",
@@ -11676,6 +11680,14 @@
    "titre": "Digital Asset Coordinator (Librarian)",
    "entreprise": "Nestlé",
    "lien": "https://ch.linkedin.com/jobs/view/digital-asset-coordinator-librarian-at-nestl%C3%A9-4506664620"
+  },
+  {
+   "brief": 118,
+   "date": "2026-12-29",
+   "score": "👀",
+   "titre": "Secrétaire municipal·e adjoint·e / chargé·e de communication",
+   "entreprise": "Commune de Belmont-sur-Lausanne",
+   "lien": "https://www.jobup.ch/fr/emplois/detail/f1c9996c-e254-489f-8aa1-bc45e4b0ee13/"
   }
  ]
 }
