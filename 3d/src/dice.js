@@ -17,18 +17,50 @@ function makeDie() {
 export class Dice extends Base {
   constructor() {
     super([2.7, 2.75], [0, .55, -.42], [0, .95, 1]); this.s.add(makeGround(2.6, '#7B4DFF', .45));
-    const c = makeCup('#5B34D6'); c.children[1].visible = false; const al = c.children[2].material.alphaMap; al.center.set(.5, .5); al.rotation = Math.PI; Object.assign(c.children[2].material, { metalness: .1, emissiveIntensity: .9 }); c.children[2].material.emissive.set('#C97A10');
+    const c = this.c = makeCup('#5B34D6'); c.children[1].visible = false; const al = c.children[2].material.alphaMap; al.center.set(.5, .5); al.rotation = Math.PI; this.al = al; Object.assign(c.children[2].material, { metalness: .1, emissiveIntensity: .9 }); c.children[2].material.emissive.set('#C97A10');
     c.rotation.z = Math.PI; c.position.y = 1.385; const k = this.cup = new T.Group(); k.add(c); k.scale.set(1.3, 1, 1.3); this.s.add(k);
     this.d = [makeDie(), makeDie()]; this.d.forEach(x => this.s.add(x)); this.o = 1; this.z = 9;
   }
   pose(d) { d.forEach((v, i) => { const x = this.d[i]; x.quaternion.setFromAxisAngle(UP, i ? .3 : -.24).multiply(new T.Quaternion().setFromUnitVectors(N[v], UP)); }); }
+  /* ----- Vraie physique : on secoue le gobelet, les dés s'entrechoquent dedans (physique.js) ----- */
+  sens(droit) { this.c.rotation.z = droit ? 0 : Math.PI; this.c.position.y = droit ? 0 : 1.385; }
+  finM() { if (this.m) this.m.w.free(); this.m = null; this.d.forEach(x => x.scale.setScalar(1)); this.sens(false); this.al.rotation = Math.PI; }
+  glisse(dx, dy, ht) { const u = this.frame(this.cam.aspect) * 2 * Math.tan(T.MathUtils.degToRad(this.cam.fov / 2)) / ht; return [dx * u, -dy * u]; }
+  main(x, y) { const m = this.m; if (m && m.z == null) { m.but.x = T.MathUtils.clamp(x, -1, 1); m.but.y = T.MathUtils.clamp(y, .42, 1.5); } }
+  ou() { return this.m && this.m.z == null ? [this.m.but.x, this.m.but.y] : null; }
+  lance() { if (this.m && this.m.z == null) { this.auto = 0; this.m.z = 0; } }
+  seul() { if (this.m && this.m.z == null && !this.auto) this.auto = 1; }        // un simple toucher : le gobelet se secoue tout seul
+  /* Les dés cachés des autres joueurs montrent la vraie face, sans changer de place */
+  poseM() { this.m.d.forEach((r, i) => { const p = r.translation(), q = r.rotation(), x = this.d[i]; x.position.set(p.x, p.y, p.z); x.quaternion.set(q.x, q.y, q.z, q.w); if (this.vrai && this.m.res && this.vrai[i] !== this.m.res[i]) x.quaternion.multiply(new T.Quaternion().setFromUnitVectors(N[this.vrai[i]], N[this.m.res[i]])); }); }
+  tickM(dt) {
+    const m = this.m, P = window.PHY;
+    if (this.auto > 0) { this.auto -= dt; const s = this.auto * 21; this.main(Math.sin(s) * .7, .85 + Math.cos(s * 1.3) * .3); if (this.auto <= 0) this.lance(); }
+    if (!m.res) { this.acc += dt; while (this.acc >= P.DT && !m.res) { this.acc -= P.DT; P.pasGobelet(m); } if (m.choc) { m.choc = 0; if (this.moi && this.choc) this.choc(); } if (m.res && this.moi && this.fin) { const f = this.fin; this.fin = null; setTimeout(() => f(m.res), 0); } }
+    this.poseM(); this.d.forEach(x => x.visible = true);
+    if (m.z !== 1) { this.sens(true); this.cup.position.set(m.p.x, m.p.y, 0); this.cup.rotation.set(0, 0, m.a); this.al.rotation = Math.abs(m.a) > 1.57 ? Math.PI : 0; }
+    else {
+      this.sens(false); this.al.rotation = Math.PI; this.o = T.MathUtils.clamp(this.o + (m.res && this.open ? dt : -dt) / .5, 0, 1); const e = easeIO(this.o);
+      this.cup.position.set(0, Math.sin(this.o * Math.PI) * .4, -e * 1.3); this.cup.rotation.set(-Math.sin(this.o * Math.PI) * .5, 0, 0);
+    }
+    this.busy = !m.res || (this.o > 0 && this.o < 1);
+  }
   set(d, first) {
+    this.moi = d.moi; this.choc = d.choc;
+    if (d.sec) {
+      this.open = false; if (this.n === undefined) this.n = -1; this.vrai = null;
+      if (window.PHY && PHY.pret) { if (!this.m || this.mn !== d.n) { this.finM(); this.m = PHY.gobelet(); this.mn = d.n; this.n = d.n; this.acc = this.o = this.auto = 0; this.fin = d.fin; this.d.forEach(x => x.scale.setScalar(PHY.DE / D)); } }
+      else { this.finM(); this.o = 0; }
+      return;
+    }
+    if (this.m) { if (this.mn === d.n) { this.lance(); this.open = d.open; if (d.d) this.vrai = d.d; return; } this.finM(); }
     if (first || this.n === undefined) { this.o = d.open ? 1 : 0; this.z = 9; if (d.d) this.pose(d.d); this.nx = null; }
     else if (d.n !== this.n) { this.z = -1; this.nx = d.d; }      // nouveau lancer : on recouvre, on secoue
     else if (d.d) { if (this.z >= 1.1) this.pose(d.d); else this.nx = d.d; }
     this.n = d.n; this.open = d.open;
   }
   tick(dt) {
+    const s = this.s_ = T.MathUtils.lerp(this.s_ || 0, this.m && this.m.z == null ? 1 : 0, 1 - Math.exp(-7 * dt)), l = T.MathUtils.lerp; this.fit = [l(2.7, 3.3, s), l(2.75, 3.3, s)]; this.look.set(0, l(.55, 1.15, s), l(-.42, 0, s)); this.dir.set(0, l(.95, 1.35, s), 1).normalize();
+    if (this.m) return this.tickM(dt);
     if (this.z < 0) { this.o = Math.max(0, this.o - dt / .22); if (!this.o) this.z = 0; }
     else if (this.z < 1.1) { this.z += dt; if (this.z >= 1.1 && this.nx) { this.pose(this.nx); this.nx = null; } }
     else this.o = T.MathUtils.clamp(this.o + (this.open ? dt : -dt) / .5, 0, 1);
