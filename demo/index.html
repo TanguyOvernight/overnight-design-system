@@ -9,7 +9,7 @@
 <meta name="apple-mobile-web-app-capable" content="yes" />
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
 <meta name="apple-mobile-web-app-title" content="Drinkeur" />
-<link rel="preload" as="script" href="scene3d.js" />
+<link rel="preload" as="script" href="scene3d.js?v=99e53ef3" />
 <link rel="manifest" href="manifest.webmanifest" />
 <link rel="apple-touch-icon" href="assets/icon-192.png" />
 <link rel="icon" href="assets/icon-192.png" />
@@ -147,6 +147,8 @@
   .tour.moi{background:linear-gradient(180deg,#FFE370,#F0A92A);color:#3A2A06;box-shadow:0 4px 0 #C07C10,0 10px 22px rgba(10,4,40,.35);}
   .nethint{position:absolute;left:50%;transform:translateX(-50%);bottom:calc(104px + env(safe-area-inset-bottom));z-index:84;width:max-content;max-width:86%;text-align:center;padding:11px 20px;border-radius:18px;background:#1B0B52;border:1px solid rgba(255,255,255,.2);box-shadow:0 12px 26px rgba(0,0,0,.4);color:#fff;font-family:var(--f);font-weight:800;font-size:14px;animation:pop .2s ease;pointer-events:none;}
   @keyframes qin{from{opacity:0;transform:translateY(8px);}to{opacity:1;transform:none;}}
+  .pmu-carte{animation:pmuflip .5s cubic-bezier(.2,.9,.3,1) both;}
+  @keyframes pmuflip{0%{transform:perspective(600px) rotateY(90deg) scale(.9);}55%{transform:perspective(600px) rotateY(-8deg) scale(1.1);}100%{transform:none;}}
   /* Taper vite deux fois sur un bouton ne doit pas zoomer (Safari). Le zoom à deux doigts reste possible. */
   *{touch-action:manipulation;}
   button{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none;}
@@ -245,9 +247,9 @@
     .pbet-note{display:none;}
   }
 </style>
-<script src="config.js"></script>
-<script src="qr.js"></script>
-<script src="net.js"></script>
+<script src="config.js?v=1655bf90"></script>
+<script src="qr.js?v=7501f386"></script>
+<script src="net.js?v=748057c8"></script>
 </head>
 <body>
 <div id="splash">
@@ -351,11 +353,11 @@ function desc3d(){
   if(S.screen==='ftd') return {magic:true, card:r?{v:g.target,s:g.s}:null, ok:r?r.ok:null};
   if(S.screen==='echelle') return {card:g.phase==='result'||(g.phase==='vu'&&!echelleAveugle())?g.card:null, ok:g.phase==='result'?g.guess===g.card.v:null, pop:g.phase==='result'};
   if(S.screen==='palmier') return {phase:g.phase, stack:g.stack, ok:g.res?g.res.ok:null, tol:palmTol(g.stack), mine:myTurn(), bx:()=>S.game?S.game.bx:0};
-  if(S.screen==='pmu') return g.side ? {pos:g.pos, side:g.side, winner:g.winner, last:g.last, n:g.deck.length} : null;
+  if(S.screen==='pmu') return g.side ? {pos:g.pos, side:g.side, winner:g.winner, second:g.second} : null;
   if(S.screen==='purple') return {pot:g.pot, cards:g.cards.slice(-3).map(c=>c.c)};
   return {};
 }
-function sync3d(){ if(window.D3) try{ D3.sync(app(), desc3d()); }catch(e){ console.error('3D', e); D3.ready=false; D3.sync(app(),null); setTimeout(render,0); } }
+function sync3d(){ pmuCartePose(); if(window.D3) try{ D3.sync(app(), desc3d()); }catch(e){ console.error('3D', e); D3.ready=false; D3.sync(app(),null); setTimeout(render,0); } }
 /* ============ SCÈNES CODÉES (HTML/CSS/SVG, zéro image) ============ */
 function svgPalm(size,flip,color){
   // Version minimaliste d'origine : tronc + canopée en un seul tracé d'arcs.
@@ -766,23 +768,14 @@ const VOB = [
  {titre:"Actions !", cat:"action", d:2, q:[
   {t:"Imite {autre} jusqu'à ce que toute la table éclate de rire."},
   {t:"Fixe {autre} dans les yeux, et le premier qui rit boit 2 gorgées."},
-  {t:"Laisse {autre} lire ta dernière notification à voix haute."},
-  {t:"Laisse {autre} lire ta dernière recherche Google."},
-  {t:"Montre à tout le monde la dernière photo de ta galerie."},
-  {t:"Échange ton téléphone déverrouillé avec {autre} pendant un tour complet."},
-  {t:"Appelle un contact choisi par {autre} et dis juste « je t'expliquerai »."},
-  {t:"Laisse le groupe envoyer un emoji à la personne de son choix dans tes contacts."},
   {t:"Imite quelqu'un du groupe et fais deviner aux autres de qui il s'agit."},
   {t:"Lance un bras de fer entre {autre} et {autre2}, et le perdant boit 2 gorgées."},
-  {t:"Prends la photo de duo la plus gênante possible avec {autre} et envoie-la au groupe."},
   {t:"Chuchote à {autre} le compliment le plus malaisant que tu puisses inventer."},
   {t:"Raconte ta pire honte en 15 secondes."},
   {t:"Fais un bisou sur la joue à {F}.", need:'f'},
   {t:"Fais un bisou sur la joue à {H}.", need:'h'},
   {t:"Drague {F} avec ta pire phrase, le plus sérieusement du monde.", who:'h'},
-  {t:"Drague {H} comme dans un film romantique des années 2000.", who:'f'},
-  {t:"Laisse le groupe choisir ton fond d'écran pour le reste de la soirée."},
-  {t:"Laisse {autre} commenter ton dernier post comme bon lui semble."}]},
+  {t:"Drague {H} comme dans un film romantique des années 2000.", who:'f'}]},
 ];
 const JAMAIS = [
  "espionné le téléphone de quelqu'un qui dormait à côté de moi.",
@@ -1116,8 +1109,8 @@ SCREENS.bus = () => {
         <h2 style="font-size:22px;color:#fff;">Mode de jeu</h2>
       <div style="display:flex;flex-direction:column;gap:10px;margin-top:14px;">
        ${modeBtn('partage','La Pyramide','À plusieurs, une carte chacun son tour. Tu rates, tu bois, et tu avances quand même.')}
-       ${modeBtn('infini','Recommencer','Au moindre raté, tu repars à l’étape 1, jusqu’à réussir les 4 cartes d’affilée.')}
-       ${modeBtn('normal','Solo','Tu enchaînes les 4 cartes. Si tu rates, tu bois et ça passe au suivant.')}
+       ${modeBtn('infini','Bus magique','Au moindre raté, tu repars à l’étape 1, jusqu’à réussir les 4 cartes d’affilée.')}
+       ${modeBtn('normal','Début de pyramide','Tu enchaînes les 4 cartes. Si tu rates, tu bois et ça passe au suivant.')}
       </div></div>`;
     return `<div class="pad fade">${gameHead('Le Bus', '<div style="width:44px;"></div>')}${choixNote()}<div class="gamebody">${mid}</div></div>`;
   }
@@ -1262,7 +1255,7 @@ SCREENS.bus = () => {
     else if(p.step===3) actions=`<div class="row"><button class="btn" onclick="busGuess('in')">Intérieur</button><button class="btn" onclick="busGuess('out')">Extérieur</button></div>`;
     else actions=`<div class="row" style="flex-wrap:wrap;">${SUITS.map((s,i)=>`<button class="btn" style="flex:1 1 40%;color:${i===1||i===2?'#FFD2CC':'#fff'};" onclick="busGuess(${i})">${s}</button>`).join('')}</div>`;
   }
-  const tag = g.mode==='partage'?'Partagé':(g.mode==='infini'?'Infini':'Normal');
+  const tag = g.mode==='partage'?'Pyramide':(g.mode==='infini'?'Magique':'Début');
   return `<div class="pad fade">${gameHead('Le Bus', `<div class="pill">${p.step}/4 · ${tag}</div>`)}
     ${turnBanner()}
     <div style="display:flex;justify-content:center;gap:7px;margin-bottom:6px;">${dots}</div>
@@ -1445,7 +1438,7 @@ function purpleGuess(ans){
   if(ans==='p'){
     const c1=draw(g.deck), c2=draw(g.deck), r1=isRed(c1), r2=isRed(c2);
     g.cards.push({red:r1,c:c1},{red:r2,c:c2});
-    if(r1!==r2){ gagner(2,3,'PURPLE !','La cagnotte prend 3 gorgées.'); party=true; } else rater(`Deux ${r1?'rouges':'noires'}.`);
+    if(r1!==r2){ gagner(2,2,'PURPLE !','La cagnotte prend 2 gorgées.'); party=true; } else rater(`Deux ${r1?'rouges':'noires'}.`);
   } else {
     const c=draw(g.deck), r=isRed(c); g.cards.push({red:r,c});
     if((ans==='r')===r) gagner(1,1,'Bien vu !','La cagnotte prend 1 gorgée.'); else rater(`C'était ${r?'rouge':'noir'}.`);
@@ -1492,8 +1485,8 @@ SCREENS.ftd = () => {
        <div style="display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin-top:14px;">${VN.slice(1).map((n,i)=>{
          const v=i+1, reste=ftdReste(v), out=v<g.lo||v>g.hi||!reste, done=g.tried.includes(v);
          const dis=out||done;
-         return `<button class="chip" ${dis?'disabled':''} style="min-width:0;width:calc(20% - 7px);height:clamp(52px,7.6vh,66px);padding:0;border-radius:16px;font-size:23px;${dis?'background:rgba(255,255,255,.07);color:rgba(255,255,255,.28);'+(done?'text-decoration:line-through;':'')+'cursor:default;':'background:var(--lav-soft);color:var(--indigo);'}" aria-label="${n}, ${reste} restante${reste>1?'s':''}" ${dis?'':`onclick="ftdGuess(${v})"`}><span style="display:block;"><span style="display:block;line-height:1.1;">${n}</span><span style="display:flex;gap:3px;justify-content:center;margin-top:4px;">${[0,1,2,3].map(k=>`<i style="width:6px;height:6px;border-radius:50%;background:${k<reste?(dis?'rgba(255,255,255,.35)':'var(--indigo)'):(dis?'rgba(255,255,255,.1)':'rgba(74,46,160,.2)')};"></i>`).join('')}</span></span></button>`;}).join('')}</div>
-       <div class="sub" style="font-size:12.5px;margin-top:11px;">${g.neuf?'Nouveau paquet. ':''}${g.deck.length+1} cartes en jeu · les points montrent ce qu'il reste</div></div>`;
+         return `<button class="chip" ${dis?'disabled':''} style="min-width:0;width:calc(20% - 7px);height:clamp(52px,7.6vh,66px);padding:0;border-radius:16px;font-size:23px;${dis?'background:rgba(255,255,255,.07);color:rgba(255,255,255,.28);'+(done?'text-decoration:line-through;':'')+'cursor:default;':'background:var(--lav-soft);color:var(--indigo);'}" aria-label="${n}, ${reste} restante${reste>1?'s':''}" ${dis?'':`onclick="ftdGuess(${v})"`}><span style="display:block;"><span style="display:block;line-height:1.1;">${n}</span><span style="display:flex;gap:3px;justify-content:center;margin-top:4px;">${[0,1,2,3].map(k=>`<i style="width:6px;height:6px;border-radius:50%;background:${k<reste?(dis?'rgba(255,255,255,.35)':'var(--indigo)'):'#F0463A'};"></i>`).join('')}</span></span></button>`;}).join('')}</div>
+       <div class="sub" style="font-size:12.5px;margin-top:11px;">${g.neuf?'Nouveau paquet. ':''}${g.deck.length+1} cartes en jeu · en rouge, les cartes déjà tombées</div></div>`;
     actions='';
   }
   return `<div class="pad fade">${gameHead('Fuck the Dealer', `<div class="pill">${g.tries} essai${g.tries>1?'s':''}</div>`)}${turnBanner()}<div class="gamebody">${mid}</div>${actions}</div>`;
@@ -1814,8 +1807,24 @@ function pmuMini(content,isBack,col){
 let PMU_TH=440; const PMU_GUT=36; let PMU_SPAN=PMU_TH-72;
 // Hauteur de plateau adaptative : évite que le plateau chevauche le bouton sur les petits écrans
 function pmuSize(){ const h=(window.innerHeight||900); PMU_TH=Math.max(330,Math.min(540,Math.round(h-400))); PMU_SPAN=PMU_TH-72; }
-// En 3D la carte tirée est dans la scène : la piste prend toute la hauteur restante
-function pmuPiste(fini){ const h=window.innerHeight||900; return Math.max(250,Math.min(620,Math.round(h-(fini?410:268)))); }
+// Carte tirée, en haut à droite de la piste. En HTML : elle s'affiche même si la 3D a un souci.
+function pmuCarteHTML(){
+  const g=S.game; if(!g.last) return '';
+  const k=g.deck.length+'|'+g.last.v+'-'+g.last.s; if(pmuCarteHTML.k!==k){ pmuCarteHTML.k=k; pmuCarteHTML.t=Date.now(); }
+  return `<div class="pmu-carte" style="animation-delay:-${Math.min(600,Date.now()-pmuCarteHTML.t)}ms;">${cardHTML(g.last,88,123)}</div>`;
+}
+// Posée au-dessus du canvas 3D (donc hors de l'écran .pad, qui est dessous), sur l'emplacement #pmu-place
+function pmuCartePose(){
+  const lieu=document.getElementById('pmu-place'); let c=document.getElementById('pmu-carte');
+  if(!lieu || S.screen!=='pmu'){ if(c) c.remove(); return; }
+  if(!c){ c=document.createElement('div'); c.id='pmu-carte'; c.style.cssText='position:absolute;z-index:4;pointer-events:none;'; app().appendChild(c); }
+  let x=0, y=0; for(let e=lieu; e && e!==app(); e=e.offsetParent){ x+=e.offsetLeft; y+=e.offsetTop; }   // insensible au fondu d'entrée
+  c.style.left=x+'px'; c.style.top=y+'px';
+  const h=pmuCarteHTML(), k=h?pmuCarteHTML.k:''; if(c.dataset.k!==k){ c.dataset.k=k; c.innerHTML=h; }
+}
+addEventListener('resize', ()=>requestAnimationFrame(pmuCartePose));
+// En 3D la carte tirée est posée sur la scène : la piste prend toute la hauteur restante
+function pmuPiste(fini){ const h=window.innerHeight||900; return Math.max(250,Math.min(620,Math.round(h-(fini?318:268)))); }
 function pmuRed(i){ return i===1||i===2; }
 function pmuMedsHTML(){
   const g=S.game;
@@ -1912,20 +1921,20 @@ SCREENS.pmu = () => {
   const foot=SUITS.map((s,i)=>{
     const la=S.players.filter((p,idx)=>g.bets[idx]===i), ta=la.length>1?36:44, av=la.length>2?-24:-14;
     const avs=la.map((p,j)=>`<div style="margin-left:${j?av:0}px;position:relative;z-index:${9-j};">${avatar(p,ta)}</div>`).join('');
-    return `<div style="flex:1;display:flex;flex-direction:column;align-items:center;gap:6px;">
+    return `<div style="${on3d()?`position:absolute;left:${26.5+i*19}%;transform:translateX(-50%);`:'flex:1;'}display:flex;flex-direction:column;align-items:center;gap:6px;">
       <div style="display:flex;min-height:44px;align-items:center;">${avs||'<div style="width:44px;height:44px;border-radius:50%;background:rgba(255,255,255,.10);box-shadow:inset 0 2px 4px rgba(0,0,0,.3);"></div>'}</div>
       <span style="font-size:17px;color:${red(i)?'#FF9A8B':'rgba(255,255,255,.75)'};text-shadow:0 1px 2px rgba(0,0,0,.4);">${s}</span></div>`;}).join('');
   const finish=`<div style="position:absolute;left:0;right:0;top:0;height:14px;background:repeating-linear-gradient(90deg,#FFD33F 0 11px,#2A1170 11px 22px);border-radius:6px;box-shadow:0 0 16px rgba(255,211,63,.35),0 3px 7px rgba(0,0,0,.3),inset 0 1px 0 rgba(255,255,255,.35);"></div>`;
   const board=`<div style="position:relative;flex:none;overflow:hidden;padding:14px 12px;background:linear-gradient(180deg,#3B2194,#251166);border-radius:24px;border:1px solid rgba(255,255,255,.12);box-shadow:0 6px 0 rgba(18,8,58,.85),0 18px 34px rgba(10,4,40,.4),inset 0 2px 0 rgba(255,255,255,.12),inset 0 -12px 26px rgba(10,4,40,.35);">
     <svg style="position:absolute;inset:0;width:100%;height:100%;opacity:.08;mix-blend-mode:overlay;pointer-events:none;"><filter id="pmuT"><feTurbulence type="fractalNoise" baseFrequency=".8" numOctaves="2" stitchTiles="stitch"/><feColorMatrix type="matrix" values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 .9 0"/></filter><rect width="100%" height="100%" filter="url(#pmuT)"/></svg>
-    ${on3d()?`<div style="margin:-14px -12px 0;">${s3d('race',pmuPiste(g.winner!==null)+'px','')}</div>`:`<div style="position:relative;height:${PMU_TH}px;padding-left:${PMU_GUT}px;">
+    ${on3d()?`<div id="pmu-place" style="position:absolute;top:16px;right:16px;width:88px;height:123px;"></div><div style="margin:-14px -12px 0;">${s3d('race',pmuPiste(g.second!=null)+'px','')}</div>`:`<div style="position:relative;height:${PMU_TH}px;padding-left:${PMU_GUT}px;">
       ${finish}
       <div id="pmu-meds" style="position:absolute;left:0;top:0;bottom:0;width:${PMU_GUT-4}px;">${pmuMedsHTML()}</div>
       <div style="position:absolute;left:${PMU_GUT}px;right:0;top:0;bottom:0;display:flex;gap:6px;">${pmuLanesHTML()}</div>
     </div>`}
-    <div style="display:flex;gap:${on3d()?0:6}px;margin-top:${on3d()?4:12}px;${on3d()?'padding:0 17% 0 9%;':`padding-left:${PMU_GUT}px;`}">${foot}</div>
+    ${on3d()?(g.second!=null?'':`<div style="position:relative;height:72px;margin:4px -12px 0;">${foot}</div>`):`<div style="display:flex;gap:6px;margin-top:12px;padding-left:${PMU_GUT}px;">${foot}</div>`}
   </div>`;
-  if(g.winner!==null){
+  if(g.second!=null){
     // 1er : on donne le double de sa mise · 2e : on donne sa mise (déjà bue au départ)
     const gains=S.players.map((p,idx)=>{
       if(g.bets[idx]===g.winner) return {p, n:(g.mises[idx]||0)*2};
@@ -1937,31 +1946,28 @@ SCREENS.pmu = () => {
       : 'Personne n’avait misé sur le podium — les mises bues suffisent !';
     const info=on3d()?'':`<div style="display:flex;justify-content:center;margin-top:14px;">${cardHTML(g.last,84,118)}</div>`;
     const bottom=`<div class="gpanel drop" style="padding:16px;text-align:center;margin-bottom:12px;"><b style="font-family:var(--f);font-size:19px;color:#7BE8C0;">${SUITS[g.winner]} gagne${g.second!=null?' · '+SUITS[g.second]+' 2e':''}</b><div class="sub" style="font-size:14px;margin-top:6px;">${detail}</div></div><button class="btn amber" onclick="go('hub')">Terminer</button>`;
-    return `<div class="pad fade">${gameHead('PMU', `<div class="pill">Course</div>`)}<div class="gamebody" style="justify-content:center;gap:6px;">${board}${info}</div>${bottom}</div>`;
+    return `<div class="pad fade">${gameHead('PMU', `<div class="pill">Arrivée</div>`)}<div class="gamebody" style="justify-content:center;gap:6px;">${board}${info}</div>${bottom}</div>`;
   }
-  return `<div class="pad fade">${gameHead('PMU', `<div class="pill">Course</div>`)}
+  return `<div class="pad fade">${gameHead('PMU', `<div class="pill">${g.winner!==null?'2e place':'Course'}</div>`)}
     <div class="gamebody" style="justify-content:center;gap:8px;">${board}${on3d()?'':`<div id="pmu-info" style="min-height:116px;display:flex;align-items:center;justify-content:center;">${pmuInfoHTML()}</div>`}</div>
     <button class="btn primary" onclick="pmuDraw()">Tirer une carte</button></div>`;
 };
 function pmuMise(d){ const g=S.game; g.miseSel=Math.max(1,Math.min(10,(g.miseSel||2)+d)); render(); }
 function pmuChoose(suit){ haptic('tap'); const g=S.game; g.bets[g.betTurn]=suit; g.mises[g.betTurn]=g.miseSel||1; g.betTurn++; g.betSel=null; g.miseSel=2; if(g.betTurn>=S.players.length) g.phase='mise'; render(); }
 function pmuStartRace(){ const g=S.game; if(g.phase!=='mise') return; S.players.forEach((p,idx)=>drink(idx,g.mises[idx]||0)); haptic('ok'); g.phase='race'; render(); }
+// La course va jusqu'au deuxième : le premier donne le double de sa mise, le deuxième sa mise.
 function pmuDraw(){
-  if(S.game.phase!=='race' || S.game.winner!==null) return;
-  const g=S.game, c=draw(g.deck); g.last=c; g.flips=[];
-  if(g.pos[c.s]<g.fin) g.pos[c.s]++;
-  let changed=true;
-  while(changed){ changed=false; const minPos=Math.min(...g.pos);
-    for(let i=0;i<g.side.length;i++){ const p=i+1;
-      if(!g.side[i].flipped && minPos>p){ g.side[i].flipped=true; const su=g.side[i].card.s; if(g.pos[su]>0) g.pos[su]--; g.flips.push(SUITS[su]+' recule !'); changed=true; }
-    }
+  const g=S.game; if(g.phase!=='race' || g.second!=null) return;
+  let c; do{ c=draw(g.deck); }while(c.s===g.winner);       // un cheval déjà arrivé n'a plus besoin de cartes
+  g.last=c; g.flips=[]; g.pos[c.s]++;
+  for(let i=0;i<g.side.length;i++) if(!g.side[i].flipped && Math.min(...g.pos)>i+1){
+    g.side[i].flipped=true; const su=g.side[i].card.s;
+    if(su!==g.winner && g.pos[su]>0 && g.pos[su]<g.fin){ g.pos[su]--; g.flips.push(SUITS[su]+' recule !'); }
   }
-  for(let i=0;i<4;i++){ if(g.pos[i]>=g.fin){
-    g.winner=i;
-    // 2e place : la plus avancée des trois autres (les mises ont déjà été bues)
-    let sec=-1,best=-1; for(let k=0;k<4;k++){ if(k!==i && g.pos[k]>best){ best=g.pos[k]; sec=k; } }
-    g.second=sec;
-    render(); requestAnimationFrame(()=>fireworks()); return; } }
+  if(g.pos[c.s]>=g.fin){
+    if(g.winner===null) g.winner=c.s; else g.second=c.s;
+    haptic('win'); render(); requestAnimationFrame(()=>g.second!=null?fireworks():burstConfetti(24)); return;
+  }
   pmuAnimate();
 }
 
@@ -2877,7 +2883,7 @@ if(!netResume()) render();
 
 /* La 3D (~150 Ko compressés) se charge après l'accueil, sans le ralentir. */
 addEventListener('d3ready', ()=>{ const ae=document.activeElement; if(!(ae && /^(INPUT|TEXTAREA)$/.test(ae.tagName)) && (S.screen==='home' || S.screen==='scores' || !NON_GAME_SCREENS.includes(S.screen))) render(); });
-{ const sc=document.createElement('script'); sc.src='scene3d.js'; sc.async=true; document.head.appendChild(sc); }
+{ const sc=document.createElement('script'); sc.src='scene3d.js?v=99e53ef3'; sc.async=true; document.head.appendChild(sc); }
 
 </script>
 </body>

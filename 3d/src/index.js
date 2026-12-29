@@ -50,6 +50,7 @@ function draw(dt, t) {
   const x = r.left - h.left - BLEED, y = r.top - h.top - BLEED; cv.style.transform = `translate(${x}px,${y}px)`;
   const g = slot.closest('.gamebody'); let clip = 'none';
   if (g) { const b = g.getBoundingClientRect(), t0 = b.top - (r.top - BLEED), b0 = (r.bottom + BLEED) - b.bottom; if (g.scrollHeight > g.clientHeight + 2) clip = `inset(${Math.max(0, t0)}px 0 ${Math.max(0, b0)}px 0)`; } cv.style.clipPath = clip;
+  if (act.layout) act.layout(w / ht);
   act.tick(dt, calm ? 0 : t); const c = act.cam, a = w / ht; c.aspect = a; act.camera(a, dt, calm ? [0, 0] : par); c.setViewOffset(w, ht, -BLEED, -BLEED, W, H); R.render(act.s, c);
 }
 const D3 = window.D3 = {

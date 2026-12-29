@@ -153,9 +153,6 @@
 4. {autre} te pose trois questions, tu réponds par oui ou non, sans te justifier.
 5. Raconte un vrai dossier et un faux sur toi, et laisse la table deviner lequel est vrai.
 6. Rejoue ta pire rupture en version honnête : {autre} joue ton ex, tu joues ton propre rôle.
-7. Laisse un vocal à {autre}, à réécouter dans un an, où tu lui dis ce qui compte.
-8. Tout le monde ferme les yeux et pointe la personne à qui il confierait sa vie.
-9. Lis à voix haute ton dernier message à {autre}, ou au groupe, avec le ton que tu avais en tête.
-10. Avoue un vrai défaut et laisse {autre} te défendre comme un avocat.
-11. Envoie « merci, je te le dis jamais assez » à quelqu'un que tu négliges.
-12. Dis à trois personnes ici ce que tu admires chez elles, en les regardant.
+7. Tout le monde ferme les yeux et pointe la personne à qui il confierait sa vie.
+8. Avoue un vrai défaut et laisse {autre} te défendre comme un avocat.
+9. Dis à trois personnes ici ce que tu admires chez elles, en les regardant.
