@@ -59,6 +59,7 @@ export class Deck extends Base {
 
 /* ===== Palmier : la carte suit le doigt, tombe, et le tas penche selon son centre de gravité ===== */
 const PW = .62, HAUT = .15;                 // échelle des cartes, hauteur de la carte tenue
+const COUCHE = new T.Quaternion().setFromAxisAngle(new T.Vector3(1, 0, 0), -Math.PI / 2);
 export class Palm extends Base {
   constructor() {
     super([3.55, 3.1], [0, 2.4, 0], [0, .42, 1]);
@@ -76,7 +77,38 @@ export class Palm extends Base {
   place(c, i, p) { c.position.set(p[0], .015 + i * this.step(), p[1]); c.rotation.set(-Math.PI / 2, 0, (rnd(i + 5) - .5) * .05); }
   /* déplacement du doigt (en pixels) -> déplacement à plat au niveau du tas */
   glisse(dx, dy, ht) { const u = this.frame(this.cam.aspect) * 2 * Math.tan(T.MathUtils.degToRad(this.cam.fov / 2)) / ht; return [dx * u, dy * u / this.dir.y]; }
+  /* ----- Vraie physique : chaque téléphone rejoue la même chute, calculée par Rapier (physique.js) ----- */
+  montre(c, b) {
+    while (this.live.length > c.length) this.live.pop().removeFromParent();
+    while (this.live.length < c.length) { const m = this.mk(this.live.length); this.s.add(m); this.live.push(m); }
+    c.forEach((v, i) => { const m = this.live[i]; m.position.set(v[0], v[1], v[2]); m.quaternion.set(v[3], v[4], v[5], v[6]).multiply(COUCHE); }); this.bottle.cork.quaternion.set(...b);
+  }
+  finSim() { if (this.m) this.m.w.free(); this.m = null; }
+  setPhy(d, first) {
+    const P = window.PHY, prev = this.ph, e = d.phy || { b: [0, 0, 0, 1], c: [] }; this.ph = d.phase; this.pos = d.pos; this.mine = d.mine;
+    if (!this.phy) { this.phy = true; this.chute = null; this.loose.forEach(o => o.c.removeFromParent()); this.loose = []; this.live.forEach(c => c.removeFromParent()); this.live = []; this.l = [0, 0]; this.lv = [0, 0]; this.but = [0, 0]; this.wob = 0; this.tour.rotation.set(0, 0, 0); this.stack.rotation.set(0, 0, 0); }
+    if (d.phase === 'result') {
+      if (prev === 'result' && !first) return;
+      if (prev === 'balance' && !first && d.last) { this.finSim(); this.m = P.lache(d.avant, d.last[0], d.last[1]); this.acc = 0; this.fin = d.fin; this.tombe = !d.ok; this.vue = d.ok ? d.duree + .7 : Math.max(.2, d.duree - .2); return; }
+    }
+    if (d.phase === 'balance') { if (prev !== 'balance') { const p = d.pos(); this.lx = p.x; this.lz = p.z; } }
+    else if (this.tombe && !first) return;                 // les cartes tombées restent sur la table jusqu'à la pose suivante
+    this.finSim(); this.tombe = false; this.montre(e.c, e.b); this.haut = P.sommet(e) - BOTTLE_TOP;
+  }
+  tickPhy(dt) {
+    const bal = this.ph === 'balance', m = this.m; this.h = damp(this.h, this.tombe ? 0 : this.haut || 0, 4, dt); this.sw.visible = bal;
+    if (bal) { const p = this.pos(), v = this.mine ? 60 : 9; this.lx = damp(this.lx, p.x, v, dt); this.lz = damp(this.lz, p.z, v, dt); this.sw.position.set(this.lx, (this.haut || 0) + HAUT, this.lz); }
+    if (!m) return; this.acc += dt; const fini = () => m.t >= this.fin - 1e-4;
+    while (this.acc >= PHY.DT) {
+      this.acc -= PHY.DT; PHY.pasTable(m);
+      if (fini()) break;
+    }
+    const q = m.b.rotation(); this.montre(m.c.map(c => { const p = c.translation(), r = c.rotation(); return [p.x, p.y, p.z, r.x, r.y, r.z, r.w]; }), [q.x, q.y, q.z, q.w]);
+    if (fini()) this.finSim();
+  }
   set(d, first) {
+    if (d.phys && window.PHY && PHY.pret) return this.setPhy(d, first);
+    if (this.phy) { this.phy = this.tombe = false; this.finSim(); this.live.forEach(c => c.removeFromParent()); this.live = []; this.bottle.cork.quaternion.identity(); }
     const prev = this.ph; this.ph = d.phase; this.pos = d.pos; this.mine = d.mine;
     if (d.phase === 'balance' && prev !== 'balance') { this.loose.forEach(o => o.c.removeFromParent()); this.loose = []; const p = d.pos(); this.lx = p.x; this.lz = p.z; }
     if (d.phase === 'result' && prev === 'result' && !first) return;
@@ -101,6 +133,10 @@ export class Palm extends Base {
     this.but = [0, 0]; this.wob = .6;
   }
   tick(dt, t) {
+    if (this.phy) this.tickPhy(dt); else this.tickSimple(dt, t);
+    this.regarde(dt, t);
+  }
+  tickSimple(dt, t) {
     const n = this.live.length, bal = this.ph === 'balance', st = this.step();
     this.h = damp(this.h, n * st, 4, dt);
     if (bal) { const p = this.pos(), v = this.mine ? 60 : 9; this.lx = damp(this.lx, p.x, v, dt); this.lz = damp(this.lz, p.z, v, dt); this.sw.position.set(this.lx, n * st + HAUT, this.lz); }
@@ -123,11 +159,14 @@ export class Palm extends Base {
       if (o.flat) o.c.quaternion.slerp(o.flat, 1 - Math.exp(-12 * dt));
     }
     for (const o of this.loose) if (!o.on && o.flat) o.c.quaternion.slerp(o.flat, 1 - Math.exp(-12 * dt));
+  }
+  regarde(dt, t) {
+    const bal = this.ph === 'balance', sol = this.loose.length || this.tombe;
     /* pendant la pose on se penche au-dessus du tas ; après une chute, on recule pour voir la table */
-    if (!bal) this.vue = Math.max(0, this.vue - dt); this.k = damp(this.k, bal || this.vue > 0 ? 1 : 0, 5, dt); this.zoom = damp(this.zoom || 0, this.loose.length && !bal ? 1 : 0, 3, dt);
+    if (!bal) this.vue = Math.max(0, this.vue - dt); this.k = damp(this.k, bal || this.vue > 0 ? 1 : 0, 5, dt); this.zoom = damp(this.zoom || 0, sol && !bal ? 1 : 0, 3, dt);
     const k = this.k, m = T.MathUtils.lerp; this.dir.set(0, m(.42, 1.25, k), 1).normalize(); this.sway = .16 * (1 - k);
     this.fit = [m(3.55 + this.zoom * .7, 2.45, k), m(3.1 + this.zoom * .75, 2.2, k)]; this.look.y = m(2.35 + this.h * .75 - this.zoom * .8, BOTTLE_TOP + this.h, k);
-    this.dust.drift(t); this.busy = bal || this.vue > 0 || k > .01 || this.wob > .02 || Math.hypot(...this.lv) > .02 || this.loose.some(o => o.on) || this.live.some(c => c.drop != null);
+    this.dust.drift(t); this.busy = bal || !!this.m || this.vue > 0 || k > .01 || this.wob > .02 || Math.hypot(...this.lv) > .02 || this.loose.some(o => o.on) || this.live.some(c => c.drop != null);
   }
 }
 

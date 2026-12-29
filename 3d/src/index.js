@@ -67,6 +67,8 @@ const D3 = window.D3 = {
   avance(s) { for (let i = 0; act && i < s * 30; i++) act.tick(1 / 30, performance.now() / 1000 + i / 30); size = ''; if (slot) draw(1 / 30, performance.now() / 1000 + s); },
   tap() { if (act && act.tap) act.tap(); },
   glisse(dx, dy) { return act && act.glisse && slot ? act.glisse(dx, dy, slot.getBoundingClientRect().height || 1) : [0, 0]; },
+  /* Gestes propres à une scène : D3.fait('lance') */
+  fait(nom, ...a) { return act && act[nom] ? act[nom](...a) : null; },
   /* Portrait d'un cheval, rendu une fois puis gardé en image */
   _ic: {},
   horse(i) {

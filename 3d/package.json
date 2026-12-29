@@ -2,7 +2,14 @@
   "name": "drinkin-3d",
   "private": true,
   "description": "Moteur 3D (Three.js) de Drinkin — compile vers ../demo/scene3d.js",
-  "scripts": { "build": "esbuild src/index.js --bundle --minify --format=iife --target=es2019 --legal-comments=eof --outfile=../demo/scene3d.js && node version.js" },
-  "dependencies": { "three": "0.170.0" },
-  "devDependencies": { "esbuild": "^0.25.0" }
+  "scripts": {
+    "build": "node build.js"
+  },
+  "dependencies": {
+    "@dimforge/rapier3d-deterministic-compat": "0.19.3",
+    "three": "0.170.0"
+  },
+  "devDependencies": {
+    "esbuild": "^0.25.0"
+  }
 }

@@ -145,6 +145,7 @@ export function makeBottle(level = .8) {
   const lathe = (p, m, y) => { const o = new T.Mesh(new T.LatheGeometry(p, 44), m); o.position.y = y; o.castShadow = true; g.add(o); return o; };
   lathe([V(.2, 0), V(.225, .01), V(.225, .07), V(.2, .08)], gold(), 2.44);
   lathe(smoothProfile([[.19, 0], [.25, .012], [.262, .05], [.262, .2], [.25, .3], [.2, .325], [.001, .33]], 26), clay('#F2A33A', { roughness: .42 }), 2.53);
+  const pivot = g.cork = new T.Group(), bou = g.children[g.children.length - 1]; pivot.position.y = 2.56; pivot.add(bou); bou.position.y = -.03; g.add(pivot);   // le bouchon s'articule dans le goulot
   /* étiquette dorée : un métal découpé par le dessin */
   const alpha = canvasTex(512, 400, (c, w, h) => {
     c.fillStyle = '#000'; c.fillRect(0, 0, w, h); c.strokeStyle = c.fillStyle = '#fff';
