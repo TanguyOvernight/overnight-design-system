@@ -75,6 +75,16 @@
   .ftd-k span{display:flex;gap:4px;} .ftd-k i,.ftd-leg i{width:7px;height:7px;border-radius:50%;background:#6A4BE0;}
   .ftd-k:disabled i{background:rgba(255,255,255,.3);} #app .ftd-k i.t,.ftd-leg i{background:#F0463A;} #app .ftd-k:disabled i.t{opacity:.6;}
   .ftd-leg{display:flex;align-items:center;justify-content:center;gap:7px;font-size:13px;margin-top:12px;}
+  .tb-tab{display:flex;justify-content:center;gap:8px;width:100%;}
+  .tb-col{flex:1 1 0;min-width:0;max-width:96px;display:flex;flex-direction:column;align-items:center;gap:6px;}
+  .tb-col b{font-family:var(--f);font-weight:800;font-size:13px;color:#fff;max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;}
+  .tb-col i{font-family:var(--b);font-style:normal;font-weight:700;font-size:12.5px;color:rgba(255,255,255,.82);white-space:nowrap;}
+  .tb-vide{border-radius:9px;background:rgba(10,4,44,.22);flex:none;}
+  .tb-main{display:flex;justify-content:center;gap:8px;padding:14px 0 22px;}
+  #app .tb-main button{padding:0;background:none;border-radius:9px;transition:transform .12s;} #app .tb-main button.on{transform:translateY(-14px);}
+  .tb-dit{font-family:var(--d);font-weight:800;font-size:21px;color:#fff;text-align:center;line-height:1.25;text-wrap:balance;}
+  .tb-num{display:flex;justify-content:center;gap:10px;} #app .tb-num .chip{width:54px;height:58px;font-family:var(--d);font-weight:800;font-size:24px;color:#fff;} #app .tb-num .chip:disabled{background:rgba(255,255,255,.06);color:rgba(255,255,255,.3);box-shadow:none;cursor:default;}
+  .tb-bil{display:flex;align-items:center;gap:12px;padding:9px 4px;} .tb-bil div:nth-child(2){flex:1;min-width:0;} .tb-bil b{font-family:var(--f);font-weight:800;font-size:16px;color:#fff;display:block;} .tb-bil i{font-family:var(--b);font-style:normal;font-weight:600;font-size:13px;color:rgba(255,255,255,.82);} .tb-bil strong{font-family:var(--d);font-weight:800;font-size:17px;text-align:right;flex:none;}
   .pad{position:relative;z-index:1;padding:max(20px,var(--sat)) 20px calc(20px + var(--sab));flex:1;display:flex;flex-direction:column;min-height:0;}
   h1{font-family:var(--d);font-weight:800;letter-spacing:-.4px;line-height:1.05;}
   h2{font-family:var(--d);font-weight:700;letter-spacing:-.2px;line-height:1.15;}
@@ -972,6 +982,7 @@ const GAMES = [
  {id:'ftd', nom:'Fuck the Dealer', desc:'Devine la carte du dealer en 2 essais.', t:'F', col:'#E0563E'},
  {id:'pmu', nom:'PMU', desc:'Parie sur ton enseigne et gagne la course.', t:'P', col:'#F0A93C'},
  {id:'purple', nom:'Purple', desc:'Rouge, noir ou purple ?', t:'P', col:'#8B5CF6'},
+ {id:'tarot', nom:'Tarot belge', desc:'Annonce tes plis, tiens parole. De 2 à 5 joueurs.', t:'T', col:'#C23B6B'},
  {id:'vob', nom:'Action ou Vérité', desc:'Réponds, fais le gage, ou bois.', t:'A', col:'#FF6F6F'},
  {id:'jamais', nom:"Je n'ai jamais", desc:"Avoue si tu l'as déjà fait… ou bois.", t:'J', col:'#46C2B0'},
  {id:'echelle', nom:"C'est un 10 mais…", desc:'Fais deviner la note, de 1 à 10.', t:'10', img:'dix', col:'#4F86E0'},
@@ -1103,7 +1114,7 @@ SCREENS.hub = () => `<div class="pad fade">
   </div>
   <div class="panel" style="padding:10px;flex:1;overflow:auto;min-height:0;">
     <div class="cap" style="color:var(--purple);padding:8px 8px 4px;">Jeux de cartes</div>
-    ${GAMES.filter(g=>['bus','palmier','ftd','pmu','purple','echelle'].includes(g.id)).map((g,i)=>gameRow(g,i)).join('')}
+    ${GAMES.filter(g=>['bus','palmier','ftd','pmu','purple','tarot','echelle'].includes(g.id)).map((g,i)=>gameRow(g,i)).join('')}
     <div class="cap" style="color:var(--purple);padding:16px 8px 4px;">Jeux de questions</div>
     ${GAMES.filter(g=>['vob','jamais','pref'].includes(g.id)).map((g,i)=>gameRow(g,i)).join('')}
   </div>
@@ -1184,6 +1195,7 @@ function quoiFaire(moi){
   if(sc==='bus' && g.phase==='pyr' && g.pyr){ if(g.pyr.sub==='target') return moi?'à qui tu donnes ?':'choisit sa victime'; if(g.pyr.sub==='verdict') return moi?'tu bois ou tu accuses ?':'décide s’il y a bluff'; }
   if(sc==='bus' && g.phase==='memo') return moi?'mémorise tes cartes':'mémorise ses cartes';
   if(sc==='echelle' && !mj && (g.phase==='vu'||g.phase==='guess')) return moi?(g.phase==='vu'?'valide quand '+esc(cur().name)+' a deviné':'entre le chiffre de '+esc(cur().name)):'note la réponse de '+esc(cur().name);
+  if(sc==='tarot'){ const t={annonce:['annonce tes plis','annonce ses plis'],jeu:['pose une carte','pose une carte'],excuse:['combien vaut ton Excuse ?','choisit la valeur de l’Excuse'],pli:['tu ramasses le pli','ramasse le pli'],bilan:['à toi de distribuer les cartes','distribue les cartes']}[g.phase]; return t?t[moi?0:1]:''; }
   if(mj) return Room.isHost ? 'tu pilotes' : (moi?'réponds à voix haute':'');
   return moi?'à toi de jouer':'';
 }
@@ -2245,9 +2257,172 @@ function prefVote(i){
 }
 function prefNext(){ if(S.game.phase!=='result') return; nextTurn(); prefPick(); render(); }
 
+/* ============================ TAROT BELGE ============================
+   Les 22 atouts seulement (0 = l'Excuse). On annonce son nombre de plis, l'atout le plus
+   fort ramasse. À la manche à une carte, chacun voit celles des autres, jamais la sienne.
+   S.turn = toujours celui qui doit agir. g.n est figé au départ : un joueur arrivé en
+   cours de partie attend la suivante. */
+const TAROT_MAX=5;
+const tbCol=v=>v===0?'#6C4FE0':v<6?'#2BA17C':v<11?'#3D7BE0':v<16?'#7B57F2':v<21?'#E0563E':'#D9940F';
+function atoutHTML(v,w,h,eteint){
+  const col=tbCol(v), edge=Math.max(2,Math.round(w*.045));
+  let art='';
+  if(v===0) art='<path d="M58 22a30 30 0 1 0 20 50A34 34 0 0 1 58 22z"/><path d="M76 24c1.4 7 3.4 9 10 10.500c-6.600 1.500-8.600 3.500-10 10.500c-1.400-7-3.400-9-10-10.500c6.600-1.500 8.600-3.500 10-10.500z"/>';
+  else{ // une rosace par atout : autant de pétales que sa valeur
+    const l=v<3?15:Math.min(15,95/v);
+    for(let i=0;i<v;i++) art+=`<ellipse cx="50" cy="27" rx="${(l/2).toFixed(1)}" ry="17" transform="rotate(${(i*360/v).toFixed(1)} 50 50)"/>`;
+    art+=`<circle cx="50" cy="50" r="${v<3?9:7}"/>`;
+  }
+  return `<div style="position:relative;width:${w}px;height:${h}px;border-radius:${Math.round(w*.13)}px;background:linear-gradient(157deg,#FFFFFF,#F1EDFB);box-shadow:0 ${edge}px 0 #CDC5E8,0 ${Math.round(w*.14)}px ${Math.round(w*.24)}px rgba(24,12,62,.32);overflow:hidden;flex:none;color:${col};${eteint?'opacity:.5;':''}" role="img" aria-label="${v===0?'L’Excuse':'Atout '+v}">
+    <div style="position:absolute;top:${Math.round(h*.05)}px;left:0;right:0;text-align:center;font-family:var(--d);font-weight:800;line-height:1;font-size:${Math.round(w*(v===0?.25:.5))}px;${v===0?`padding-top:${Math.round(h*.07)}px;`:''}">${v===0?'Excuse':v}</div>
+    <svg viewBox="0 0 100 100" fill="currentColor" style="position:absolute;left:14%;width:72%;bottom:${Math.round(h*.07)}px;display:block;">${art}</svg></div>`;
+}
+const tbS=n=>n+' gorgée'+(n>1?'s':'');
+const tbPlis=n=>n+' pli'+(n>1?'s':'');
+/* Assez de cartes pour tout le monde ? Sinon on l'explique au lieu de lancer. */
+function tarotPlaces(){
+  const n=(Room.active?Room.players:S.players).length; if(n>=2 && n<=TAROT_MAX) return true;
+  setTimeout(()=>showModal({title:n<2?'Il manque du monde':'Vous êtes trop nombreux', msg:n<2?'Le Tarot belge se joue à partir de 2 joueurs.':`Le Tarot belge se joue à ${TAROT_MAX} maximum : il n’y a que 22 cartes, et vous êtes ${n}.`, cta:'Choisir un autre jeu'}),60);
+  return false;
+}
+function startTarot(){
+  if(!tarotPlaces()){ go('hub'); return; }
+  const n=S.players.length; if(S.turn>=n) S.turn=0;
+  S.game={phase:'setup', n, max:n>4?4:5, nb:n>4?4:5, donneur:S.turn, mains:[], ann:[], plis:[], pli:[], bilan:null};
+  S.tbVu=null; S.tbSel=null; go('tarot');
+}
+const tbFront=()=>S.game.nb===1;
+const tbSomme=()=>S.game.ann.reduce((a,x)=>a+(x==null?0:x),0);
+// Le dernier à parler ne peut pas faire tomber le total juste : quelqu'un se trompera forcément
+function tbInterdit(){ const g=S.game; return g.ann.filter(x=>x!=null).length===g.n-1 ? g.nb-tbSomme() : -1; }
+function tarotDonner(){
+  const g=S.game; if(!g||(g.phase!=='setup'&&g.phase!=='bilan')||(g.phase==='bilan'&&g.nb===1)) return;
+  if(g.phase==='bilan'){ g.nb--; g.donneur=(g.donneur+1)%g.n; }
+  const paquet=shuffle(Array.from({length:22},(_,i)=>i));
+  g.mains=Array.from({length:g.n},()=>paquet.splice(0,g.nb).sort((a,b)=>a-b));
+  g.ann=Array(g.n).fill(null); g.plis=Array(g.n).fill(0); g.pli=[]; g.bilan=null;
+  g.phase='annonce'; S.turn=(g.donneur+1)%g.n; haptic('tap'); render();
+}
+function tarotAnnonce(k){
+  const g=S.game; if(!g||g.phase!=='annonce'||!(k>=0&&k<=g.nb)||k===tbInterdit()) return;
+  g.ann[S.turn]=k; haptic('tap'); S.turn=(S.turn+1)%g.n;
+  if(g.ann.every(x=>x!=null)){
+    if(tbFront()){   // tout le monde retourne sa carte en même temps
+      for(let i=0;i<g.n;i++){ const j=(g.donneur+1+i)%g.n, v=g.mains[j][0]; g.pli.push({i:j,v,f:v===0?null:v}); g.mains[j]=[]; }
+      const ex=g.pli.find(c=>c.v===0);
+      if(ex){ g.phase='excuse'; S.turn=ex.i; } else tbTranche();
+    } else g.phase='jeu';
+  }
+  render();
+}
+function tbTranche(){
+  const g=S.game, w=g.pli.reduce((a,c)=>c.f>a.f?c:a);
+  g.plis[w.i]++; g.phase='pli'; S.turn=w.i; S.tbT=Date.now();
+}
+function tarotPoser(v,f){
+  const g=S.game; if(!g||g.phase!=='jeu') return;
+  const m=g.mains[S.turn], k=m.indexOf(v); if(k<0||(v===0&&f!==0&&f!==22)) return;
+  m.splice(k,1); g.pli.push({i:S.turn,v,f:v===0?f:v}); haptic('tap');
+  if(g.pli.length===g.n) tbTranche(); else S.turn=(S.turn+1)%g.n;
+  render();
+}
+function tarotExcuse(f){
+  const g=S.game; if(!g||g.phase!=='excuse'||(f!==0&&f!==22)) return;
+  g.pli.find(c=>c.v===0).f=f; haptic('tap'); tbTranche(); render();
+}
+function tarotRamasser(){
+  const g=S.game; if(!g||g.phase!=='pli'||Date.now()-(S.tbT||0)<500) return;   // un double-tap ne doit pas faire sauter le pli
+  g.pli=[]; haptic('tap');
+  if(g.mains.some(m=>m.length)){ g.phase='jeu'; render(); return; }
+  const x=tbFront()?2:1;
+  g.bilan=g.ann.map((a,i)=>({a, p:g.plis[i], bois:Math.abs(a-g.plis[i])*x, donne:a===g.plis[i]?a*x:0}));
+  g.bilan.forEach((b,i)=>{ if(b.bois) drink(i,b.bois); });
+  g.phase='bilan'; S.turn=(g.donneur+1)%g.n; render();
+}
+function tarotFin(){ go('scores'); render(); fireworks(); }
+function tarotRejouer(){ startTarot(); }
+// Joueur déconnecté : on joue à sa place le coup le plus simple
+function tarotAuto(){
+  const g=S.game; S.tbT=0;
+  if(g.phase==='annonce') tarotAnnonce(tbInterdit()===0?1:0);
+  else if(g.phase==='jeu') tarotPoser(g.mains[S.turn][0],0);
+  else if(g.phase==='excuse') tarotExcuse(0);
+  else if(g.phase==='pli') tarotRamasser();
+  else if(g.phase==='bilan'&&g.nb===1) tarotRejouer();
+  else tarotDonner();
+}
+/* --- Affichage --- */
+const tbCle=()=>{ const g=S.game; return [g.nb,g.phase,S.turn,g.mains[S.turn]&&g.mains[S.turn].length].join('-'); };
+function tarotVoir(){ S.tbVu=tbCle(); haptic('tap'); render(); }
+function tarotSel(v){ S.tbSel=v; haptic('tap'); render(); }
+function tbTable(moi){
+  const g=S.game, front=tbFront()&&g.phase==='annonce', gap=8, L=Math.min(innerWidth||390,460)-40;
+  const w=Math.round(Math.min((L-gap*(g.n-1))/g.n, front?96:78, (hJeu()-(front?440:430))/(front?1.6:2.4))), h=Math.round(w*1.55);
+  const gagne=g.phase==='pli'?S.turn:-1;
+  return `<div class="tb-tab">${S.players.slice(0,g.n).map((p,i)=>{
+    const c=g.pli.find(x=>x.i===i), a=g.ann[i];
+    const carte=front?(i===moi?cardBack(w,h,true):atoutHTML(g.mains[i][0],w,h)):c?atoutHTML(c.v,w,h,gagne>=0&&gagne!==i):`<div class="tb-vide" style="width:${w}px;height:${h}px;"></div>`;
+    return `<div class="tb-col">${avatar(p,36)}<b>${i===moi&&Room.active?'Toi':esc(p.name)}</b>${carte}<i style="margin-top:5px;">${a==null?'…':g.phase==='annonce'?tbPlis(a):g.plis[i]+' sur '+a}</i></div>`; }).join('')}</div>`;
+}
+function tbMain(moi,actif){
+  const g=S.game, m=g.mains[moi]||[]; if(!m.length) return '';
+  const L=Math.min(innerWidth||390,460)-40, w=Math.round(Math.min((L-8*(g.max-1))/g.max,78,(hJeu()-400)/3.200)), h=Math.round(w*1.55);
+  return `<div class="tb-main">${m.map(v=>actif?`<button onclick="tarotSel(${v})" class="${S.tbSel===v?'on':''}">${atoutHTML(v,w,h)}</button>`:atoutHTML(v,w,h)).join('')}</div>`;
+}
+SCREENS.tarot = () => {
+  const g=S.game, front=tbFront(), manche=g.max-g.nb+1;
+  const tete=gameHead('Tarot belge', g.phase==='setup'?`<div class="pill">${g.n} joueurs</div>`:`<div class="pill">${front?'Dernière':'Manche '+manche+'/'+g.max}</div>`);
+  const page=(mid,act,ban,main)=>`<div class="pad fade">${tete}${ban===undefined?turnBanner():ban}<div class="gamebody">${mid}</div>${main||''}${act||'<div style="height:60px;flex:none;"></div>'}</div>`;
+  if(g.phase==='setup'){
+    const regle=(t,d)=>`<div><b style="font-family:var(--d);font-size:18px;color:#fff;">${t}</b><div class="sub" style="font-size:14.5px;">${d}</div></div>`;
+    return page(`<div style="display:flex;justify-content:center;gap:10px;margin-bottom:12px;">${[0,14,21].map(v=>atoutHTML(v,66,102)).join('')}</div>
+      ${regle('Annonce','Tu dis combien de plis tu vas gagner. L’atout le plus fort ramasse le pli.')}
+      ${regle('Tiens parole','Tu bois une gorgée par pli d’écart. Si tu tombes juste, tu distribues autant de gorgées que de plis.')}
+      ${regle('Une carte de moins à chaque manche','À la dernière, tu vois la carte des autres mais pas la tienne, et les gorgées doublent.')}
+      ${regle('L’Excuse','Elle vaut 0 ou 22 : c’est toi qui choisis en la posant.')}`,
+      `<button class="btn primary" onclick="tarotDonner()">Distribuer les cartes</button>`, choixNote());
+  }
+  const moi=Room.active?S.players.findIndex(p=>p.pid===Room.me.pid):S.turn, actif=myTurn(), dedans=moi>=0&&moi<g.n;
+  // Un seul téléphone : on le fait passer avant de montrer une main
+  if(!Room.active && (g.phase==='annonce'||g.phase==='jeu') && S.tbVu!==tbCle()){
+    const p=cur();
+    return page(`${citedBanner(p,'Passe le téléphone à '+esc(p.name))}<div class="sub center" style="max-width:290px;align-self:center;">${front?'Tu vas voir la carte des autres. Personne ne te dit la tienne !':'Les autres ne regardent pas : ta main est secrète.'}</div>`,
+      `<button class="btn primary" onclick="tarotVoir()">${front?'Voir les cartes des autres':'Voir mes cartes'}</button>`,'');
+  }
+  if(g.phase==='bilan'){
+    const fin=g.nb===1;
+    return page(`<div>${g.bilan.map((b,i)=>{ const p=S.players[i]||GHOST;
+        return `<div class="tb-bil">${avatar(p,44)}<div><b>${esc(p.name)}</b><i>${tbPlis(b.a)} annoncé${b.a>1?'s':''}, ${b.p} gagné${b.p>1?'s':''}</i></div><strong style="color:${b.bois?'#FF9A8B':'#7BE8C0'};">${b.bois?'Boit '+tbS(b.bois):b.donne?'Distribue '+b.donne:'Tout juste'}</strong></div>`; }).join('')}</div>`,
+      fin?`<div class="row"><button class="btn" onclick="tarotRejouer()">Rejouer</button><button class="btn amber" onclick="tarotFin()">Classement</button></div>`
+         :`<button class="btn primary" onclick="tarotDonner()">Manche suivante : ${g.nb-1===1?'1 carte':(g.nb-1)+' cartes'}</button>`);
+  }
+  let dit='', act='';
+  if(g.phase==='annonce'){
+    const non=tbInterdit(), t=tbSomme();
+    dit=actif?(front?'Ta carte va-t-elle gagner ?':'Combien de plis vas-tu gagner ?'):(front&&dedans?'Ta carte reste cachée, même pour toi.':'');
+    if(actif) act=`${non>=0&&non<=g.nb?`<div class="sub center" style="font-size:13.5px;margin-bottom:10px;">Tu parles en dernier : ${non} interdit, le total tomberait juste.</div>`:''}
+      ${front?`<div class="row">${[1,0].map(k=>`<button class="btn ${k?'primary':''}" ${k===non?'disabled style="opacity:.35;"':`onclick="tarotAnnonce(${k})"`}>${k?'Oui, 1 pli':'Non, 0 pli'}</button>`).join('')}</div>`
+        :`<div class="tb-num">${Array.from({length:g.nb+1},(_,k)=>`<button class="chip" ${k===non?'disabled':`onclick="tarotAnnonce(${k})"`}>${k}</button>`).join('')}</div>`}`;
+  } else if(g.phase==='jeu'){
+    const v=(g.mains[S.turn]||[]).includes(S.tbSel)?S.tbSel:null;
+    if(actif) act=v===0?`<div class="row"><button class="btn" onclick="tarotPoser(0,0)">Elle vaut 0</button><button class="btn amber" onclick="tarotPoser(0,22)">Elle vaut 22</button></div>`
+      :`<button class="btn primary" ${v==null?'disabled style="opacity:.45;"':`onclick="tarotPoser(${v},${v})"`}>${v==null?'Choisis une carte':'Poser le '+v}</button>`;
+  } else if(g.phase==='excuse'){
+    dit=esc(cur().name)+' avait l’Excuse !';
+    if(actif) act=`<div class="row"><button class="btn" onclick="tarotExcuse(0)">Elle vaut 0</button><button class="btn amber" onclick="tarotExcuse(22)">Elle vaut 22</button></div>`;
+  } else {
+    const c=g.pli.find(x=>x.i===S.turn), ex=g.pli.find(x=>x.v===0);
+    dit=esc(cur().name)+' gagne le pli'+(c&&c.v===0?' avec l’Excuse à 22':ex&&ex.f===0?'. L’Excuse vaut 0.':'');
+    if(actif) act=`<button class="btn primary" onclick="tarotRamasser()">${g.mains.some(m=>m.length)?'Pli suivant':'Voir le résultat'}</button>`;
+  }
+  const main=!front&&dedans&&(Room.active||g.phase==='annonce'||g.phase==='jeu')?tbMain(moi,actif&&g.phase==='jeu'):'';
+  const attend=Room.active&&!dedans?'<div class="sub center">Tu joueras à la prochaine partie.</div>':'';
+  return page(`${tbTable(dedans?moi:-1)}${dit?`<div class="tb-dit">${dit}</div>`:''}${attend}`, act, undefined, main);
+};
+
 /* ============================ ROUTAGE ============================ */
 function startGame(id){
-  ({bus:startBus, purple:startPurple, ftd:startFtd, palmier:startPalmier, pmu:startPmu, echelle:startEchelle, tape:startTape, vob:startVob, jamais:startJamais, pref:startPref})[id]();
+  ({bus:startBus, purple:startPurple, ftd:startFtd, palmier:startPalmier, pmu:startPmu, echelle:startEchelle, tape:startTape, tarot:startTarot, vob:startVob, jamais:startJamais, pref:startPref})[id]();
 }
 function addPlayer(){ const n=(S.nameDraft||'').trim(); if(!n)return; haptic('tap'); S.players.push({name:n.slice(0,16), color:COLORS[S.players.length%COLORS.length], gorgees:0}); S.justAdded=S.players.length-1; S.nameDraft=''; saveSession(); render(); S.justAdded=null; const i=document.getElementById('nm'); if(i){ i.focus(); const f=i.closest('.su-sheet'); if(f) f.scrollTop=f.scrollHeight; } }
 function rmPlayer(i){ S.justAdded=null; S.players.splice(i,1); saveSession(); render(); }
@@ -2456,7 +2631,7 @@ function postRender(){
   // 3) « +N gorgées » flottant quand un score monte
   const snap={}; S.players.forEach(pl=>{ snap[pl.pid||pl.name]=pl.gorgees||0; });
   const old=window.__scoreSnap||null, memeEcran=window.__scoreEcran===S.screen;
-  if(old && memeEcran && enJeu){
+  if(old && memeEcran && enJeu && S.screen!=='tarot'){   // au Tarot, le bilan dit déjà qui boit quoi
     let spawns=0;
     S.players.forEach(pl=>{
       const k=pl.pid||pl.name, d=(pl.gorgees||0)-(old[k]!=null?old[k]:(pl.gorgees||0));
@@ -2583,7 +2758,7 @@ const NET_ACTIONS = ['busGuess','busNext','busSetMode','palmierTirer','palmierBa
   'purpleGuess','purpleNext','echelleTirer','echelleSetGuess','echelleToGuess','echelleReveal',
   'echelleNext','vobAns','vobSetCat','vobSetCount','jamaisAns','prefVote','prefNext','startGame',
   'chooseGame','pickControl','launchPending','skipTurn','pmuMise','pmuStartRace','busChoosePyr','busPyrFlip','busPyrEnd',
-  'busMemoShow','busMemoNext','pyrClaim','pyrTarget','pyrVerdict'];
+  'tarotDonner','tarotAnnonce','tarotPoser','tarotExcuse','tarotRamasser','tarotFin','tarotRejouer','busMemoShow','busMemoNext','pyrClaim','pyrTarget','pyrVerdict'];
 const ORIG = {};
 // Actions que l'hôte garde en permanence, même quand ce n'est pas son tour
 const HOTE_LIBRE = ['startGame','chooseGame','pickControl','launchPending','skipTurn','palmSetRules','pyrClaim','pyrTarget','pyrVerdict'];
@@ -2790,8 +2965,9 @@ function netJoin(){
 const CONTROL_HINT = { vob:'host', jamais:'host', echelle:'host',
                        pref:'turn', bus:'turn', palmier:'turn', ftd:'turn', purple:'turn' };
 // Jeux sans choix de pilotage : le MJ mène la course, chacun garde ses actions perso
-const CONTROL_FORCE = { pmu:'host' };
+const CONTROL_FORCE = { pmu:'host', tarot:'turn' };
 function chooseGame(id){
+  if(id==='tarot' && (!Room.active || Room.isHost) && !tarotPlaces()) return;
   if(!Room.active) return startGame(id);        // un seul téléphone : rien à demander
   if(!Room.isHost) return;                      // seul l'hôte lance
   if(CONTROL_FORCE[id]){ S.net.control = CONTROL_FORCE[id]; return startGame(id); }
@@ -2927,6 +3103,7 @@ function actorGone(){
 function skipTurn(){
   const g=S.game;
   S.reveal=null;
+  if(S.screen==='tarot' && g){ tarotAuto(); return; }   // ses cartes jouent pour lui, la manche continue
   if(S.screen==='pref' && g) prefPick();
   if(S.screen==='ftd' && g) ftdCarte(g.deck, g.tombees);
   if(S.screen==='pmu' && g && g.phase==='bet'){ pmuChoose(0); return; }
