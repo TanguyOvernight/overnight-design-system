@@ -9,7 +9,7 @@
 <meta name="apple-mobile-web-app-capable" content="yes" />
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
 <meta name="apple-mobile-web-app-title" content="Drinkeur" />
-<link rel="preload" as="script" href="scene3d.js?v=99e53ef3" />
+<link rel="preload" as="script" href="scene3d.js?v=3ff36fcd" />
 <link rel="manifest" href="manifest.webmanifest" />
 <link rel="apple-touch-icon" href="assets/icon-192.png" />
 <link rel="icon" href="assets/icon-192.png" />
@@ -51,11 +51,14 @@
   html,body{height:100%;min-height:100%;}
   /* App installée sur iPhone : iOS annonce une page plus courte que l'écran (--trou = ce qui manque).
      On dessine sur tout l'écran, mais les boutons restent au-dessus de --trou. Voir caleEcran(). */
-  :root{--trou:0px;--ecran:100dvh;--sab:env(safe-area-inset-bottom,0px);}
+  :root{--sat:env(safe-area-inset-top,0px);--trou:0px;--ecran:100dvh;--sab:env(safe-area-inset-bottom,0px);}
+  /* App installée : iOS floute aussi une bande sous l'heure, plus bas que la zone annoncée */
+  html.installee{--sat:calc(env(safe-area-inset-top,0px) + 34px);}
+  html.installee .pbet-note{display:none;}
   html.courte{--sab:max(env(safe-area-inset-bottom,0px),var(--trou));background:#17074C !important;overscroll-behavior:none;}
   html.courte #app{position:fixed;top:0;left:0;right:0;margin:0 auto;height:var(--ecran);min-height:0;}
   html.courte #splash,html.courte .net-loader{bottom:calc(-1 * var(--trou));}
-  #sonde{position:fixed;visibility:hidden;pointer-events:none;width:0;padding:max(20px,env(safe-area-inset-top)) 0 calc(20px + var(--sab));}
+  #sonde{position:fixed;visibility:hidden;pointer-events:none;width:0;padding:max(20px,var(--sat)) 0 calc(20px + var(--sab));}
   /* Couleur de fond solide = iOS Safari teinte la status bar + la barre du bas en violet (plus de blanc) */
   html{height:100%;background:#241064;
     background-image:linear-gradient(180deg,#2A1375 0%,#34108D 45%,#18084F 100%);
@@ -66,7 +69,7 @@
     linear-gradient(0deg,#18084F var(--trou),rgba(24,8,79,0) calc(var(--trou) + 84px)),
     radial-gradient(120% 55% at 50% 12%,rgba(123,87,242,.26),transparent 62%);
     color:#fff;display:flex;flex-direction:column;overflow:hidden;}
-  .pad{position:relative;z-index:1;padding:max(20px,env(safe-area-inset-top)) 20px calc(20px + var(--sab));flex:1;display:flex;flex-direction:column;min-height:0;}
+  .pad{position:relative;z-index:1;padding:max(20px,var(--sat)) 20px calc(20px + var(--sab));flex:1;display:flex;flex-direction:column;min-height:0;}
   h1{font-family:var(--d);font-weight:800;letter-spacing:-.4px;line-height:1.05;}
   h2{font-family:var(--d);font-weight:700;letter-spacing:-.2px;line-height:1.15;}
   .cap{font-family:var(--b);font-weight:700;letter-spacing:1.5px;text-transform:uppercase;font-size:11px;color:rgba(255,255,255,.6);}
@@ -184,7 +187,7 @@
   .ovl-card p{font-family:var(--b);font-weight:600;font-size:15px;color:rgba(255,255,255,.85);margin-top:10px;line-height:1.5;}
   @media (prefers-reduced-motion:reduce){.ovl,.ovl-card{animation:none !important;}}
   /* Toast « À toi de jouer » : annonce ton tour sur TON téléphone (mode en ligne) */
-  .turn-toast{position:absolute;top:calc(16px + env(safe-area-inset-top));left:50%;transform:translate(-50%,0);z-index:75;display:flex;align-items:center;gap:11px;padding:10px 20px 10px 10px;border-radius:999px;background:linear-gradient(180deg,#FFE370,#F0A92A);color:#3A2A06;font-family:var(--d);font-weight:800;font-size:17px;box-shadow:0 5px 0 #C07C10,0 18px 34px rgba(0,0,0,.45),inset 0 2px 0 rgba(255,255,255,.45);pointer-events:none;animation:toastIn .45s cubic-bezier(.2,1.3,.5,1),toastOut .3s ease 2s forwards;}
+  .turn-toast{position:absolute;top:calc(16px + var(--sat));left:50%;transform:translate(-50%,0);z-index:75;display:flex;align-items:center;gap:11px;padding:10px 20px 10px 10px;border-radius:999px;background:linear-gradient(180deg,#FFE370,#F0A92A);color:#3A2A06;font-family:var(--d);font-weight:800;font-size:17px;box-shadow:0 5px 0 #C07C10,0 18px 34px rgba(0,0,0,.45),inset 0 2px 0 rgba(255,255,255,.45);pointer-events:none;animation:toastIn .45s cubic-bezier(.2,1.3,.5,1),toastOut .3s ease 2s forwards;}
   @keyframes toastIn{0%{opacity:0;transform:translate(-50%,-22px) scale(.8);}60%{transform:translate(-50%,4px) scale(1.04);}100%{opacity:1;transform:translate(-50%,0) scale(1);}}
   @keyframes toastOut{to{opacity:0;transform:translate(-50%,-14px) scale(.9);}}
   /* « +N » flottant quand quelqu'un boit : les gorgées ont enfin un poids visuel */
@@ -198,7 +201,7 @@
   /* Scène d'accueil codée (HTML/CSS/SVG, zéro image) */
   .home-scene{position:absolute;left:50%;top:40%;width:372px;height:332px;transform:translateX(-50%);transform-origin:top center;pointer-events:none;}
   @media (max-height:760px){ .home-scene{transform:translateX(-50%) scale(.76);top:35%;} }
-  .home-logo{position:absolute;top:max(48px,env(safe-area-inset-top));left:0;right:0;text-align:center;z-index:1;pointer-events:none;}
+  .home-logo{position:absolute;top:max(48px,var(--sat));left:0;right:0;text-align:center;z-index:1;pointer-events:none;}
   @keyframes twinkle{0%,100%{opacity:var(--o,.5);}50%{opacity:.12;}}
   @keyframes floatSlow{0%,100%{transform:translateY(0);}50%{transform:translateY(-7px);}}
   @keyframes bubbleUp{0%{transform:translateY(0);opacity:0;}12%{opacity:.85;}88%{opacity:.7;}100%{transform:translateY(-96px);opacity:0;}}
@@ -243,7 +246,7 @@
   #app.kbopen .su-cta{opacity:0;pointer-events:none;transform:translateY(60px);}
   /* Optimisation petits écrans (iPhone SE, etc.) : on resserre les marges pour que tout tienne sans coupe */
   @media (max-height:720px){
-    .pad{padding-top:max(12px,env(safe-area-inset-top));padding-bottom:calc(12px + var(--sab));padding-left:16px;padding-right:16px;}
+    .pad{padding-top:max(12px,var(--sat));padding-bottom:calc(12px + var(--sab));padding-left:16px;padding-right:16px;}
     .hdr{margin-bottom:9px;}
     .btn{min-height:54px;font-size:16px;}
     .btn.sm{min-height:46px;}
@@ -289,6 +292,8 @@ function caleEcran(){
   const r=document.documentElement; r.classList.toggle('courte',g>0); r.style.setProperty('--trou',g+'px'); r.style.setProperty('--ecran',g?(innerHeight+g)+'px':'100dvh');
   return true;
 }
+{ const p=document.getElementById('sonde');   // seulement avec une encoche : sans elle, pas de flou
+  if(navigator.standalone===true && p && parseFloat(getComputedStyle(p).paddingTop)>40) document.documentElement.classList.add('installee'); }
 caleEcran();
 ['resize','orientationchange','pageshow'].forEach(n=>addEventListener(n,()=>setTimeout(()=>{ if(caleEcran() && !NON_GAME_SCREENS.includes(S.screen)) render(); },60)));
 /* Hauteur équivalente d'un écran sans encoche : ce dont les jeux disposent vraiment */
@@ -957,10 +962,10 @@ function pleinEcranAide(){
 function btnPleinEcran(){
   if(appInstallee()) return '';
   const d=enPleinEcran()?'M9 4v5H4M15 4v5h5M9 20v-5H4M15 20v-5h5':'M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5';
-  return `<button onclick="pleinEcran()" aria-label="${enPleinEcran()?'Quitter le plein écran':'Plein écran'}" style="position:absolute;z-index:5;top:max(20px,env(safe-area-inset-top));right:20px;width:44px;height:44px;border-radius:15px;border:1px solid rgba(255,255,255,.2);background:rgba(255,255,255,.12);display:flex;align-items:center;justify-content:center;cursor:pointer;"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="${d}"/></svg></button>`;
+  return `<button onclick="pleinEcran()" aria-label="${enPleinEcran()?'Quitter le plein écran':'Plein écran'}" style="position:absolute;z-index:5;top:max(20px,var(--sat));right:20px;width:44px;height:44px;border-radius:15px;border:1px solid rgba(255,255,255,.2);background:rgba(255,255,255,.12);display:flex;align-items:center;justify-content:center;cursor:pointer;"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="${d}"/></svg></button>`;
 }
 SCREENS.home = () => `<div class="fade" style="position:absolute;inset:0;${on3d()?'':NIGHT}">
-  ${on3d()?`<div data-s3d="home" onclick="homeTap()" role="img" aria-label="Drinkeur" style="position:absolute;left:0;right:0;bottom:calc(var(--trou) * 1.5);top:max(0px,calc(env(safe-area-inset-top) - 24px));"></div>`:`<div style="position:absolute;inset:0;">${homeScene()}</div>`}
+  ${on3d()?`<div data-s3d="home" onclick="homeTap()" role="img" aria-label="Drinkeur" style="position:absolute;left:0;right:0;bottom:calc(var(--trou) * 1.5);top:max(0px,calc(var(--sat) - 24px));"></div>`:`<div style="position:absolute;inset:0;">${homeScene()}</div>`}
   <div style="z-index:4;position:absolute;left:0;right:0;top:0;height:7%;background:linear-gradient(180deg,#2A1375 0%,rgba(42,19,117,.55) 45%,rgba(42,19,117,0) 100%);pointer-events:none;"></div>
   <div style="z-index:4;position:absolute;left:0;right:0;bottom:0;height:34%;background:linear-gradient(180deg,rgba(42,19,117,0) 0%,rgba(36,15,100,.5) 45%,rgba(26,10,84,.9) 80%,#18084F calc(100% - var(--trou)));pointer-events:none;"></div>
 
@@ -983,15 +988,15 @@ SCREENS.setup = () => {
     <b style="flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-family:var(--f);font-size:20px;font-weight:800;color:#fff;">${p.name}</b>
     <button onclick="rmPlayer(${i})" style="width:38px;height:38px;border-radius:50%;background:rgba(255,255,255,.18);color:#fff;font-size:22px;font-weight:900;border:none;flex:none;cursor:pointer;">×</button></div>`;
   return `<div class="fade night-bg" style="position:absolute;inset:0;${NIGHT}">
-    <button onclick="go('home')" style="position:absolute;top:max(20px,env(safe-area-inset-top));left:20px;${ROUNDBTN}">${CHEV}</button>
-    <div class="su-hide" style="position:absolute;top:max(20px,env(safe-area-inset-top));left:68px;right:68px;height:44px;display:flex;flex-direction:column;justify-content:center;text-align:center;">
+    <button onclick="go('home')" style="position:absolute;top:max(20px,var(--sat));left:20px;${ROUNDBTN}">${CHEV}</button>
+    <div class="su-hide" style="position:absolute;top:max(20px,var(--sat));left:68px;right:68px;height:44px;display:flex;flex-direction:column;justify-content:center;text-align:center;">
       <div style="font-family:var(--d);font-size:13px;line-height:1.2;font-weight:800;letter-spacing:.5px;color:#F472D6;text-transform:uppercase;">Party mode</div>
       <div style="font-family:var(--d);font-size:22px;line-height:1.2;font-weight:800;color:#fff;text-transform:uppercase;white-space:nowrap;">Ajoute les joueurs</div></div>
     <div class="su-hide" style="position:absolute;bottom:var(--trou);left:0;right:0;height:270px;pointer-events:none;overflow:hidden;">
       <div style="position:absolute;left:-34px;bottom:0;opacity:.22;">${svgPalm(250,false,'#8B6BEE')}</div>
       <div style="position:absolute;right:-40px;bottom:-20px;opacity:.16;">${svgPalm(200,true,'#8B6BEE')}</div>
     </div>
-    <div class="su-sheet" data-keep="setup" style="position:absolute;left:0;right:0;top:calc(max(20px,env(safe-area-inset-top)) + 60px);bottom:0;border-radius:38px 38px 0 0;background:linear-gradient(180deg,rgba(112,73,220,.45),rgba(38,18,105,.28));box-shadow:inset 0 1px 0 rgba(255,255,255,.16),0 -10px 30px rgba(0,0,0,.12);border:1px solid rgba(255,255,255,.10);border-bottom:none;padding:22px 20px calc(112px + var(--sab));overflow-y:auto;-webkit-overflow-scrolling:touch;">
+    <div class="su-sheet" data-keep="setup" style="position:absolute;left:0;right:0;top:calc(max(20px,var(--sat)) + 60px);bottom:0;border-radius:38px 38px 0 0;background:linear-gradient(180deg,rgba(112,73,220,.45),rgba(38,18,105,.28));box-shadow:inset 0 1px 0 rgba(255,255,255,.16),0 -10px 30px rgba(0,0,0,.12);border:1px solid rgba(255,255,255,.10);border-bottom:none;padding:22px 20px calc(112px + var(--sab));overflow-y:auto;-webkit-overflow-scrolling:touch;">
       ${S.players.map((p,i)=>capsule(p,i)).join('')}
       <div style="height:72px;border-radius:999px;border:2px dashed rgba(205,187,255,.34);background:rgba(255,255,255,.04);display:flex;align-items:center;gap:14px;padding:0 14px;">
         <button onclick="addPlayer()" style="width:52px;height:52px;border-radius:50%;background:rgba(156,116,255,.26);border:none;color:#CDBBFF;font-size:30px;font-weight:800;flex:none;cursor:pointer;">+</button>
@@ -2931,7 +2936,7 @@ if(!netResume()) render();
 
 /* La 3D (~150 Ko compressés) se charge après l'accueil, sans le ralentir. */
 addEventListener('d3ready', ()=>{ const ae=document.activeElement; if(!(ae && /^(INPUT|TEXTAREA)$/.test(ae.tagName)) && (S.screen==='home' || S.screen==='scores' || !NON_GAME_SCREENS.includes(S.screen))) render(); });
-{ const sc=document.createElement('script'); sc.src='scene3d.js?v=99e53ef3'; sc.async=true; document.head.appendChild(sc); }
+{ const sc=document.createElement('script'); sc.src='scene3d.js?v=3ff36fcd'; sc.async=true; document.head.appendChild(sc); }
 
 </script>
 </body>
