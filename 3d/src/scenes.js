@@ -135,39 +135,64 @@ export class Palm extends Base {
   }
 }
 
-/* ===== PMU ===== */
-const STEP = 1.16, LX = i => (i - 1.5) * .94 + .3;
+/* ===== PMU =====
+   Piste en biais. Au départ, les couloirs tombent toujours aux mêmes endroits de l'écran (COULOIRS,
+   repris par les avatars dans index.html). Le biais garde les cartes du côté le long du bord gauche,
+   donc le coin en haut à droite reste libre pour la carte tirée. La longueur s'adapte à l'écran. */
+const GAP = 1, LX = i => (i - 1.5) * GAP, MX = -2.42, X0 = .265, DX = .19, Z0 = .35, ZA = 1.1;   // ZA : rangée calée sur les avatars, juste derrière les chevaux
 export class Race extends Base {
   constructor() {
-    super([8.0, 11.5], [.98, 0, -5.3], [0, 1.45, 1], 24); this.bleed = 0; this.fade = [0, 0, 30, 0]; this.radius = '24px';
-    this.key.position.set(-5, 11, 3); const sc = this.key.shadow.camera; sc.left = -8; sc.right = 8; sc.top = 9; sc.bottom = -9; sc.far = 34; this.key.target.position.set(0, 0, -4);
-    const L = 9 * STEP, tr = new T.Mesh(new T.PlaneGeometry(3.95, L + 2.7), new T.MeshStandardMaterial({ roughness: .95, map: canvasTex(512, 1024, (c, w, h) => {
+    super([1, 1], [0, 0, 0], [0, 1.2, 1], 50); this.bleed = 0; this.fade = [0, 0, 26, 0]; this.radius = '24px'; this.step = 1; this.k = 0;
+    this.key.position.set(-5, 13, 3); const sc = this.key.shadow.camera; sc.left = -9; sc.right = 9; sc.top = 13; sc.bottom = -13; sc.far = 44;
+    this.turf = new T.MeshStandardMaterial({ roughness: .95, map: canvasTex(512, 1024, (c, w, h) => {
       const g = c.createLinearGradient(0, 0, 0, h); g.addColorStop(0, '#7A4FC4'); g.addColorStop(1, '#56309F'); c.fillStyle = g; c.fillRect(0, 0, w, h);
       for (let i = 0; i < 5200; i++) { c.fillStyle = rnd(i) > .5 ? 'rgba(255,255,255,.045)' : 'rgba(10,0,50,.09)'; c.fillRect(rnd(i + .3) * w, rnd(i + .7) * h, 3, 3); }
       c.fillStyle = 'rgba(255,255,255,.5)'; for (const k of [1, 2, 3]) for (let y = 0; y < h; y += 44) c.fillRect(w * k / 4 - 2, y, 4, 24);
-    }) }));
-    tr.rotation.x = -Math.PI / 2; tr.position.set(.3, .01, -L / 2 + .15); tr.receiveShadow = true; this.s.add(tr);
-    const sol = makeGround(8); sol.children[0].visible = false; sol.position.z = -4; this.s.add(sol);   // pas de halo : la carte tirée (HTML) se lit au travers
-    const rail = clay('#F4EFFF'), post = new T.CylinderGeometry(.03, .03, .34, 8), bar = new T.CapsuleGeometry(.036, L + 2.5, 4, 8), np = Math.ceil((L + 2.4) / .98) + 1;
-    for (const x of [-1.74, 2.34]) { const b = new T.Mesh(bar, rail); b.rotation.x = Math.PI / 2; b.position.set(x, .34, -L / 2 + .15); b.castShadow = true; this.s.add(b); const im = new T.InstancedMesh(post, rail, np); const m = new T.Matrix4(); for (let i = 0; i < np; i++) im.setMatrixAt(i, m.makeTranslation(x, .17, 1.2 - i * .98)); this.s.add(im); }
-    /* arrivée */
-    const chk = canvasTex(512, 64, (c, w, h) => { for (let i = 0; i < 16; i++) for (let j = 0; j < 2; j++) { c.fillStyle = (i + j) % 2 ? '#FFCB3D' : '#24105E'; c.fillRect(i * 32, j * 32, 32, 32); } }), cm = new T.MeshStandardMaterial({ map: chk, roughness: .6 });
-    const line = new T.Mesh(new T.PlaneGeometry(3.95, .42), cm); line.rotation.x = -Math.PI / 2; line.position.set(.3, .02, -L + -.75); line.receiveShadow = true; this.s.add(line);
-    const ban = new T.Mesh(new T.BoxGeometry(4.3, .46, .1), cm); ban.position.set(.3, 1.5, -L - .85); ban.castShadow = true; this.s.add(ban);
-    for (const x of [-1.86, 2.46]) { const p = new T.Mesh(new T.CylinderGeometry(.06, .075, 1.75, 14), gold()); p.position.set(x, .87, -L - .85); p.castShadow = true; const o = new T.Mesh(new T.SphereGeometry(.13, 18, 14), gold()); o.position.set(x, 1.85, -L - .85); this.s.add(p, o); }
-    this.h = [0, 1, 2, 3].map(i => { const o = makeHorse(i); o.position.set(LX(i), 0, 0); o.scale.setScalar(.86); o.ph = i * 1.7; o.run = 0; this.s.add(o); return o; });
-    this.med = []; this.sway = .04;
+    }) });
+    this.chk = new T.MeshStandardMaterial({ roughness: .6, map: canvasTex(512, 64, c => { for (let i = 0; i < 16; i++) for (let j = 0; j < 2; j++) { c.fillStyle = (i + j) % 2 ? '#FFCB3D' : '#24105E'; c.fillRect(i * 32, j * 32, 32, 32); } }) });
+    const sol = makeGround(10); sol.children[0].visible = false; sol.position.z = -5; this.s.add(sol);
+    this.h = [0, 1, 2, 3].map(i => { const o = makeHorse(i); o.scale.setScalar(.86); o.ph = i * 1.7; o.run = 0; o.zz = Z0; this.s.add(o); return o; });
+    this.med = [];
   }
+  sx(x, z) { return x + this.k * (z - ZA); }
+  /* Place caméra, biais et longueur pour un format d'écran donné */
+  layout(aspect) {
+    if (this.asp === aspect) return; this.asp = aspect; const c = this.cam, d = this.dir, old = this.step, v = new T.Vector3();
+    const f = Math.tan(T.MathUtils.degToRad(c.fov / 2)), D0 = GAP / (DX * 2 * f * aspect), cx = LX(0) + (.5 - X0) / DX * GAP;
+    const place = lz => { this.look.set(cx, 0, lz); this.base = this.look.clone().addScaledVector(d, D0 - (lz - ZA) * d.z); c.position.copy(this.base); c.lookAt(this.look); c.updateMatrixWorld(); };
+    const pr = (x, y, z) => v.set(x, y, z).project(c), solve = (a, b, g) => { for (let i = 0; i < 30; i++) { const m = (a + b) / 2; g(m) ? a = m : b = m; } return (a + b) / 2; };
+    c.clearViewOffset(); c.aspect = aspect; c.updateProjectionMatrix();
+    place(solve(Z0, -30, m => { place(m); return pr(0, 0, ZA).y > -.93; }));
+    this.step = solve(.3, 2.2, m => pr(0, 1.95, -9 * m - .85).y < .95);
+    this.k = solve(-.6, 1.2, m => { this.k = m; const z = -8 * this.step; return pr(this.sx(MX, z), .4, z).x > pr(this.sx(MX, -this.step), .4, -this.step).x; });
+    for (const o of this.h) o.zz = Z0 + (o.zz - Z0) * this.step / old; this.build(); if (this.d) this.side();
+  }
+  build() {
+    if (this.fixe) { this.fixe.removeFromParent(); this.fixe.traverse(o => o.geometry && o.geometry.dispose()); }
+    const g = this.fixe = new T.Group(), L = 9 * this.step, zf = -L - 1.0, zn = 2.4, hw = GAP * 2, add = (geo, m, x, y, z) => { const o = new T.Mesh(geo, m); o.position.set(x, y, z); o.castShadow = o.receiveShadow = true; g.add(o); return o; }; this.s.add(g); this.key.target.position.set(0, 0, -L / 2);
+    const q = new T.BufferGeometry(), P = [[-hw, zn, 0, 0], [hw, zn, 1, 0], [hw, zf, 1, 1], [-hw, zf, 0, 1]], pos = [], uv = [], ix = [], N = 24;   // bandes : évite la torsion de texture d'un parallélogramme
+    for (let i = 0; i <= N; i++) { const z = zn + (zf - zn) * i / N; for (const x of [-hw, hw]) { pos.push(this.sx(x, z), .01, z); uv.push(x > 0 ? 1 : 0, i / N); } if (i < N) { const a = i * 2; ix.push(a, a + 1, a + 3, a, a + 3, a + 2); } }
+    q.setAttribute('position', new T.Float32BufferAttribute(pos, 3)); q.setAttribute('uv', new T.Float32BufferAttribute(uv, 2)); q.setIndex(ix); q.computeVertexNormals(); add(q, this.turf, 0, 0, 0).castShadow = false;
+    const white = clay('#F4EFFF'), ang = Math.atan(this.k), len = (zn - zf) / Math.cos(ang), n = Math.ceil((zn - zf) / .98) + 1;
+    for (const x of [-hw - .08, hw + .08]) { const m = (zn + zf) / 2, b = add(new T.CapsuleGeometry(.036, len, 4, 8), white, this.sx(x, m), .34, m); b.rotation.set(Math.PI / 2, 0, -ang, 'YXZ'); b.rotation.y = ang; b.rotation.z = 0; const im = new T.InstancedMesh(new T.CylinderGeometry(.03, .03, .34, 8), white, n), mt = new T.Matrix4(); for (let i = 0; i < n; i++) { const z = Math.max(zf, zn - i * .98); im.setMatrixAt(i, mt.makeTranslation(this.sx(x, z), .17, z)); } g.add(im); }
+    const zl = -L - .4, li = add(new T.PlaneGeometry(hw * 2, .42), this.chk, this.sx(0, zl), .02, zl); li.rotation.x = -Math.PI / 2; li.castShadow = false;
+    const za = -L - .85; add(new T.BoxGeometry(hw * 2 + .3, .46, .1), this.chk, this.sx(0, za), 1.5, za);
+    for (const x of [-hw - .18, hw + .18]) { add(new T.CylinderGeometry(.06, .075, 1.75, 14), gold(), this.sx(x, za), .87, za); add(new T.SphereGeometry(.13, 18, 14), gold(), this.sx(x, za), 1.85, za); }
+  }
+  side() { this.med.forEach((c, i) => { const z = -(i + 1) * this.step + .1; c.position.set(this.sx(MX, z), .43, z); }); }
   set(d, first) {
-    this.d = d; if (this.sig !== d.side.map(m => key(m.card)).join()) { this.sig = d.side.map(m => key(m.card)).join(); this.med.forEach(m => m.removeFromParent()); this.med = d.side.map((m, i) => { const c = makeCard(m.card, { thick: 2 }); c.scale.setScalar(.62); c.position.set(-2.28, .43, -(i + 1) * STEP + .1); c.rotation.set(-.5, Math.PI, 0, 'YXZ'); c.f = m.flipped ? 1 : 0; this.s.add(c); return c; }); }
-    if (first) { this.h.forEach((o, i) => { o.position.z = this.z(d.pos[i]); o.run = 0; }); this.med.forEach((m, i) => m.f = d.side[i].flipped ? 1 : 0); }
+    this.d = d; const sig = d.side.map(m => key(m.card)).join();
+    if (this.sig !== sig) { this.sig = sig; this.med.forEach(m => m.removeFromParent()); this.med = d.side.map(m => { const c = makeCard(m.card, { thick: 2 }); c.scale.setScalar(.62); c.rotation.set(-.5, Math.PI, 0, 'YXZ'); c.f = m.flipped ? 1 : 0; this.s.add(c); return c; }); this.side(); }
+    if (first) { this.h.forEach((o, i) => { o.zz = this.z(d.pos[i]); o.run = 0; }); this.med.forEach((m, i) => m.f = d.side[i].flipped ? 1 : 0); }
   }
-  z(p) { return -p * STEP + .35; }
+  z(p) { return -p * this.step + Z0; }
+  camera(aspect, dt, par) { this.px = damp(this.px, par[0], 4, dt); this.cam.position.copy(this.base); this.cam.position.x += this.px * .12; }
   tick(dt, t) {
-    const d = this.d; if (!d) return; let busy = false;
+    const d = this.d; if (!d) return; let busy = false; const yaw = Math.atan(this.k);
     this.h.forEach((o, i) => {
-      const goal = this.z(d.pos[i]) - (d.winner === i ? .85 : 0), left = goal - o.position.z, moving = Math.abs(left) > .02;
-      const v = T.MathUtils.clamp(Math.abs(left) * 3.2, .35, 1.9) * dt; if (moving) { o.position.z += Math.sign(left) * Math.min(v, Math.abs(left)); busy = true; }
+      const goal = this.z(d.pos[i]) - (d.winner === i || d.second === i ? .85 : 0), left = goal - o.zz, moving = Math.abs(left) > .02;
+      const v = T.MathUtils.clamp(Math.abs(left) * 3.2, .35, 1.9) * dt; if (moving) { o.zz += Math.sign(left) * Math.min(v, Math.abs(left)); busy = true; }
+      o.position.set(this.sx(LX(i), o.zz), 0, o.zz); o.rotation.y = yaw;
       const win = d.winner === i && !moving; o.run = damp(o.run, moving ? 1 : 0, moving ? 9 : 5, dt); o.ph += dt * (left > 0 ? -7 : 13) * (moving || o.run > .05 ? 1 : 0);
       o.pose(o.run, o.ph, t); if (win) { o.rig.rotation.x = .42 * Math.abs(Math.sin(t * 2.4)); o.rig.position.y = .12 * Math.abs(Math.sin(t * 2.4)); busy = true; }
     });
