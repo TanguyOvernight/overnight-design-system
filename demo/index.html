@@ -351,7 +351,7 @@ function desc3d(){
   if(S.screen==='ftd') return {magic:true, card:r?{v:g.target,s:g.s}:null, ok:r?r.ok:null};
   if(S.screen==='echelle') return {card:g.phase==='result'||(g.phase==='vu'&&!echelleAveugle())?g.card:null, ok:g.phase==='result'?g.guess===g.card.v:null, pop:g.phase==='result'};
   if(S.screen==='palmier') return {phase:g.phase, stack:g.stack, ok:g.res?g.res.ok:null, tol:palmTol(g.stack), mine:myTurn(), bx:()=>S.game?S.game.bx:0};
-  if(S.screen==='pmu') return g.side ? {pos:g.pos, side:g.side, winner:g.winner} : null;
+  if(S.screen==='pmu') return g.side ? {pos:g.pos, side:g.side, winner:g.winner, last:g.last, n:g.deck.length} : null;
   if(S.screen==='purple') return {pot:g.pot, cards:g.cards.slice(-3).map(c=>c.c)};
   return {};
 }
@@ -1814,6 +1814,8 @@ function pmuMini(content,isBack,col){
 let PMU_TH=440; const PMU_GUT=36; let PMU_SPAN=PMU_TH-72;
 // Hauteur de plateau adaptative : évite que le plateau chevauche le bouton sur les petits écrans
 function pmuSize(){ const h=(window.innerHeight||900); PMU_TH=Math.max(330,Math.min(540,Math.round(h-400))); PMU_SPAN=PMU_TH-72; }
+// En 3D la carte tirée est dans la scène : la piste prend toute la hauteur restante
+function pmuPiste(fini){ const h=window.innerHeight||900; return Math.max(250,Math.min(620,Math.round(h-(fini?410:268)))); }
 function pmuRed(i){ return i===1||i===2; }
 function pmuMedsHTML(){
   const g=S.game;
@@ -1908,19 +1910,20 @@ SCREENS.pmu = () => {
       <button class="btn amber breathe" onclick="pmuStartRace()">Santé ! Lancer la course</button></div>`;
   }
   const foot=SUITS.map((s,i)=>{
-    const avs=S.players.map((p,idx)=>({p,idx})).filter(o=>g.bets[o.idx]===i).map((o,j)=>`<div style="margin-left:${j?-16:0}px;position:relative;z-index:${9-j};">${avatar(o.p,44)}</div>`).join('');
+    const la=S.players.filter((p,idx)=>g.bets[idx]===i), ta=la.length>1?36:44, av=la.length>2?-24:-14;
+    const avs=la.map((p,j)=>`<div style="margin-left:${j?av:0}px;position:relative;z-index:${9-j};">${avatar(p,ta)}</div>`).join('');
     return `<div style="flex:1;display:flex;flex-direction:column;align-items:center;gap:6px;">
       <div style="display:flex;min-height:44px;align-items:center;">${avs||'<div style="width:44px;height:44px;border-radius:50%;background:rgba(255,255,255,.10);box-shadow:inset 0 2px 4px rgba(0,0,0,.3);"></div>'}</div>
       <span style="font-size:17px;color:${red(i)?'#FF9A8B':'rgba(255,255,255,.75)'};text-shadow:0 1px 2px rgba(0,0,0,.4);">${s}</span></div>`;}).join('');
   const finish=`<div style="position:absolute;left:0;right:0;top:0;height:14px;background:repeating-linear-gradient(90deg,#FFD33F 0 11px,#2A1170 11px 22px);border-radius:6px;box-shadow:0 0 16px rgba(255,211,63,.35),0 3px 7px rgba(0,0,0,.3),inset 0 1px 0 rgba(255,255,255,.35);"></div>`;
   const board=`<div style="position:relative;flex:none;overflow:hidden;padding:14px 12px;background:linear-gradient(180deg,#3B2194,#251166);border-radius:24px;border:1px solid rgba(255,255,255,.12);box-shadow:0 6px 0 rgba(18,8,58,.85),0 18px 34px rgba(10,4,40,.4),inset 0 2px 0 rgba(255,255,255,.12),inset 0 -12px 26px rgba(10,4,40,.35);">
     <svg style="position:absolute;inset:0;width:100%;height:100%;opacity:.08;mix-blend-mode:overlay;pointer-events:none;"><filter id="pmuT"><feTurbulence type="fractalNoise" baseFrequency=".8" numOctaves="2" stitchTiles="stitch"/><feColorMatrix type="matrix" values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 .9 0"/></filter><rect width="100%" height="100%" filter="url(#pmuT)"/></svg>
-    ${on3d()?`<div style="margin:-14px -12px 0;">${s3d('race',(g.winner!==null?Math.max(250,PMU_TH-70):PMU_TH-8)+'px','')}</div>`:`<div style="position:relative;height:${PMU_TH}px;padding-left:${PMU_GUT}px;">
+    ${on3d()?`<div style="margin:-14px -12px 0;">${s3d('race',pmuPiste(g.winner!==null)+'px','')}</div>`:`<div style="position:relative;height:${PMU_TH}px;padding-left:${PMU_GUT}px;">
       ${finish}
       <div id="pmu-meds" style="position:absolute;left:0;top:0;bottom:0;width:${PMU_GUT-4}px;">${pmuMedsHTML()}</div>
       <div style="position:absolute;left:${PMU_GUT}px;right:0;top:0;bottom:0;display:flex;gap:6px;">${pmuLanesHTML()}</div>
     </div>`}
-    <div style="display:flex;gap:6px;margin-top:12px;padding-left:${PMU_GUT}px;">${foot}</div>
+    <div style="display:flex;gap:${on3d()?0:6}px;margin-top:${on3d()?4:12}px;${on3d()?'padding:0 17% 0 9%;':`padding-left:${PMU_GUT}px;`}">${foot}</div>
   </div>`;
   if(g.winner!==null){
     // 1er : on donne le double de sa mise · 2e : on donne sa mise (déjà bue au départ)
@@ -1937,7 +1940,7 @@ SCREENS.pmu = () => {
     return `<div class="pad fade">${gameHead('PMU', `<div class="pill">Course</div>`)}<div class="gamebody" style="justify-content:center;gap:6px;">${board}${info}</div>${bottom}</div>`;
   }
   return `<div class="pad fade">${gameHead('PMU', `<div class="pill">Course</div>`)}
-    <div class="gamebody" style="justify-content:center;gap:8px;">${board}<div id="pmu-info" style="min-height:116px;display:flex;align-items:center;justify-content:center;">${pmuInfoHTML()}</div></div>
+    <div class="gamebody" style="justify-content:center;gap:8px;">${board}${on3d()?'':`<div id="pmu-info" style="min-height:116px;display:flex;align-items:center;justify-content:center;">${pmuInfoHTML()}</div>`}</div>
     <button class="btn primary" onclick="pmuDraw()">Tirer une carte</button></div>`;
 };
 function pmuMise(d){ const g=S.game; g.miseSel=Math.max(1,Math.min(10,(g.miseSel||2)+d)); render(); }

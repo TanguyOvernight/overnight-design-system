@@ -1,12 +1,12 @@
 /* Les scènes : chacune reçoit une description de l'état du jeu (set) et s'anime toute seule (tick). */
 import * as T from 'three';
-import { CARD, makeCard, makeBottle, makeCup, makeGround, makeDust, BOTTLE_TOP, damp, rnd, easeOut, easeIO, gold, clay, roundShape, canvasTex, glowTex } from './kit.js';
+import { CARD, faceTex, makeCard, makeBottle, makeCup, makeGround, makeDust, BOTTLE_TOP, damp, rnd, easeOut, easeIO, gold, clay, roundShape, canvasTex, glowTex } from './kit.js';
 import { makeHorse } from './horse.js';
 
 export class Base {
   constructor(fit, look, dir, fov = 26) {
     this.s = new T.Scene(); this.cam = new T.PerspectiveCamera(fov, 1, .1, 80);
-    this.fit = fit; this.look = new T.Vector3(...look); this.dir = new T.Vector3(...dir).normalize(); this.px = this.py = 0; this.t = 0; this.busy = 0; this.bleed = 34; this.fade = [34, 34, 34, 1];
+    this.fit = fit; this.look = new T.Vector3(...look); this.dir = new T.Vector3(...dir).normalize(); this.px = this.py = 0; this.t = 0; this.busy = 0; this.sway = .16; this.bleed = 34; this.fade = [34, 34, 34, 1];
     const k = this.key = new T.DirectionalLight('#FFF1DE', 2.5); k.position.set(-3, 7, 5); k.castShadow = true;
     k.shadow.mapSize.set(1024, 1024); k.shadow.radius = 5; k.shadow.normalBias = .03; const c = k.shadow.camera; c.left = c.bottom = -5; c.right = c.top = 5; c.far = 24;
     const r = new T.DirectionalLight('#8E63FF', 2.2); r.position.set(4, 3, -5);
@@ -15,7 +15,7 @@ export class Base {
   frame(aspect) { const f = Math.tan(T.MathUtils.degToRad(this.cam.fov / 2)); return Math.max(this.fit[1] / 2 / f, this.fit[0] / 2 / f / aspect); }
   camera(aspect, dt, par) {
     this.px = damp(this.px, par[0], 4, dt); this.py = damp(this.py, par[1], 4, dt);
-    const d = this.frame(aspect), p = this.dir.clone().applyAxisAngle(new T.Vector3(0, 1, 0), this.px * .16); p.y += this.py * .07;
+    const d = this.frame(aspect), p = this.dir.clone().applyAxisAngle(new T.Vector3(0, 1, 0), this.px * this.sway); p.y += this.py * this.sway * .44;
     this.cam.position.copy(this.look).addScaledVector(p.normalize(), d); this.cam.lookAt(this.look);
   }
   set() { } tick() { }
@@ -136,10 +136,10 @@ export class Palm extends Base {
 }
 
 /* ===== PMU ===== */
-const STEP = .98, LX = i => (i - 1.5) * .94 + .3;
+const STEP = 1.16, LX = i => (i - 1.5) * .94 + .3;
 export class Race extends Base {
   constructor() {
-    super([5.6, 8.3], [0, .3, -4.35], [0, .95, 1], 28); this.bleed = 0; this.fade = [0, 0, 30, 0]; this.radius = '24px';
+    super([8.0, 11.5], [.98, 0, -5.3], [0, 1.45, 1], 24); this.bleed = 0; this.fade = [0, 0, 30, 0]; this.radius = '24px';
     this.key.position.set(-5, 11, 3); const sc = this.key.shadow.camera; sc.left = -8; sc.right = 8; sc.top = 9; sc.bottom = -9; sc.far = 34; this.key.target.position.set(0, 0, -4);
     const L = 9 * STEP, tr = new T.Mesh(new T.PlaneGeometry(3.95, L + 2.7), new T.MeshStandardMaterial({ roughness: .95, map: canvasTex(512, 1024, (c, w, h) => {
       const g = c.createLinearGradient(0, 0, 0, h); g.addColorStop(0, '#7A4FC4'); g.addColorStop(1, '#56309F'); c.fillStyle = g; c.fillRect(0, 0, w, h);
@@ -148,20 +148,22 @@ export class Race extends Base {
     }) }));
     tr.rotation.x = -Math.PI / 2; tr.position.set(.3, .01, -L / 2 + .15); tr.receiveShadow = true; this.s.add(tr);
     const halo = makeGround(8, '#7B4DFF', .4); halo.position.z = -4; this.s.add(halo);
-    const rail = clay('#F4EFFF'), post = new T.CylinderGeometry(.03, .03, .34, 8), bar = new T.CapsuleGeometry(.036, L + 2.5, 4, 8);
-    for (const x of [-1.74, 2.34]) { const b = new T.Mesh(bar, rail); b.rotation.x = Math.PI / 2; b.position.set(x, .34, -L / 2 + .15); b.castShadow = true; this.s.add(b); const im = new T.InstancedMesh(post, rail, 12); const m = new T.Matrix4(); for (let i = 0; i < 12; i++) im.setMatrixAt(i, m.makeTranslation(x, .17, 1.2 - i * .98)); this.s.add(im); }
+    const rail = clay('#F4EFFF'), post = new T.CylinderGeometry(.03, .03, .34, 8), bar = new T.CapsuleGeometry(.036, L + 2.5, 4, 8), np = Math.ceil((L + 2.4) / .98) + 1;
+    for (const x of [-1.74, 2.34]) { const b = new T.Mesh(bar, rail); b.rotation.x = Math.PI / 2; b.position.set(x, .34, -L / 2 + .15); b.castShadow = true; this.s.add(b); const im = new T.InstancedMesh(post, rail, np); const m = new T.Matrix4(); for (let i = 0; i < np; i++) im.setMatrixAt(i, m.makeTranslation(x, .17, 1.2 - i * .98)); this.s.add(im); }
     /* arrivée */
     const chk = canvasTex(512, 64, (c, w, h) => { for (let i = 0; i < 16; i++) for (let j = 0; j < 2; j++) { c.fillStyle = (i + j) % 2 ? '#FFCB3D' : '#24105E'; c.fillRect(i * 32, j * 32, 32, 32); } }), cm = new T.MeshStandardMaterial({ map: chk, roughness: .6 });
     const line = new T.Mesh(new T.PlaneGeometry(3.95, .42), cm); line.rotation.x = -Math.PI / 2; line.position.set(.3, .02, -L + -.75); line.receiveShadow = true; this.s.add(line);
     const ban = new T.Mesh(new T.BoxGeometry(4.3, .46, .1), cm); ban.position.set(.3, 1.5, -L - .85); ban.castShadow = true; this.s.add(ban);
     for (const x of [-1.86, 2.46]) { const p = new T.Mesh(new T.CylinderGeometry(.06, .075, 1.75, 14), gold()); p.position.set(x, .87, -L - .85); p.castShadow = true; const o = new T.Mesh(new T.SphereGeometry(.13, 18, 14), gold()); o.position.set(x, 1.85, -L - .85); this.s.add(p, o); }
     this.h = [0, 1, 2, 3].map(i => { const o = makeHorse(i); o.position.set(LX(i), 0, 0); o.scale.setScalar(.86); o.ph = i * 1.7; o.run = 0; this.s.add(o); return o; });
-    this.med = []; this.first = true;
+    this.med = []; this.sway = .04;
+    /* carte tirée : accrochée à la caméra, dans le coin en haut à droite */
+    this.s.add(this.cam); this.dc = makeCard(null, { thick: 1.6 }); this.dc.visible = false; this.cam.add(this.dc); this.dk = ''; this.dp = 1;
   }
   set(d, first) {
     this.d = d; if (this.sig !== d.side.map(m => key(m.card)).join()) { this.sig = d.side.map(m => key(m.card)).join(); this.med.forEach(m => m.removeFromParent()); this.med = d.side.map((m, i) => { const c = makeCard(m.card, { thick: 2 }); c.scale.setScalar(.62); c.position.set(-2.28, .43, -(i + 1) * STEP + .1); c.rotation.set(-.5, Math.PI, 0, 'YXZ'); c.f = m.flipped ? 1 : 0; this.s.add(c); return c; }); }
     if (first) { this.h.forEach((o, i) => { o.position.z = this.z(d.pos[i]); o.run = 0; }); this.med.forEach((m, i) => m.f = d.side[i].flipped ? 1 : 0); }
-    this.fast = first && !d.anim;
+    const k = d.last ? key(d.last) + '|' + d.n : ''; if (k !== this.dk) { this.dk = k; this.dc.visible = !!d.last; if (d.last) this.dc.children[0].material = new T.MeshBasicMaterial({ map: faceTex(d.last.v, d.last.s), toneMapped: false }); this.dp = first ? 1 : 0; }
   }
   z(p) { return -p * STEP + .35; }
   tick(dt, t) {
@@ -173,7 +175,10 @@ export class Race extends Base {
       o.pose(o.run, o.ph, t); if (win) { o.rig.rotation.x = .42 * Math.abs(Math.sin(t * 2.4)); o.rig.position.y = .12 * Math.abs(Math.sin(t * 2.4)); busy = true; }
     });
     this.med.forEach((m, i) => { const g = d.side[i].flipped ? 1 : 0; if (m.f !== g) { m.f = Math.min(1, m.f + dt / .6); busy = true; } const e = easeIO(m.f); m.rotation.y = Math.PI * (1 - e); m.position.y = .43 + Math.sin(m.f * Math.PI) * .4; m.rotation.x = -.5 * (e * 2 - 1); });
-    this.busy = busy;
+    /* taille constante à l'écran : 26 % de la largeur */
+    this.dp = Math.min(1, this.dp + dt / .5); const D = 6, H = 2 * D * Math.tan(T.MathUtils.degToRad(this.cam.fov / 2)), W = H * this.cam.aspect, w = W * .25, e = easeIO(this.dp);
+    this.dc.scale.setScalar(w * (1 + Math.sin(this.dp * Math.PI) * .12)); this.dc.position.set(W / 2 - w * .5 - W * .045, H / 2 - w * .7 - W * .05, -D); this.dc.rotation.set(0, Math.PI * (1 - e) - .12 + Math.sin(t * .9) * .05, -.03);
+    this.busy = busy || this.dp < 1;
   }
 }
 
