@@ -9,7 +9,7 @@
 <meta name="apple-mobile-web-app-capable" content="yes" />
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
 <meta name="apple-mobile-web-app-title" content="Drinkeur" />
-<link rel="preload" as="script" href="scene3d.js?v=71b9c172" />
+<link rel="preload" as="script" href="scene3d.js?v=89bfb18e" />
 <link rel="manifest" href="manifest.webmanifest" />
 <link rel="apple-touch-icon" href="assets/icon-192.png" />
 <link rel="icon" href="assets/icon-192.png" />
@@ -290,7 +290,7 @@
 <body>
 <div id="splash">
   <svg class="splash-moon" width="58" height="58" viewBox="0 0 64 64"><defs><mask id="spm"><rect width="64" height="64" fill="black"/><circle cx="28" cy="32" r="26" fill="white"/><circle cx="41" cy="25" r="21" fill="black"/></mask></defs><circle cx="28" cy="32" r="26" fill="#FFD33F" mask="url(#spm)"/></svg>
-  <div style="font-family:var(--d),sans-serif;font-weight:800;font-size:27px;color:#fff;letter-spacing:.5px;">Drinkeur</div>
+  <div style="font-family:var(--d),sans-serif;font-weight:800;font-size:27px;color:#fff;letter-spacing:.5px;">DRINKEUR</div>
   <div class="ldr-ring"></div>
 </div>
 <div id="app"></div>
@@ -1000,7 +1000,7 @@ const GAMES = [
  {id:'jamais', nom:"Je n'ai jamais", desc:"Avoue si tu l'as déjà fait… ou bois.", t:'J', col:'#46C2B0'},
  {id:'parano', nom:'Paranoïa', desc:'Réponds à une question par un prénom. Elle sera révélée, ou pas.', t:'P', col:'#3B2F8F'},
  {id:'echelle', nom:"C'est un 10 mais…", desc:'Fais deviner la note, de 1 à 10.', t:'10', img:'dix', col:'#4F86E0'},
- {id:'encheres', nom:'Les Enchères', desc:'Promets plus que les autres, puis prouve-le.', t:'E', col:'#4FA83A'},
+ {id:'encheres', nom:'Les Enchères', desc:'Promets plus que les autres, et tiens parole.', t:'E', col:'#4FA83A'},
  {id:'pref', nom:'Tu préfères', desc:'Choisis ton camp entre deux options.', t:'T', col:'#F0A93C'},
 ];
 
@@ -1040,8 +1040,8 @@ const ROUNDBTN="width:44px;height:44px;border-radius:15px;background:linear-grad
 function logoBlock(){
   const grad="background:linear-gradient(180deg,#FFFFFF 30%,#CDBBFF);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;";
   return `<div style="position:relative;display:inline-block;transform:rotate(-2deg);filter:drop-shadow(0 10px 26px rgba(0,0,0,.4));">
-    <div style="font-family:var(--d);font-weight:800;font-size:58px;line-height:1;letter-spacing:1px;white-space:nowrap;">
-      <span style="${grad}">Drinkeur</span>
+    <div style="font-family:var(--d);font-weight:800;font-size:54px;line-height:1;letter-spacing:1px;white-space:nowrap;">
+      <span style="${grad}">DRINKEUR</span>
     </div></div>`;
 }
 
@@ -1128,10 +1128,10 @@ SCREENS.hub = () => `<div class="pad fade">
     <div class="pill" style="background:rgba(255,255,255,.16);flex:none;">${S.players.length}</div>
   </div>
   <div class="panel" style="padding:10px;flex:1;overflow:auto;min-height:0;">
-    <div class="cap" style="color:var(--purple);padding:8px 8px 4px;">Cartes et dés</div>
-    ${GAMES.filter(g=>['bus','palmier','ftd','pmu','purple','tarot','kinito','echelle'].includes(g.id)).map((g,i)=>gameRow(g,i)).join('')}
-    <div class="cap" style="color:var(--purple);padding:16px 8px 4px;">Questions et défis</div>
-    ${GAMES.filter(g=>['vob','encheres','parano','jamais','pref'].includes(g.id)).map((g,i)=>gameRow(g,i)).join('')}
+    <div class="cap" style="color:var(--purple);padding:8px 8px 4px;">Cartes, dés et paris</div>
+    ${GAMES.filter(g=>['bus','palmier','ftd','pmu','purple','tarot','kinito','encheres','echelle'].includes(g.id)).map((g,i)=>gameRow(g,i)).join('')}
+    <div class="cap" style="color:var(--purple);padding:16px 8px 4px;">Jeux de questions</div>
+    ${GAMES.filter(g=>['vob','parano','jamais','pref'].includes(g.id)).map((g,i)=>gameRow(g,i)).join('')}
   </div>
   <div class="navdock" style="margin-top:16px;grid-template-columns:1fr 1fr;">
     <button class="navitem active" onclick="go('home')"><span class="navicon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V20a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V9.5"/><path d="M9.5 21v-6h5v6"/></svg></span>Accueil</button>
@@ -3609,7 +3609,7 @@ if(!netResume()) render();
 
 /* La 3D (~150 Ko compressés) se charge après l'accueil, sans le ralentir. */
 addEventListener('d3ready', ()=>{ const ae=document.activeElement; if(!(ae && /^(INPUT|TEXTAREA)$/.test(ae.tagName)) && (S.screen==='home' || S.screen==='scores' || !NON_GAME_SCREENS.includes(S.screen))) render(); });
-{ const sc=document.createElement('script'); sc.src='scene3d.js?v=71b9c172'; sc.async=true; document.head.appendChild(sc); }
+{ const sc=document.createElement('script'); sc.src='scene3d.js?v=89bfb18e'; sc.async=true; document.head.appendChild(sc); }
 
 </script>
 </body>
