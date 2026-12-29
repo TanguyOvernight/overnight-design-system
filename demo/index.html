@@ -9,7 +9,7 @@
 <meta name="apple-mobile-web-app-capable" content="yes" />
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
 <meta name="apple-mobile-web-app-title" content="Drinkeur" />
-<link rel="preload" as="script" href="scene3d.js?v=b5040614" />
+<link rel="preload" as="script" href="scene3d.js?v=71b9c172" />
 <link rel="manifest" href="manifest.webmanifest" />
 <link rel="apple-touch-icon" href="assets/icon-192.png" />
 <link rel="icon" href="assets/icon-192.png" />
@@ -3432,7 +3432,7 @@ if(!netResume()) render();
 
 /* La 3D (~150 Ko compressés) se charge après l'accueil, sans le ralentir. */
 addEventListener('d3ready', ()=>{ const ae=document.activeElement; if(!(ae && /^(INPUT|TEXTAREA)$/.test(ae.tagName)) && (S.screen==='home' || S.screen==='scores' || !NON_GAME_SCREENS.includes(S.screen))) render(); });
-{ const sc=document.createElement('script'); sc.src='scene3d.js?v=b5040614'; sc.async=true; document.head.appendChild(sc); }
+{ const sc=document.createElement('script'); sc.src='scene3d.js?v=71b9c172'; sc.async=true; document.head.appendChild(sc); }
 
 </script>
 </body>

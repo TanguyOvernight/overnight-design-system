@@ -1,7 +1,7 @@
 /* Kinito (gobelet et dés) et Paranoïa (la pièce). */
 import * as T from 'three';
 import { RoundedBoxGeometry } from 'three/examples/jsm/geometries/RoundedBoxGeometry.js';
-import { makeCup, makeGround, easeIO, easeOut, clay, canvasTex, moon, memo } from './kit.js';
+import { makeCup, makeGround, easeIO, easeOut, clay, canvasTex, lune, memo } from './kit.js';
 import { Base } from './scenes.js';
 
 const UP = new T.Vector3(0, 1, 0), D = .5;
@@ -43,7 +43,7 @@ export class Dice extends Base {
 /* ===== La pièce : lune = secret, étoile = révélé ===== */
 const relief = f => memo('piece' + f, () => canvasTex(256, 256, c => {
   c.fillStyle = '#FFC23D'; c.fillRect(0, 0, 256, 256); c.strokeStyle = '#D98A12'; c.lineWidth = 8; c.beginPath(); c.arc(128, 128, 108, 0, 7); c.stroke();
-  if (f) moon(c, 118, 132, 66, '#B4660A'); else { c.fillStyle = '#B4660A'; c.beginPath(); c.moveTo(128, 52); c.quadraticCurveTo(138, 118, 204, 128); c.quadraticCurveTo(138, 138, 128, 204); c.quadraticCurveTo(118, 138, 52, 128); c.quadraticCurveTo(118, 118, 128, 52); c.fill(); }
+  if (f) lune(c, 128, 128, 62, '#B4660A'); else { c.fillStyle = '#B4660A'; c.beginPath(); c.moveTo(128, 52); c.quadraticCurveTo(138, 118, 204, 128); c.quadraticCurveTo(138, 138, 128, 204); c.quadraticCurveTo(118, 138, 52, 128); c.quadraticCurveTo(118, 118, 128, 52); c.fill(); }
 }));
 export class Coin extends Base {
   constructor() {
