@@ -114,7 +114,7 @@ Gorgées : manche 1→1, 2→2, 3→3, 4→4. Réussir les 4 = distribuer.
 Chaque carte = une règle (voir §6). **Spécificité : épreuve de dextérité** — on empile la carte sur la « bouteille » sans faire tomber le palmier. États :
 1. **Pioche** : bouteille + pile de cartes déjà posées (le « palmier ») + « Tirer une carte ».
 2. **Règle** : la carte tirée + sa règle + « Poser sur le palmier ».
-3. **Équilibre (mini-jeu)** : une carte **oscille horizontalement** au-dessus de la pile ; bouton **POSER** ; il faut taper quand elle est centrée.
+3. **Équilibre (mini-jeu)** : le joueur **déplace la carte du doigt** au-dessus de la bouteille et la lâche. Deux côtés doivent dépasser. Rien ne bouge tout seul : le tas penche selon son centre de gravité, et tombe si on pose trop au bord.
 4. **Résultat** : « En équilibre ! » (la pile monte) ou « Le palmier s'effondre ! » (bois 3 gorgées, pile remise à zéro).
 > En multi-device : le mini-jeu se joue sur le téléphone du joueur dont c'est le tour.
 
