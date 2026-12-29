@@ -19,7 +19,7 @@ await page.getByRole('button',{name:/PARTI/i}).click();                 // -> ca
 await page.waitForTimeout(200);
 for (let i=0;i<2;i++) { await page.locator('button[onclick^="pickAvatar"]').nth(i).click(); await page.waitForTimeout(150); }   // avatar de chacun
 const row = t=>page.locator('.gamerow',{hasText:t}).click();
-await row('Le Bus'); await page.waitForTimeout(150);
+await row('Bus / Pyramide'); await page.waitForTimeout(150);
 await page.getByRole('button',{name:/La Pyramide/}).click(); await page.waitForTimeout(150);
 await page.getByRole('button',{name:'Rouge',exact:true}).click(); await page.waitForTimeout(200);
 console.log('ERREURS JS:', errs.length ? JSON.stringify(errs) : 'AUCUNE');
