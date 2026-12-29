@@ -57,70 +57,64 @@ export class Deck extends Base {
   }
 }
 
-/* ===== Palmier : pile de cartes sur le bouchon, balancier, effondrement ===== */
-const AMP = 1.15, PW = .62;                 // course du balancier, échelle des cartes
+/* ===== Palmier : la carte suit le doigt, tombe, et le tas penche selon son centre de gravité ===== */
+const PW = .62, HAUT = .15;                 // échelle des cartes, hauteur de la carte tenue
 export class Palm extends Base {
   constructor() {
     super([3.55, 3.1], [0, 2.4, 0], [0, .42, 1]);
     this.bleed = 0; this.fade = [0, 0, 26, 0]; this.radius = '28px';
-    this.s.add(makeGround(3.4)); this.bottle = makeBottle(.72); this.s.add(this.bottle);
-    this.stack = new T.Group(); this.stack.position.y = BOTTLE_TOP; this.s.add(this.stack);
-    this.live = []; this.loose = []; this.n = -1; this.h = 0;
-    this.sw = this.mk(0); this.s.add(this.sw);
-    this.pad = new T.Group(); this.s.add(this.pad);
-    this.padF = new T.Mesh(new T.BufferGeometry(), new T.MeshBasicMaterial({ color: '#2FE0A0', transparent: true, opacity: .16, side: T.DoubleSide, depthWrite: false }));
-    this.padL = new T.Mesh(new T.BufferGeometry(), new T.MeshBasicMaterial({ color: '#2FE0A0', transparent: true, opacity: .8, side: T.DoubleSide, depthWrite: false }));
-    this.pad.add(this.padF, this.padL); this.pad.rotation.x = -Math.PI / 2; this.lx = 0; this.wob = 0;
+    this.s.add(makeGround(3.4)); this.bottle = makeBottle(.72);
+    this.tour = new T.Group(); this.s.add(this.tour); this.tour.add(this.bottle);
+    this.stack = new T.Group(); this.stack.position.y = BOTTLE_TOP; this.tour.add(this.stack);
+    this.live = []; this.loose = []; this.h = 0; this.chute = null; this.vue = 0; this.k = 0; this.wob = 0;
+    this.sw = this.mk(0); this.stack.add(this.sw);
+    this.l = [0, 0]; this.lv = [0, 0]; this.but = [0, 0];      // penchant du tas, sa vitesse, son but
     this.dust = makeDust(26, [4, 4, 3]); this.dust.position.y = 2; this.s.add(this.dust);
   }
   mk(i) { const c = makeCard(null, { thick: 1.6 }); c.scale.setScalar(PW); c.rotation.set(-Math.PI / 2, 0, 0); c.seed = i; return c; }
   step() { return CARD.t * 1.6 * PW + .004; }
-  place(c, i) { c.position.set((rnd(i) - .5) * .1, .015 + i * this.step(), (rnd(i + 9) - .5) * .1); c.rotation.set(-Math.PI / 2 + (rnd(i + 3) - .5) * .035, (rnd(i + 4) - .5) * .035, (rnd(i + 5) - .5) * 1.5); }
-  setPad(tol) {
-    if (this.tol === tol) return; this.tol = tol;
-    const w = 2 * (tol * AMP) + PW, h = PW * 1.4 + .1, o = roundShape(w, h, .1), i = roundShape(w - .07, h - .07, .075);
-    this.padF.geometry.dispose(); this.padL.geometry.dispose(); this.padF.geometry = new T.ShapeGeometry(o); const ring = o.clone(); ring.holes.push(i); this.padL.geometry = new T.ShapeGeometry(ring);
-  }
+  place(c, i, p) { c.position.set(p[0], .015 + i * this.step(), p[1]); c.rotation.set(-Math.PI / 2, 0, (rnd(i + 5) - .5) * .05); }
+  /* déplacement du doigt (en pixels) -> déplacement à plat au niveau du tas */
+  glisse(dx, dy, ht) { const u = this.frame(this.cam.aspect) * 2 * Math.tan(T.MathUtils.degToRad(this.cam.fov / 2)) / ht; return [dx * u, dy * u / this.dir.y]; }
   set(d, first) {
-    const prev = this.ph; this.ph = d.phase; this.bx = d.bx; this.mine = d.mine; if (d.tol) this.setPad(d.tol);
-    if (d.phase === 'balance' && prev !== 'balance') { this.live = this.live.filter(c => !this.loose.includes(c)); this.loose.forEach(o => o.c.removeFromParent()); this.loose = []; }
-    const fell = d.phase === 'result' && d.ok === false && prev === 'balance' && !first;
-    if (fell) { this.collapse(); this.n = 0; this.live = []; return; }
-    if (d.stack !== this.n) {
-      const add = !first && d.stack === this.n + 1 && prev === 'balance';
-      while (this.live.length > d.stack) this.live.pop().removeFromParent();
-      while (this.live.length < d.stack) {
-        const i = this.live.length, c = this.mk(i); this.place(c, i); this.stack.add(c); this.live.push(c);
-        if (add && i === d.stack - 1) { c.goal = { p: c.position.clone(), r: c.rotation.clone() }; c.position.x = this.lx * AMP; c.position.y += .42; c.rotation.z = 0; c.drop = 0; c.from = { p: c.position.clone(), r: c.rotation.clone() }; }
-      }
-      this.n = d.stack;
+    const prev = this.ph; this.ph = d.phase; this.pos = d.pos; this.mine = d.mine;
+    if (d.phase === 'balance' && prev !== 'balance') { this.loose.forEach(o => o.c.removeFromParent()); this.loose = []; const p = d.pos(); this.lx = p.x; this.lz = p.z; }
+    if (d.phase === 'result' && prev === 'result' && !first) return;
+    this.chute = null; const tombe = d.phase === 'result' && prev === 'balance' && !first && d.last;
+    if (tombe) {
+      const i = this.live.length, c = this.mk(i); this.place(c, i, d.last); this.stack.add(c); this.live.push(c);
+      c.goal = c.position.clone(); c.from = this.sw.position.clone(); c.position.copy(c.from); c.drop = 0; c.lean = d.ok ? d.lean : d.lean.map(v => v * 2.6);
+      this.vue = d.ok ? 1.3 : 1; if (!d.ok) this.chute = .95; return;
     }
+    while (this.live.length > d.pile.length) this.live.pop().removeFromParent();
+    while (this.live.length < d.pile.length) { const c = this.mk(this.live.length); this.stack.add(c); this.live.push(c); }
+    this.live.forEach((c, i) => { if (c.drop == null) this.place(c, i, d.pile[i]); });
+    if (d.phase !== 'result') this.but = d.lean; if (first) { this.l = [...this.but]; this.lv = [0, 0]; }
   }
   collapse() {
-    const all = [...this.live, this.sw2()], s = Math.sign(this.lx) || 1;
+    const all = this.live, n = Math.hypot(...this.l) || 1, ex = this.l[0] / n, ez = this.l[1] / n; this.live = [];
     all.forEach((c, i) => {
       const p = new T.Vector3(), q = new T.Quaternion(); c.getWorldPosition(p); c.getWorldQuaternion(q); this.s.attach(c); c.position.copy(p); c.quaternion.copy(q);
-      const last = i === all.length - 1;
-      this.loose.push({ c, v: new T.Vector3(last ? s * 1.1 : -s * (.4 + rnd(i) * 1.5) + (rnd(i + 7) - .5), last ? .3 : .7 + rnd(i + 1) * 1.6, (rnd(i + 2) - .35) * 2), w: new T.Vector3((rnd(i + 3) - .5) * 14, (rnd(i + 4) - .5) * 9, (rnd(i + 5) - .5) * 14), wait: last ? 0 : .28 + (all.length - i) * .012, y: .02 + i * .006, on: true });
+      const f = .5 + (i / all.length) * .9 + rnd(i) * .5, e = () => (rnd(i + 7) - .5) * .7;
+      this.loose.push({ c, v: new T.Vector3(ex * f + e(), .15 + rnd(i + 1) * .35, ez * f + (rnd(i + 2) - .5) * .7), w: new T.Vector3(ez * 4 + (rnd(i + 3) - .5) * 5, (rnd(i + 4) - .5) * 5, -ex * 4 + (rnd(i + 5) - .5) * 5), wait: (all.length - 1 - i) * .012, y: .02 + i * .006, on: true });
     });
-    this.wob = 1; this.fall = .28;
+    this.but = [0, 0]; this.wob = .6;
   }
-  sw2() { const c = this.mk(0); c.position.copy(this.sw.position); c.rotation.copy(this.sw.rotation); this.s.add(c); return c; }
   tick(dt, t) {
-    const top = BOTTLE_TOP + Math.max(0, this.n) * this.step(), bal = this.ph === 'balance';
-    this.h = damp(this.h, Math.max(0, this.n) * this.step(), 4, dt); this.look.y = 2.35 + this.h * .75;
-    if (bal) {
-      const x = this.mine ? this.bx() : Math.sin(t * 2.1); this.lx = x; const inn = Math.abs(x) < this.tol;
-      this.sw.position.set(x * AMP, top + .42 + Math.sin(t * 3) * .015, 0); this.sw.rotation.set(-Math.PI / 2, x * -.22, x * .16);
-      const c = inn ? '#3DFFB4' : '#CDBBFF'; this.padL.material.color.set(c); this.padF.material.color.set(c); this.padF.material.opacity = inn ? .3 : .13; this.pad.position.set(0, top + .03, 0);
-    }
-    this.sw.visible = this.pad.visible = bal;
+    const n = this.live.length, bal = this.ph === 'balance', st = this.step();
+    this.h = damp(this.h, n * st, 4, dt);
+    if (bal) { const p = this.pos(), v = this.mine ? 60 : 9; this.lx = damp(this.lx, p.x, v, dt); this.lz = damp(this.lz, p.z, v, dt); this.sw.position.set(this.lx, n * st + HAUT, this.lz); }
+    this.sw.visible = bal;
     for (const c of this.live) if (c.drop != null) {
-      c.drop += dt / .42; const k = Math.min(1, c.drop), e = k * k, b = k < 1 ? 0 : Math.max(0, Math.sin((c.drop - 1) * 9) * .04 * Math.exp(-(c.drop - 1) * 4));
-      c.position.lerpVectors(c.from.p, c.goal.p, e); c.position.x = T.MathUtils.lerp(c.from.p.x, c.goal.p.x, easeOut(k)); c.position.y += b; c.rotation.z = T.MathUtils.lerp(c.from.r.z, c.goal.r.z, e); c.rotation.x = T.MathUtils.lerp(c.from.r.x, c.goal.r.x, e);
-      if (k >= 1 && !c.hit) { c.hit = 1; this.wob = Math.max(this.wob, .45); } if (c.drop > 2) c.drop = null;
+      /* chute libre : la vitesse vient de la gravité seule */
+      c.drop += dt; const y = c.from.y - 3.2 * c.drop * c.drop; c.position.set(c.goal.x, Math.max(y, c.goal.y), c.goal.z);
+      if (y <= c.goal.y) { c.drop = null; this.but = c.lean; this.wob = Math.max(this.wob, .25); }
     }
-    this.wob *= Math.exp(-2.6 * dt); const w = Math.sin(t * 11) * this.wob * .035; this.bottle.rotation.z = w; this.stack.rotation.z = w; this.stack.position.x = -w * BOTTLE_TOP;
+    if (this.chute != null) { this.chute -= dt; if (this.chute <= 0) { this.chute = null; this.collapse(); } }
+    /* le tas oscille puis se cale sur son nouveau penchant */
+    for (const i of [0, 1]) { this.lv[i] += ((this.but[i] - this.l[i]) * (this.chute != null ? 14 : 60) - this.lv[i] * (this.chute != null ? 1 : 6)) * dt; this.l[i] += this.lv[i] * dt; }
+    this.wob *= Math.exp(-2.6 * dt); const w = Math.sin(t * 11) * this.wob * .02;
+    this.tour.rotation.set(this.l[1] * .035, 0, -this.l[0] * .035 + w); this.stack.rotation.set(this.l[1] * .08, 0, -this.l[0] * .08);
     for (const o of this.loose) {
       if (o.wait > 0) { o.wait -= dt; continue; } if (!o.on) continue; o.v.y -= 9 * dt; o.c.position.addScaledVector(o.v, dt);
       const q = new T.Quaternion().setFromEuler(new T.Euler(o.w.x * dt, o.w.y * dt, o.w.z * dt)); o.c.quaternion.premultiply(q);
@@ -129,9 +123,11 @@ export class Palm extends Base {
       if (o.flat) o.c.quaternion.slerp(o.flat, 1 - Math.exp(-12 * dt));
     }
     for (const o of this.loose) if (!o.on && o.flat) o.c.quaternion.slerp(o.flat, 1 - Math.exp(-12 * dt));
-    /* après une chute, on recule pour voir le désastre sur la table */
-    this.zoom = damp(this.zoom || 0, this.loose.length && !bal ? 1 : 0, 3, dt); this.fit = [3.55 + this.zoom * .7, 3.1 + this.zoom * .75]; this.look.y -= this.zoom * .8;
-    this.dust.drift(t); this.busy = bal || this.wob > .02 || this.loose.some(o => o.on) || this.live.some(c => c.drop != null);
+    /* pendant la pose on se penche au-dessus du tas ; après une chute, on recule pour voir la table */
+    if (!bal) this.vue = Math.max(0, this.vue - dt); this.k = damp(this.k, bal || this.vue > 0 ? 1 : 0, 5, dt); this.zoom = damp(this.zoom || 0, this.loose.length && !bal ? 1 : 0, 3, dt);
+    const k = this.k, m = T.MathUtils.lerp; this.dir.set(0, m(.42, 1.25, k), 1).normalize(); this.sway = .16 * (1 - k);
+    this.fit = [m(3.55 + this.zoom * .7, 2.45, k), m(3.1 + this.zoom * .75, 2.2, k)]; this.look.y = m(2.35 + this.h * .75 - this.zoom * .8, BOTTLE_TOP + this.h, k);
+    this.dust.drift(t); this.busy = bal || this.vue > 0 || k > .01 || this.wob > .02 || Math.hypot(...this.lv) > .02 || this.loose.some(o => o.on) || this.live.some(c => c.drop != null);
   }
 }
 

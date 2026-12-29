@@ -12,17 +12,17 @@ const back = k => 1 + 2.4 * Math.pow(k - 1, 3) + 1.4 * Math.pow(k - 1, 2);
 /* ===== Accueil =====
    Mise en scène : la lune s'allume, la caméra recule depuis la bouteille, les lettres tombent,
    trois cartes glissent sur la table laquée. Ensuite, seuls la lumière, le liquide et la caméra vivent. */
-const LOGO_W = 3.72;
+const LOGO_W = 3.95;
 export class Home extends Base {
   constructor() {
     super([4.55, 9.8], [0, 2.3, 0], [0, .07, 1], 32); this.bleed = 0; this.doux = true; this.fade = [0, 0, 0, 0]; const S = this.s;
     this.key.position.set(-4, 9, 7); this.key.intensity = 2.1; const sc = this.key.shadow.camera; sc.top = 8; sc.bottom = -6; sc.left = -6; sc.right = 6; sc.far = 30;
     /* logo : contours de la police du jeu, graissés par le biseau puis extrudés sur un arc */
     this.logo = new T.Group(); this.logo.position.set(0, 5.12, .2); S.add(this.logo); this.let = [];
-    const word = [...'Drinkeur'], TR = 26, u = word.reduce((n, c) => n + GLYPH[c][1] + TR, 0), k = LOGO_W / u; let x = -LOGO_W / 2;
+    const word = [...'DRINKEUR'], TR = 26, u = word.reduce((n, c) => n + GLYPH[c][1] + TR, 0), k = LOGO_W / u; let x = -LOGO_W / 2;
     const face = new T.MeshPhysicalMaterial({ color: '#FFFFFF', emissive: '#FFFFFF', emissiveIntensity: .3, roughness: .3, clearcoat: 1, clearcoatRoughness: .12, envMapIntensity: .7 }), side = clay('#8A5CF5', { emissive: '#4A1FC0', emissiveIntensity: .5 });
     word.forEach((c, i) => {
-      const w = (GLYPH[c][1] + TR) * k, geo = memo('gl' + c, () => { const g = new T.ExtrudeGeometry(shapes(GLYPH[c][0]), { depth: 200, bevelEnabled: true, bevelSize: 34, bevelThickness: 40, bevelOffset: 0, bevelSegments: 7, curveSegments: 12 }); g.translate(-GLYPH[c][1] / 2, -260, -100); return g; });
+      const w = (GLYPH[c][1] + TR) * k, geo = memo('gl' + c, () => { const g = new T.ExtrudeGeometry(shapes(GLYPH[c][0]), { depth: 200, bevelEnabled: true, bevelSize: 34, bevelThickness: 40, bevelOffset: 0, bevelSegments: 7, curveSegments: 12 }); g.translate(-GLYPH[c][1] / 2, -304, -100); return g; });
       const m = new T.Mesh(geo, [face, side]); m.scale.setScalar(k); m.castShadow = true; const p = new T.Group(); p.add(m); const cx = x + w / 2, a = cx / 5.6; p.b = [cx, Math.cos(a) * 5.6 - 5.6, -a * .95]; p.i = i; this.logo.add(p); this.let.push(p); x += w;
     });
     this.sweep = new T.PointLight('#FFE7B0', 0, 4.5, 1.6); this.sweep.position.set(-4, 5.3, 1.7); S.add(this.sweep);

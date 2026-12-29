@@ -9,10 +9,10 @@
 <meta name="apple-mobile-web-app-capable" content="yes" />
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
 <meta name="apple-mobile-web-app-title" content="Drinkeur" />
-<link rel="preload" as="script" href="scene3d.js?v=71b9c172" />
+<link rel="preload" as="script" href="scene3d.js?v=d762552e" />
 <link rel="manifest" href="manifest.webmanifest" />
-<link rel="apple-touch-icon" href="assets/icon-192.png" />
-<link rel="icon" href="assets/icon-192.png" />
+<link rel="apple-touch-icon" href="assets/appli-180.png" />
+<link rel="icon" href="assets/appli-192.png" />
 <style>
   /* Polices auto-hébergées (Comfortaa + Nunito) — aucune dépendance externe */
   @font-face{font-family:'Comfortaa';font-style:normal;font-weight:500;font-display:swap;src:url('assets/fonts/comfortaa-500-latin-ext.woff2') format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;}
@@ -164,17 +164,13 @@
   .pod.three{right:3%;height:88px;background:linear-gradient(180deg,#FFE28A,#F0A93C);}
   .podplayer{position:absolute;transform:translateX(-50%);text-align:center;color:#fff;font-family:var(--f);font-weight:800;font-size:12px;}
   .palm-stage{position:relative;height:288px;width:100%;perspective:720px;}
-  .palm-target{position:absolute;left:50%;bottom:132px;width:92px;height:10px;margin-left:-46px;border-radius:99px;background:rgba(255,201,60,.92);box-shadow:0 0 0 10px rgba(255,201,60,.14);}
   .bottle{position:absolute;bottom:0;left:50%;width:72px;height:132px;margin-left:-36px;border-radius:18px 18px 20px 20px;background:linear-gradient(160deg,#A98BFF 0%,#7C5CF0 48%,#4A2EA0 100%);box-shadow:inset -12px 0 0 rgba(0,0,0,.14),inset 0 3px 0 rgba(255,255,255,.22),0 16px 26px rgba(20,10,60,.35);}
   .bottle:before{content:"";position:absolute;bottom:126px;left:22px;width:28px;height:34px;border-radius:6px 6px 3px 3px;background:linear-gradient(180deg,#8E6CF2,#5E40C8);box-shadow:0 -12px 0 -4px #F0B72F;}
   .bottle:after{content:"";position:absolute;top:14px;left:14px;width:10px;height:76px;border-radius:999px;background:rgba(255,255,255,.26);}
   .bottle .lbl{position:absolute;top:46px;left:50%;transform:translateX(-50%);width:44px;height:44px;border-radius:50%;background:rgba(255,255,255,.94);box-shadow:inset 0 0 0 3px rgba(124,92,240,.45);}
   .bottle .lbl:after{content:"";position:absolute;top:10px;left:10px;width:22px;height:22px;border-radius:50%;background:#FFD33F;box-shadow:inset -7px -4px 0 0 #fff;}
-  .palm-card{position:absolute;left:50%;width:62px;height:40px;margin-left:-31px;border-radius:8px;background:linear-gradient(180deg,#E8453F,#C22B26);box-shadow:0 6px 12px rgba(24,12,62,.26);transform-style:preserve-3d;}
+  .palm-card{position:absolute;left:50%;width:62px;height:87px;margin-left:-31px;border-radius:8px;background:linear-gradient(180deg,#E8453F,#C22B26);box-shadow:0 6px 12px rgba(24,12,62,.26);transform-style:preserve-3d;}
   .palm-card:after{content:"";position:absolute;inset:5px;border:1.5px solid rgba(255,255,255,.75);border-radius:5px;}
-  .swing-card{position:absolute;left:50%;width:76px;height:104px;margin-left:-38px;border-radius:12px;background:linear-gradient(180deg,#E8453F,#C9302B);box-shadow:0 18px 30px rgba(24,12,62,.4);will-change:transform;transform:translateX(0) rotateX(58deg) rotateZ(-7deg);transform-origin:center 80%;}
-  .swing-card:before{content:"";position:absolute;inset:7px;border:1.6px solid rgba(255,255,255,.85);border-radius:8px;}
-  .swing-card:after{content:"";position:absolute;top:50%;left:50%;width:34px;height:34px;margin:-17px 0 0 -17px;border-radius:50%;background:#fff;box-shadow:inset -11px -6px 0 0 #C9302B;}
   .tour{display:flex;align-items:center;gap:10px;background:rgba(255,255,255,.14);padding:7px 18px 7px 7px;border-radius:999px;align-self:center;margin-bottom:10px;color:#fff;font-family:var(--f);}
   .tour b{display:block;font-weight:800;font-size:16px;line-height:1.2;}
   .tour.moi{animation:pop .35s cubic-bezier(.2,1.3,.5,1);}
@@ -290,7 +286,7 @@
 <body>
 <div id="splash">
   <svg class="splash-moon" width="58" height="58" viewBox="0 0 64 64"><defs><mask id="spm"><rect width="64" height="64" fill="black"/><circle cx="28" cy="32" r="26" fill="white"/><circle cx="41" cy="25" r="21" fill="black"/></mask></defs><circle cx="28" cy="32" r="26" fill="#FFD33F" mask="url(#spm)"/></svg>
-  <div style="font-family:var(--d),sans-serif;font-weight:800;font-size:27px;color:#fff;letter-spacing:.5px;">Drinkeur</div>
+  <div style="font-family:var(--d),sans-serif;font-weight:800;font-size:27px;color:#fff;letter-spacing:.5px;">DRINKEUR</div>
   <div class="ldr-ring"></div>
 </div>
 <div id="app"></div>
@@ -407,7 +403,7 @@ function desc3d(){
   }
   if(S.screen==='ftd') return {magic:true, card:r?{v:g.target,s:g.s}:null, ok:r?r.ok:null};
   if(S.screen==='echelle') return {card:g.phase==='result'||(g.phase==='vu'&&!echelleAveugle())?g.card:null, ok:g.phase==='result'?g.guess===g.card.v:null, pop:g.phase==='result'};
-  if(S.screen==='palmier') return {phase:g.phase, stack:g.stack, ok:g.res?g.res.ok:null, tol:palmTol(g.stack), mine:myTurn(), bx:()=>S.game?S.game.bx:0};
+  if(S.screen==='palmier') return {phase:g.phase, pile:g.pile||[], ok:g.res?g.res.ok:null, last:g.last, lean:g.res&&!g.res.ok?g.chute:g.lean||[0,0], mine:myTurn(), pos:()=>S.game?palmPos():{x:0,z:0}};
   if(S.screen==='pmu') return g.side ? {pos:g.pos, side:g.side, winner:g.winner, second:g.second} : null;
   if(S.screen==='kinito') return {n:g.n, open:kinVu(), d:kinVu()?g.d:null};
   if(S.screen==='parano') return {n:g.n, f:g.phase==='res'?g.face:null, id:'pa'+g.n};
@@ -1000,7 +996,7 @@ const GAMES = [
  {id:'jamais', nom:"Je n'ai jamais", desc:"Avoue si tu l'as déjà fait… ou bois.", t:'J', col:'#46C2B0'},
  {id:'parano', nom:'Paranoïa', desc:'Réponds à une question par un prénom. Elle sera révélée, ou pas.', t:'P', col:'#3B2F8F'},
  {id:'echelle', nom:"C'est un 10 mais…", desc:'Fais deviner la note, de 1 à 10.', t:'10', img:'dix', col:'#4F86E0'},
- {id:'encheres', nom:'Les Enchères', desc:'Promets plus que les autres, puis prouve-le.', t:'E', col:'#4FA83A'},
+ {id:'encheres', nom:'Les Enchères', desc:'Promets plus que les autres, et tiens parole.', t:'E', col:'#4FA83A'},
  {id:'pref', nom:'Tu préfères', desc:'Choisis ton camp entre deux options.', t:'T', col:'#F0A93C'},
 ];
 
@@ -1040,8 +1036,8 @@ const ROUNDBTN="width:44px;height:44px;border-radius:15px;background:linear-grad
 function logoBlock(){
   const grad="background:linear-gradient(180deg,#FFFFFF 30%,#CDBBFF);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;";
   return `<div style="position:relative;display:inline-block;transform:rotate(-2deg);filter:drop-shadow(0 10px 26px rgba(0,0,0,.4));">
-    <div style="font-family:var(--d);font-weight:800;font-size:58px;line-height:1;letter-spacing:1px;white-space:nowrap;">
-      <span style="${grad}">Drinkeur</span>
+    <div style="font-family:var(--d);font-weight:800;font-size:54px;line-height:1;letter-spacing:1px;white-space:nowrap;">
+      <span style="${grad}">DRINKEUR</span>
     </div></div>`;
 }
 
@@ -1128,10 +1124,10 @@ SCREENS.hub = () => `<div class="pad fade">
     <div class="pill" style="background:rgba(255,255,255,.16);flex:none;">${S.players.length}</div>
   </div>
   <div class="panel" style="padding:10px;flex:1;overflow:auto;min-height:0;">
-    <div class="cap" style="color:var(--purple);padding:8px 8px 4px;">Cartes et dés</div>
-    ${GAMES.filter(g=>['bus','palmier','ftd','pmu','purple','tarot','kinito','echelle'].includes(g.id)).map((g,i)=>gameRow(g,i)).join('')}
-    <div class="cap" style="color:var(--purple);padding:16px 8px 4px;">Questions et défis</div>
-    ${GAMES.filter(g=>['vob','encheres','parano','jamais','pref'].includes(g.id)).map((g,i)=>gameRow(g,i)).join('')}
+    <div class="cap" style="color:var(--purple);padding:8px 8px 4px;">Cartes, dés et paris</div>
+    ${GAMES.filter(g=>['bus','palmier','ftd','pmu','purple','tarot','kinito','encheres','echelle'].includes(g.id)).map((g,i)=>gameRow(g,i)).join('')}
+    <div class="cap" style="color:var(--purple);padding:16px 8px 4px;">Jeux de questions</div>
+    ${GAMES.filter(g=>['vob','parano','jamais','pref'].includes(g.id)).map((g,i)=>gameRow(g,i)).join('')}
   </div>
   <div class="navdock" style="margin-top:16px;grid-template-columns:1fr 1fr;">
     <button class="navitem active" onclick="go('home')"><span class="navicon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V20a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V9.5"/><path d="M9.5 21v-6h5v6"/></svg></span>Accueil</button>
@@ -1743,8 +1739,52 @@ function palmRulesScreen(){
       : `<button class="btn sm" style="margin:8px 0 10px;" onclick="palmUI({save:1})">Sauvegarder ces règles</button>`) : ''}
     <button class="btn amber" onclick="palmUI()">${S.game.phase==='setup'?'Jouer avec ces règles':'Retour à la partie'}</button></div>`;
 }
-function startPalmier(){ S.game={deck:newDeck(), stack:0, card:null, phase:'setup', balance:true, bx:0, dir:1, res:null}; go('palmier'); }
-function palmTol(stack){ return Math.max(0.14, 0.42 - stack*0.008); }
+function startPalmier(){ S.game={deck:newDeck(), stack:0, card:null, phase:'setup', balance:true, pile:[], last:null, lean:[0,0], res:null}; go('palmier'); }
+/* Équilibre : g.pile = position [x,z] de chaque carte, l'axe de la bouteille étant en 0. Aucun hasard :
+   le tas tient tant que son centre de gravité reste au-dessus du bouchon. La carte qui tombe pèse
+   plus que les autres (l'élan), et plus le tas est haut, moins il pardonne. */
+const PALM_L=.31, PALM_P=.434, PALM_DEP=.06, PALM_BOUCHON=.21;   // demi-largeur, demi-profondeur, dépassement mini, rayon d'appui
+function palmPose(pile,x,z){
+  const q=pile[pile.length-1], dx=Math.abs(x-(q?q[0]:0)), dz=Math.abs(z-(q?q[1]:0));
+  return {dessus:dx<PALM_L*1.8 && dz<PALM_P*1.8, cotes:q?(dx>=PALM_DEP)+(dz>=PALM_DEP):2, appui:dx<PALM_L && dz<PALM_P};
+}
+// Penchant du tas une fois la carte tombée : [x,z], il bascule quand la longueur atteint 1
+function palmPenche(pile,x,z){
+  const n=pile.length, elan=2+n, lim=Math.max(.09,PALM_BOUCHON*Math.pow(.97,n));
+  return [0,1].map(i=>(pile.reduce((t,c)=>t+c[i],0)+elan*(i?z:x))/(n+elan)/lim);
+}
+// Carte tenue en main : propre à chaque téléphone, celle du joueur est suivie en direct par les autres
+function palmPos(){
+  const g=S.game, k=S.turn+'-'+(g.pile||[]).length+'-'+g.deck.length;
+  if(!S.palmP || S.palmP.k!==k) S.palmP={k, x:(S.turn%2?-1:1)*.8, z:.35};
+  return S.palmP;
+}
+function palmDit(){
+  const p=palmPos(), e=palmPose(S.game.pile,p.x,p.z);
+  return !e.dessus?'Amène la carte au-dessus de la bouteille.':e.cotes<2?(e.cotes?'Encore un côté':'Deux côtés de la carte')+' à faire dépasser.':'Lâche-la quand tu le sens.';
+}
+function palmMontre(){          // sans re-rendu : la carte suit le doigt
+  const p=palmPos(), t=document.getElementById('palmDit'), c=document.getElementById('swing');
+  if(t && myTurn()) t.textContent=palmDit();
+  if(c) c.style.transform=`translate(${p.x*100}px,${p.z*53}px) rotateX(58deg)`;
+}
+(()=>{
+  let d=null, envoi=0;
+  const tient=()=>S.screen==='palmier' && S.game && S.game.phase==='balance' && myTurn();
+  addEventListener('pointerdown',e=>{ if(d || !tient() || !(e.target.closest&&e.target.closest('#palmZone'))) return; d={id:e.pointerId, x:e.clientX, y:e.clientY, m:0}; });
+  addEventListener('pointermove',e=>{
+    if(!d || e.pointerId!==d.id) return; if(!tient()){ d=null; return; }
+    const p=palmPos(), dx=e.clientX-d.x, dy=e.clientY-d.y, m=on3d()?D3.glisse(dx,dy):[dx/100,dy/53];
+    d.x=e.clientX; d.y=e.clientY; d.m+=Math.abs(dx)+Math.abs(dy);
+    p.x=Math.max(-.95,Math.min(.95,p.x+m[0])); p.z=Math.max(-.9,Math.min(.9,p.z+m[1])); palmMontre();
+    if(Room.active && !envoi) envoi=setTimeout(()=>{ envoi=0; Room.fx({palm:[p.k,p.x,p.z]}); },120);   // au plus 8 fois par seconde, dernière position comprise
+  });
+  addEventListener('pointerup',e=>{
+    if(!d || e.pointerId!==d.id) return; const m=d.m; d=null; if(m<6 || !tient()) return;
+    const p=palmPos(), o=palmPose(S.game.pile,p.x,p.z); if(o.dessus && o.cotes>=2) palmierDrop(p.x,p.z);
+  });
+  addEventListener('pointercancel',e=>{ if(d && e.pointerId===d.id) d=null; });
+})();
 function svgPalmBottle(){
   return `<svg width="96" height="192" viewBox="0 0 96 192" style="display:block;">
   <defs>
@@ -1772,24 +1812,12 @@ function svgPalmBottle(){
   </svg>`;
 }
 function palmierScene(g){
-  if(on3d()) return `<div style="margin:-16px;">${s3d('palm','min(370px,44vh)','')}</div>`;
-  // Géométrie : le bouchon culmine à 178px du sol (SVG 192, capsule y=14) ;
-  // une carte posée (rotateX 58°) a son ellipse visuelle centrée sur le milieu
-  // de sa boîte -> bottom = 178-20 pour que la 1re carte repose SUR le bouchon.
-  const CAP=158, STEP=8, shown=Math.min(g.stack,8);
-  let cards=''; for(let i=0;i<shown;i++){
-    const rot=(i%2?1:-1)*(4+i*1.5); const y=CAP+i*STEP;
-    cards+=`<div class="palm-card" style="bottom:${y}px;transform:rotateX(58deg) rotateZ(${rot}deg);"></div>`;
-  }
-  let zone='', swing='';
-  if(g.phase==='balance'){
-    // La zone contient toujours la carte entière (demi-carte 38px) + la marge
-    // de tolérance : large au départ, elle se resserre un peu à chaque carte.
-    const tol=palmTol(g.stack), zw=Math.round(2*(tol*120+38))+8, top=CAP+shown*STEP;
-    zone=`<div id="palm-zone" style="position:absolute;left:50%;bottom:${top+4}px;width:${zw}px;height:78px;margin-left:-${zw/2}px;border-radius:18px;background:rgba(25,169,116,.13);border:2px dashed rgba(25,169,116,.45);transition:border-color .1s;"></div>`;
-    swing=`<div id="swing" class="swing-card" style="bottom:${top+18}px;"></div>`;
-  }
-  return `<div class="palm-stage">${zone}<div style="position:absolute;bottom:0;left:50%;transform:translateX(-50%);">${svgPalmBottle()}</div>${cards}${swing}</div>`;
+  if(on3d()) return `<div style="margin:-16px;">${s3d('palm',g.phase==='balance'?'min(460px,52vh)':'min(350px,41vh)','')}</div>`;
+  // Sans 3D : 100px par unité, cartes vues en plongée (rotateX 58°), le bouchon culmine à 178px du sol
+  const pile=g.pile||[], pas=Math.min(4,70/Math.max(1,pile.length)), l=g.phase==='result'&&!g.res.ok?[0,0]:g.lean||[0,0];
+  const cartes=pile.map((c,i)=>`<div class="palm-card" style="bottom:${134+i*pas-c[1]*53}px;transform:translateX(${c[0]*100}px) rotateX(58deg);"></div>`).join('');
+  const p=palmPos(), main=g.phase==='balance'?`<div id="swing" class="palm-card" style="bottom:${146+pile.length*pas}px;transform:translate(${p.x*100}px,${p.z*53}px) rotateX(58deg);"></div>`:'';
+  return `<div class="palm-stage"><div style="position:absolute;inset:0;transform-origin:50% 100%;transform:rotate(${l[0]*4}deg);"><div style="position:absolute;bottom:0;left:50%;transform:translateX(-50%);">${svgPalmBottle()}</div>${cartes}</div>${main}</div>`;
 }
 SCREENS.palmier = () => {
   const g=S.game; let mid, actions;
@@ -1798,7 +1826,7 @@ SCREENS.palmier = () => {
     mid=`${s3d('still','min(230px,28vh)',`<div style="display:flex;justify-content:center;margin-bottom:4px;" class="pop">${svgPalmBottle()}</div>`)}
       <div class="gpanel" style="padding:24px;text-align:center;">
        <h2 style="font-size:23px;color:#fff;">Mini-jeu d'équilibre ?</h2>
-       <div class="sub" style="margin-top:12px;">Avec : après chaque carte, pose-la en équilibre sur le palmier (rate = 3 gorgées). Sans : on applique seulement les règles des cartes.</div>
+       <div class="sub" style="margin-top:12px;">Avec : après chaque carte, pose-la du bout du doigt sur la bouteille, avec deux côtés qui dépassent. Si le tas tombe, tu bois 3 gorgées. Sans : on applique seulement les règles des cartes.</div>
        <div class="row" style="margin-top:22px;"><button class="btn" onclick="palmSetBalance(true)">Avec</button><button class="btn dark" onclick="palmSetBalance(false)">Sans</button></div></div>${palmChip()}`;
     return `<div class="pad fade">${gameHead('Palmier', '<div style="width:44px;"></div>')}${choixNote()}<div class="gamebody">${mid}</div></div>`;
   }
@@ -1812,42 +1840,31 @@ SCREENS.palmier = () => {
       <div class="sub" style="font-size:14px;margin-top:5px;">${r[1]}</div></div>`;
     actions=g.balance ? `<button class="btn amber" onclick="palmierBalance()">Poser sur le palmier</button>` : `<button class="btn primary" onclick="palmierNext()">Au joueur suivant</button>`;
   } else if(g.phase==='balance'){
-    mid=`<div class="gpanel" style="padding:16px;">${palmierScene(g)}</div><div class="sub center" style="font-family:var(--f);font-weight:700;margin-top:10px;">${iAmActor()?'Pose quand la carte est <span style="color:#7BE8C0;">verte</span> (dans la zone) ! Elle rétrécit à chaque carte posée…':cur().name+' cherche le bon moment pour poser…'}</div>`;
-    actions=`<button class="btn amber" onclick="palmierDrop(S.game.bx)">POSER</button>`;
+    mid=`<div id="palmZone" class="gpanel" style="padding:16px;touch-action:none;cursor:grab;">${palmierScene(g)}</div><div id="palmDit" class="sub center" style="font-family:var(--f);font-weight:700;margin-top:12px;">${myTurn()?palmDit():esc(cur().name)+' pose sa carte.'}</div>`;
+    actions='';
   } else {
-    mid=`<div class="gpanel" style="padding:16px;">${palmierScene(g)}</div><div class="gpanel" style="margin-top:12px;padding:16px;text-align:center;"><b style="font-family:var(--f);font-size:18px;color:${g.res.ok?'#7BE8C0':'#FF9A8B'};">${g.res.title}</b><div class="sub" style="font-size:14px;margin-top:4px;">${g.res.msg}</div></div>`;
-    actions=`<button class="btn primary" onclick="palmierNext()">Au joueur suivant</button>`;
+    const vu=apres('pal'+g.deck.length+S.turn,g.res.ok?900:1500);
+    mid=`<div class="gpanel" style="padding:16px;">${palmierScene(g)}</div><div class="gpanel" style="margin-top:12px;padding:16px;text-align:center;${vu}"><b style="font-family:var(--f);font-size:18px;color:${g.res.ok?'#7BE8C0':'#FF9A8B'};">${g.res.title}</b><div class="sub" style="font-size:14px;margin-top:4px;">${g.res.msg}</div></div>`;
+    actions=`<button class="btn primary" style="${vu}" onclick="palmierNext()">Au joueur suivant</button>`;
   }
-  return `<div class="pad fade">${gameHead('Palmier', `<div class="pill">Palmier ${g.stack}</div>`)}${turnBanner()}<div class="gamebody">${mid}</div>${actions}</div>`;
+  return `<div class="pad${fondu('pal'+g.phase+S.turn+g.deck.length)}">${gameHead('Palmier', `<div class="pill">${g.stack} carte${g.stack>1?'s':''}</div>`)}${turnBanner()}<div class="gamebody">${mid}</div>${actions}</div>`;
 };
 function palmSetBalance(on){ S.game.balance=on; S.game.phase='draw'; render(); }
 function palmierTirer(){ if(S.game.phase!=='draw') return; S.game.card=draw(S.game.deck); S.game.phase='rule'; render(); }
-function palmierBalance(){ const g=S.game; if(g.phase!=='rule') return; g.phase='balance'; g.bx=0; g.dir=1; render(); startSwing(); }
-function startSwing(){
-  if(S.timer) clearInterval(S.timer);
-  // En ligne, seul l'acteur anime/décide sa carte : évite tout désaccord host/invité.
-  if(typeof Room!=='undefined' && Room.active && !myTurn()) return;
-  S.timer=setInterval(()=>{ const g=S.game; if(!g||g.phase!=='balance'){clearInterval(S.timer);S.timer=null;return;}
-    g.bx+=g.dir*0.04; if(g.bx>=1){g.bx=1;g.dir=-1;} if(g.bx<=-1){g.bx=-1;g.dir=1;}
-    if(on3d()) return;                               // la scène 3D lit g.bx directement
-    const el=document.getElementById('swing'); if(!el){ clearInterval(S.timer); S.timer=null; return; }
-    const inZone=Math.abs(g.bx)<palmTol(g.stack);
-    el.style.transform='translateX('+(g.bx*120)+'px) rotateX(58deg) rotateZ('+(-7 + g.bx*8)+'deg)';
-    // on garde le dos "lune rouge" ; la zone valide est signalée par un halo vert, pas en repeignant la carte
-    el.style.boxShadow=inZone?'0 0 0 4px rgba(80,230,170,.85),0 0 26px rgba(60,220,160,.55),0 18px 30px rgba(24,12,62,.4)':'0 18px 30px rgba(24,12,62,.4)';
-    const ring=document.getElementById('palm-zone'); if(ring) ring.style.borderColor=inZone?'rgba(80,230,170,.95)':'rgba(25,169,116,.45)';
-  },16);
-}
-// bx = position de la carte au moment du tap, mesurée sur le téléphone du joueur :
-// l'hôte ne la connaît pas, il jugerait sinon avec la sienne (toujours centrée).
-function palmierDrop(bx){
-  if(S.timer){clearInterval(S.timer);S.timer=null;}
-  const g=S.game; if(!g||g.phase!=='balance') return;
-  if(typeof bx==='number' && isFinite(bx)) g.bx=Math.max(-1,Math.min(1,bx));
-  const off=Math.abs(g.bx), tol=palmTol(g.stack);
-  if(off<tol){ g.stack++; haptic('ok'); g.res={ok:true, title:'En équilibre !', msg:'La carte tient — palmier à '+g.stack+'. (Applique aussi la règle de ta carte.)'}; g.phase='result'; render(); if(g.stack>0 && g.stack%5===0) burstConfetti(18); return; }
-  drink(S.turn,3); haptic('fail'); g.res={ok:false, title:'Le palmier s’effondre !', msg:'Carte ratée : bois 3 gorgées. On repart de zéro.'}; g.stack=0;
-  g.phase='result'; render();
+function palmierBalance(){ const g=S.game; if(g.phase!=='rule') return; g.phase='balance'; g.res=null; render(); }
+// x, z : endroit où la carte est lâchée, mesuré sur le téléphone du joueur. L'hôte juge.
+function palmierDrop(x,z){
+  const g=S.game; if(!g || g.phase!=='balance' || !Number.isFinite(x) || !Number.isFinite(z)) return;
+  const e=palmPose(g.pile,x,z); if(!e.dessus || e.cotes<2) return;
+  const l=palmPenche(g.pile,x,z), f=Math.hypot(l[0],l[1]), ok=e.appui && f<1; g.last=[x,z]; g.phase='result';
+  if(ok){
+    g.pile.push([x,z]); g.stack=g.pile.length; g.lean=l;
+    g.res={ok, title:f>.7?'Ça tient de justesse !':'En équilibre !', msg:f>.7?'Le tas penche. La prochaine carte doit le redresser.':g.stack+' carte'+(g.stack>1?'s':'')+' sur la bouteille.'};
+  } else {
+    const n=g.pile.length; g.pile=[]; g.stack=0; g.lean=[0,0]; g.chute=f>.01?[l[0]/f,l[1]/f]:[1,0];
+    drink(S.turn,3); g.res={ok, title:n?'Tout s’effondre !':'La carte tombe !', msg:(e.appui&&f<1.6&&n>6?'Le tas était trop haut pour ce déséquilibre.':'Trop au bord.')+' Tu bois 3 gorgées.'};
+  }
+  render(); setTimeout(()=>{ haptic(ok?'ok':'fail'); if(ok && g.stack%5===0) burstConfetti(18); }, on3d()?(ok?450:950):0);
 }
 function palmierNext(){ const g=S.game; if(g.phase!=='result'&&g.phase!=='rule') return; nextTurn(); g.phase='draw'; g.card=null; g.res=null; render(); }
 
@@ -2995,6 +3012,7 @@ function pressChip(label){
 }
 window.onNetFx=function(f){
   if(f && f.fete){ f.fete==='feu'?fireworks():burstConfetti(f.n); return; }
+  if(f && f.palm){ if(S.screen==='palmier' && S.game && !myTurn()){ const [k,x,z]=f.palm; if(Number.isFinite(x)&&Number.isFinite(z)&&k===palmPos().k){ Object.assign(S.palmP,{x,z}); palmMontre(); } } return; }
   if(!f || !f.fn) return;
   const el=fxFindTarget(f.fn,f.a);
   if(!el) return;
@@ -3008,8 +3026,6 @@ window.onNetFx=function(f){
 function postRender(){
   fxLayer(); sync3d(); enTic();
   if(S.screen!=='palmier') S.palmUI=null;
-  // En ligne, l'action passe par l'hôte : c'est ici que le balancier démarre chez celui qui joue
-  if(S.screen==='palmier' && S.game && S.game.phase==='balance' && !S.timer && myTurn()) startSwing();
   // 1) barres à croissance (Tu préfères, etc.)
   document.querySelectorAll('[data-grow]').forEach(el=>{
     const w=el.dataset.grow; requestAnimationFrame(()=>requestAnimationFrame(()=>{ el.style.width=w; }));
@@ -3025,7 +3041,7 @@ function postRender(){
   // 3) « +N gorgées » flottant quand un score monte
   const snap={}; S.players.forEach(pl=>{ snap[pl.pid||pl.name]=pl.gorgees||0; });
   const old=window.__scoreSnap||null, memeEcran=window.__scoreEcran===S.screen;
-  if(old && memeEcran && enJeu && !['tarot','kinito','parano','encheres'].includes(S.screen)){   // ici, le bilan dit déjà qui boit quoi
+  if(old && memeEcran && enJeu && !['tarot','kinito','parano','encheres','palmier'].includes(S.screen)){   // ici, le bilan dit déjà qui boit quoi
     let spawns=0;
     S.players.forEach(pl=>{
       const k=pl.pid||pl.name, d=(pl.gorgees||0)-(old[k]!=null?old[k]:(pl.gorgees||0));
@@ -3609,7 +3625,7 @@ if(!netResume()) render();
 
 /* La 3D (~150 Ko compressés) se charge après l'accueil, sans le ralentir. */
 addEventListener('d3ready', ()=>{ const ae=document.activeElement; if(!(ae && /^(INPUT|TEXTAREA)$/.test(ae.tagName)) && (S.screen==='home' || S.screen==='scores' || !NON_GAME_SCREENS.includes(S.screen))) render(); });
-{ const sc=document.createElement('script'); sc.src='scene3d.js?v=71b9c172'; sc.async=true; document.head.appendChild(sc); }
+{ const sc=document.createElement('script'); sc.src='scene3d.js?v=d762552e'; sc.async=true; document.head.appendChild(sc); }
 
 </script>
 </body>
