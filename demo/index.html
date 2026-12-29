@@ -53,9 +53,9 @@
      On dessine sur tout l'écran, mais les boutons restent au-dessus de --trou. Voir caleEcran(). */
   :root{--sat:env(safe-area-inset-top,0px);--trou:0px;--ecran:100dvh;--sab:env(safe-area-inset-bottom,0px);}
   /* App installée : iOS floute aussi une bande sous l'heure, plus bas que la zone annoncée */
-  html.installee{--sat:calc(env(safe-area-inset-top,0px) + 34px);}
+  html.installee{--sat:calc(env(safe-area-inset-top,0px) + 34px);--sab:6px;}   /* boutons juste au-dessus de la barre d'accueil */
   html.installee .pbet-note{display:none;}
-  html.courte{--sab:max(env(safe-area-inset-bottom,0px),var(--trou));background:#17074C !important;overscroll-behavior:none;}
+  html.courte{--sab:max(6px,calc(var(--trou) - 12px));background:#17074C !important;overscroll-behavior:none;}
   html.courte #app{position:fixed;top:0;left:0;right:0;margin:0 auto;height:var(--ecran);min-height:0;}
   html.courte #splash,html.courte .net-loader{bottom:calc(-1 * var(--trou));}
   #sonde{position:fixed;visibility:hidden;pointer-events:none;width:0;padding:max(20px,var(--sat)) 0 calc(20px + var(--sab));}
@@ -69,6 +69,12 @@
     linear-gradient(0deg,#18084F var(--trou),rgba(24,8,79,0) calc(var(--trou) + 84px)),
     radial-gradient(120% 55% at 50% 12%,rgba(123,87,242,.26),transparent 62%);
     color:#fff;display:flex;flex-direction:column;overflow:hidden;}
+  .ftd-kb{display:flex;flex-wrap:wrap;justify-content:center;gap:9px;}
+  #app .ftd-k{width:calc(20% - 7.2px);height:clamp(54px,9.6vh,84px);padding:0;border:none;border-radius:16px;background:linear-gradient(180deg,#fff,#ECE6FF);color:#3A2299;font-family:var(--d);font-weight:800;font-size:clamp(24px,3.5vh,30px);line-height:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;box-shadow:0 4px 0 #B9A8F0,0 8px 16px rgba(10,4,40,.25);cursor:pointer;}
+  #app .ftd-k:disabled{background:rgba(255,255,255,.07);color:rgba(255,255,255,.3);box-shadow:none;cursor:default;}
+  .ftd-k span{display:flex;gap:4px;} .ftd-k i,.ftd-leg i{width:7px;height:7px;border-radius:50%;background:#6A4BE0;}
+  .ftd-k:disabled i{background:rgba(255,255,255,.3);} #app .ftd-k i.t,.ftd-leg i{background:#F0463A;} #app .ftd-k:disabled i.t{opacity:.6;}
+  .ftd-leg{display:flex;align-items:center;justify-content:center;gap:7px;font-size:13px;margin-top:12px;}
   .pad{position:relative;z-index:1;padding:max(20px,var(--sat)) 20px calc(20px + var(--sab));flex:1;display:flex;flex-direction:column;min-height:0;}
   h1{font-family:var(--d);font-weight:800;letter-spacing:-.4px;line-height:1.05;}
   h2{font-family:var(--d);font-weight:700;letter-spacing:-.2px;line-height:1.15;}
@@ -259,7 +265,7 @@
 </style>
 <script src="config.js?v=1655bf90"></script>
 <script src="qr.js?v=7501f386"></script>
-<script src="net.js?v=8bfa79df"></script>
+<script src="net.js?v=ce6282f1"></script>
 </head>
 <body>
 <div id="splash">
@@ -573,9 +579,9 @@ function avatarInline(p,size){
   return `<span style="${st}background:${(p&&p.color)||'#6C4FE0'};color:#fff;font-family:var(--f);font-weight:800;font-size:${Math.round(size*0.46)}px;text-align:center;line-height:${size}px;">${(p&&p.name?p.name[0]:'?').toUpperCase()}</span>`;
 }
 // prénom (violet clair) + mini-avatar collé, pour styliser les phrases ciblées
-function playerTag(p){ return `<b style="color:#D2C3FF;">${p.name}</b>${avatarInline(p,28)}`; }
+function playerTag(p){ return `<span style="white-space:nowrap;"><b style="color:#D2C3FF;">${p.name}</b>${avatarInline(p,28)}</span>`; }
 function openAvatar(i){ const src=Room.active?Room.players:S.players; S.avatarPicker=i; S.avSex=(src[i]&&src[i].avatar&&src[i].avatar.g)||'Homme'; go('avatars'); }
-function closeAvatar(){ const t=S.profileThen; S.profileThen=null; S.avatarPicker=null;
+function closeAvatar(){ const t=S.profileThen; S.avatarSuite=false; S.profileThen=null; S.avatarPicker=null;
   go(Room.active?'lobby':(t?'online':'setup')); }
 function selectAvSex(g){ S.avSex=g; render(); }
 function setMyName(v){
@@ -590,17 +596,20 @@ function setMyName(v){
       if(Room.isHost) Room.pushState();
       else Room.transport.broadcast('hello',{pid:Room.me.pid,name:Room.me.name,avatar:Room.me.avatar});
     },450);
+  } else if(S.profileThen){ Room.saveIdentity({name:nom});
   } else {
-    Room.saveIdentity({name:nom});
     const j = S.avatarPicker; if(S.players[j]) S.players[j].name = nom;
     saveSession();
   }
   // on met juste à jour le bouton, sans re-render : le clavier reste ouvert
   const b=document.querySelector('.btn.amber');
-  if(b && S.profileThen){ const ok=nom.trim().length>0;
+  if(b && S.profileThen){ const ok=profilPret(); b.textContent=profilCta();
     b.style.opacity = ok?'':'.5'; b.style.pointerEvents = ok?'':'none'; }
 }
+const profilPret=()=>!!((Room.me.name||'').trim() && sexOf(Room.me));
+const profilCta=()=>!(Room.me.name||'').trim()?'Entre ton prénom':!sexOf(Room.me)?'Choisis ton avatar':S.profileThen==='host'?'Créer le salon':'Rejoindre';
 function profileDone(){
+  if(S.profileThen && !profilPret()) return;
   const suite = S.profileThen; S.profileThen=null; S.avatarPicker=null;
   if(suite==='host') return netHost();
   if(suite==='join') return netJoin();
@@ -623,10 +632,11 @@ function pickAvatar(i,idx){
     if(S.profileThen){ render(); return; }        // on reste sur le profil tant qu'on n'a pas validé
     S.avatarPicker=null; go('lobby'); return;
   }
+  if(S.profileThen){ Room.saveIdentity({avatar:av}); render(); return; }   // profil Online : ne touche pas aux joueurs du Party mode
   if(S.players[i]) S.players[i].avatar=av;
-  Room.saveIdentity({avatar:av});
-  if(S.profileThen){ render(); return; }
-  S.avatarPicker=null; saveSession(); go('setup');
+  S.avatarPicker=null; saveSession();
+  if(S.avatarSuite){ S.avatarSuite=false; return newParty(); }
+  go('setup');
 }
 // Taille de police dynamique : texte court = gros, texte long = plus petit
 function qz(t){ const n=(t||'').length; return n<30?38:n<48?33:n<72?28:n<110?23:20; }
@@ -890,7 +900,7 @@ const GAMES = [
  {id:'purple', nom:'Purple', desc:'Rouge, noir ou purple ?', t:'P', col:'#8B5CF6'},
  {id:'vob', nom:'Action ou Vérité', desc:'Réponds, fais le gage, ou bois.', t:'A', col:'#FF6F6F'},
  {id:'jamais', nom:"Je n'ai jamais", desc:"Avoue si tu l'as déjà fait… ou bois.", t:'J', col:'#46C2B0'},
- {id:'echelle', nom:"L'Échelle", desc:'Un chiffre de 1 à 10, fais-nous deviner.', t:'E', col:'#4F86E0'},
+ {id:'echelle', nom:"C'est un 10 mais…", desc:'Fais deviner la note, de 1 à 10.', t:'10', img:'10mais', col:'#4F86E0'},
  {id:'pref', nom:'Tu préfères', desc:'Choisis ton camp entre deux options.', t:'T', col:'#F0A93C'},
 ];
 
@@ -899,12 +909,12 @@ const SCREENS = {};
 SCREENS.avatars = () => {
   const i=S.avatarPicker, sex=S.avSex||'Homme';
   const src=(typeof Room!=='undefined'&&Room.active)?Room.players:S.players;
-  const cur=(i!=null&&src[i]&&src[i].avatar)?src[i].avatar.img:null;
+  const qui=S.profileThen?Room.me:src[i], cur=(qui&&qui.avatar)?qui.avatar.img:null;
   const tab=(g)=>`<button onclick="selectAvSex('${g}')" style="flex:1;height:42px;border-radius:999px;border:none;background:${g===sex?'#fff':'transparent'};color:${g===sex?'var(--indigo)':'#fff'};font-family:var(--d);font-weight:800;font-size:15px;cursor:pointer;">${g}</button>`;
   const tile=(idx)=>{ const img=AVATARS[sex][idx], sel=img===cur;
     return `<button onclick="pickAvatar(${i},${idx})" style="border:none;background:transparent;cursor:pointer;padding:0;display:flex;justify-content:center;transition:transform .08s;" onpointerdown="this.style.transform='scale(.93)'" onpointerup="this.style.transform=''"><div style="border-radius:50%;${sel?'box-shadow:0 0 0 4px var(--amber),0 0 26px rgba(255,201,60,.55);':''}">${avatar({avatar:{img,c:'#2A1F4A'}},96)}</div></button>`; };
   const online = (typeof Room!=='undefined') && Room.active;
-  let monNom = online ? (Room.me.name||'') : ((src[i]&&src[i].name)||'');
+  let monNom = online ? (Room.me.name||'') : ((qui&&qui.name)||'');
   if(monNom==='Invité') monNom='';   // vieux défaut : on ne pré-remplit plus
   const nomFieldy = `<div style="margin-top:14px;">
       <div class="cap" style="margin-bottom:8px;">Ton prénom</div>
@@ -913,16 +923,15 @@ SCREENS.avatars = () => {
         onkeydown="if(event.key==='Enter')this.blur()"
         style="width:100%;height:60px;border-radius:18px;background:rgba(255,255,255,.14);border:none;outline:none;padding:0 18px;font-family:var(--f);font-weight:800;font-size:21px;color:#fff;">
     </div>`;
-  const pret = String(monNom).trim().length>0;
+  const pret = !S.profileThen || profilPret();
   return `<div class="pad fade">
-    <div class="hdr"><button class="iconbtn" onclick="closeAvatar()">${CHEV}</button><h2 style="flex:1;text-align:center;font-size:21px;">Ton profil</h2><div style="width:44px"></div></div>
-    ${nomFieldy}
-    <div class="cap" style="margin:18px 0 8px;">Ton avatar</div>
+    <div class="hdr"><button class="iconbtn" onclick="closeAvatar()">${CHEV}</button><h2 style="flex:1;text-align:center;font-size:21px;">${S.avatarSuite&&qui?`Avatar de ${esc(qui.name)}`:'Ton profil'}</h2><div style="width:44px"></div></div>
+    ${S.avatarSuite?'<div style="height:14px;flex:none;"></div>':nomFieldy+'<div class="cap" style="margin:18px 0 8px;">Ton avatar</div>'}
     <div style="display:flex;background:rgba(255,255,255,.14);border-radius:999px;padding:4px;">${tab('Homme')}${tab('Femme')}</div>
     <div style="flex:1;overflow:auto;min-height:0;padding:22px 2px 14px;">
       <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:18px;justify-items:center;">${AVATARS[sex].map((_,idx)=>tile(idx)).join('')}</div>
     </div>
-    ${S.profileThen?`<button class="btn amber" style="${pret?'':'opacity:.5;pointer-events:none;'}" onclick="profileDone()">${S.profileThen==='host'?'Créer le salon':'Rejoindre'}</button>`:''}
+    ${S.profileThen?`<button class="btn amber" style="${pret?'':'opacity:.5;pointer-events:none;'}" onclick="profileDone()">${profilCta()}</button>`:''}
   </div>`;
 };
 
@@ -1032,7 +1041,7 @@ SCREENS.hub = () => `<div class="pad fade">
 
 function gameRow(g,i){
   return `<div class="gamerow" onclick="chooseGame('${g.id}')">
-    <div class="gtile" style="background:${g.col};position:relative;overflow:hidden;">${g.t}<img src="assets/jeu-${g.id}.webp" alt="" loading="lazy" decoding="async" onerror="this.remove()" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;"></div>
+    <div class="gtile" style="background:${g.col};position:relative;overflow:hidden;">${g.t}<img src="assets/jeu-${g.img||g.id}.webp" alt="" loading="lazy" decoding="async" onerror="this.remove()" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;"></div>
     <div style="flex:1;"><h2 style="font-size:16px;color:var(--ink);">${g.nom}</h2><div class="sub" style="color:var(--ink2);font-size:12px;">${g.desc}</div></div>
     <span style="color:var(--ink2);font-weight:800;font-size:22px;">›</span></div>`;
 }
@@ -1512,37 +1521,22 @@ const ftdReste=v=>4-((S.game.tombees||{})[v]||0);
 function startFtd(){ ftdCarte(null,null); go('ftd'); }
 function ftdNext(){ if(!S.reveal) return; const g=S.game; nextTurn(); ftdCarte(g.deck,g.tombees); render(); }
 SCREENS.ftd = () => {
-  const g=S.game,r=S.reveal; let mid,actions;
+  const g=S.game, r=S.reveal;
+  const carte=(h,repli)=>`<div style="flex:1;min-height:96px;display:flex;align-items:center;justify-content:center;"><div style="width:100%;height:100%;max-height:${h}px;display:flex;align-items:center;justify-content:center;">${s3d('deck','100%',repli)}</div></div>`;
+  const texte=(t,c,m,cm)=>`<div style="text-align:center;padding:6px 0 16px;"><b style="display:block;font-family:var(--d);font-weight:800;font-size:25px;line-height:1.2;color:${c};">${t}</b><div class="sub" style="font-size:15px;margin-top:5px;${cm?`color:${cm};font-weight:700;`:''}">${m}</div></div>`;
+  let corps;
   if(r){
-    actions=`<button class="btn primary" onclick="ftdNext()">Au joueur suivant</button>`;
-    mid=`<div class="gpanel" style="padding:22px;text-align:center;">
-       ${s3d('deck','min(230px,28vh)',`<div class="cflip" style="display:flex;justify-content:center;">${cardHTML({v:g.target,s:g.s},120,168)}</div>`)}
-       <div class="drop" style="margin-top:16px;"><b style="font-family:var(--f);font-size:20px;color:${r.ok?'#7BE8C0':'#FF9A8B'};">${r.title}</b><div class="sub" style="font-size:14px;margin-top:4px;">${r.msg}</div></div></div>`;
+    corps=carte(240,`<div class="cflip">${cardHTML({v:g.target,s:g.s},120,168)}</div>`)
+      +texte(r.title,r.ok?'#7BE8C0':'#FF9A8B',r.msg)+`<button class="btn primary" onclick="ftdNext()">Au joueur suivant</button>`;
   } else {
-    const jeton=(x,y,c)=>`<div style="position:absolute;${x};${y};width:34px;height:34px;border-radius:50%;background:${c};box-shadow:0 3px 0 rgba(0,0,0,.35),inset 0 0 0 4px rgba(255,255,255,.75),inset 0 0 0 7px ${c};"></div>
-      <div style="position:absolute;${x.replace(/(\d+)px/,(m,v)=>(+v+5)+'px')};${y.replace(/(\d+)px/,(m,v)=>(+v+6)+'px')};width:34px;height:34px;border-radius:50%;background:${c};opacity:.55;z-index:-1;"></div>`;
-    mid=`<div class="gpanel" style="padding:18px;text-align:center;">
-       <div class="cap" style="margin-bottom:12px;">Le donneur</div>
-       ${s3d('deck','min(190px,calc(34vh - 97px))',`<div style="position:relative;border-radius:24px;padding:30px 16px 26px;background:radial-gradient(120% 95% at 50% 18%,#3A1E86 0%,#241060 58%,#150941 100%);box-shadow:inset 0 0 60px rgba(0,0,0,.42),0 12px 26px rgba(10,4,40,.4);overflow:hidden;">
-         <svg class="aura-rays" viewBox="0 0 100 100" style="position:absolute;left:50%;top:50%;width:560px;height:560px;margin:-280px 0 0 -280px;pointer-events:none;opacity:.6;">
-           ${[0,45,90,135,180,225,270,315].map(a=>`<path d="M50 50 L46.5 0 L53.5 0 Z" transform="rotate(${a} 50 50)" fill="url(#rayG)"/>`).join('')}
-           <defs><linearGradient id="rayG" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#FFD33F" stop-opacity=".14"/><stop offset=".55" stop-color="#B08CFF" stop-opacity=".07"/><stop offset="1" stop-color="#B08CFF" stop-opacity="0"/></linearGradient></defs>
-         </svg>
-         <div style="position:absolute;left:50%;top:50%;width:340px;height:340px;margin:-170px 0 0 -170px;border-radius:50%;background:radial-gradient(circle,rgba(255,211,63,.22) 0%,rgba(150,100,255,.16) 38%,transparent 68%);pointer-events:none;"></div>
-         ${[[14,18,3,'0s','3.2s'],[86,14,2.4,'.9s','4.1s'],[8,74,2.2,'1.6s','3.6s'],[90,70,3,'.4s','4.4s'],[24,90,2,'2.1s','3.1s'],[74,92,2.6,'1.2s','3.9s']].map(sp=>`
-           <svg class="aura-spark" viewBox="0 0 12 12" style="position:absolute;left:${sp[0]}%;top:${sp[1]}%;width:${sp[2]*4}px;height:${sp[2]*4}px;--dl:${sp[3]};--d:${sp[4]};--o:.8;pointer-events:none;"><path d="M6 0 C6.5 4.7 7.3 5.5 12 6 C7.3 6.5 6.5 7.3 6 12 C5.5 7.3 4.7 6.5 0 6 C4.7 5.5 5.5 4.7 6 0 Z" fill="#FFE9A0"/></svg>`).join('')}
-         <div style="position:absolute;left:50%;bottom:14px;width:190px;height:26px;margin-left:-95px;border-radius:50%;background:radial-gradient(closest-side,rgba(150,100,255,.5),transparent);filter:blur(4px);pointer-events:none;"></div>
-         <div class="hs-float" style="display:flex;justify-content:center;position:relative;filter:drop-shadow(0 24px 26px rgba(90,40,200,.5));">${cardBack(172,240)}</div>
-       </div>`)}
-       <div style="margin-top:16px;"><b style="font-family:var(--f);font-size:17px;color:${g.hint?'#5CE0BC':'#fff'};">${g.hint||'Devine la valeur de la carte.'}</b><div class="sub" style="font-size:13px;margin-top:4px;${g.tries===1?'color:#FFB16E;font-weight:800;':''}">${g.tries===1?'Dernier essai — sinon 2 gorgées !':'Essais restants : '+g.tries+' · sinon 2 gorgées'}</div></div>
-       <div style="display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin-top:14px;">${VN.slice(1).map((n,i)=>{
-         const v=i+1, reste=ftdReste(v), out=v<g.lo||v>g.hi||!reste, done=g.tried.includes(v);
-         const dis=out||done;
-         return `<button class="chip" ${dis?'disabled':''} style="min-width:0;width:calc(20% - 7px);height:clamp(52px,7.6vh,66px);padding:0;border-radius:16px;font-size:23px;${dis?'background:rgba(255,255,255,.07);color:rgba(255,255,255,.28);'+(done?'text-decoration:line-through;':'')+'cursor:default;':'background:var(--lav-soft);color:var(--indigo);'}" aria-label="${n}, ${reste} restante${reste>1?'s':''}" ${dis?'':`onclick="ftdGuess(${v})"`}><span style="display:block;"><span style="display:block;line-height:1.1;">${n}</span><span style="display:flex;gap:3px;justify-content:center;margin-top:4px;">${[0,1,2,3].map(k=>`<i style="width:6px;height:6px;border-radius:50%;background:${k<reste?(dis?'rgba(255,255,255,.35)':'var(--indigo)'):'#F0463A'};"></i>`).join('')}</span></span></button>`;}).join('')}</div>
-       <div class="sub" style="font-size:12.5px;margin-top:11px;">${g.neuf?'Nouveau paquet. ':''}${g.deck.length+1} cartes en jeu · en rouge, les cartes déjà tombées</div></div>`;
-    actions='';
+    const touches=VN.slice(1).map((n,i)=>{
+      const v=i+1, reste=ftdReste(v), dis=v<g.lo||v>g.hi||!reste||g.tried.includes(v);
+      return `<button class="ftd-k" ${dis?'disabled':`onclick="ftdGuess(${v})"`} aria-label="${n}, ${reste} restante${reste>1?'s':''}">${n}<span>${[0,1,2,3].map(k=>`<i${k<reste?'':' class="t"'}></i>`).join('')}</span></button>`;}).join('');
+    corps=carte(230,cardBack(100,140))
+      +texte(g.hint||'Quelle est la carte ?',g.hint?'#5CE0BC':'#fff',g.tries===1?'Dernier essai, sinon 2 gorgées':'2 essais, sinon 2 gorgées',g.tries===1?'#FFB16E':'')
+      +`<div class="ftd-kb">${touches}</div><div class="sub ftd-leg"><i></i>déjà tombée</div>`;
   }
-  return `<div class="pad fade">${gameHead('Fuck the Dealer', `<div class="pill">${g.tries} essai${g.tries>1?'s':''}</div>`)}${turnBanner()}<div class="gamebody">${mid}</div>${actions}</div>`;
+  return `<div class="pad fade">${gameHead('Fuck the Dealer', `<div class="pill">${g.deck.length+1} cartes</div>`)}${turnBanner()}${corps}</div>`;
 };
 function ftdGuess(v){
   const g=S.game; if(S.reveal) return;
@@ -1790,7 +1784,7 @@ SCREENS.echelle = () => {
       <div class="sub center" style="margin-top:6px;">${cur().name} a dit ${g.guess}. ${diff===0?'Distribue 3 gorgées !':'Bois '+diff+' gorgée'+(diff>1?'s':'')+'.'}</div></div>`;
     actions=`<button class="btn primary" onclick="echelleNext()">Au joueur suivant</button>`;
   }
-  return `<div class="pad fade">${gameHead("L'Échelle", `<div class="pill">1–10</div>`)}${(g.phase==='guess'&&!Room.active)?'':turnBanner()}<div class="gamebody">${mid}</div>${actions}</div>`;
+  return `<div class="pad fade">${gameHead("C'est un 10 mais…", `<div class="pill">1–10</div>`)}${(g.phase==='guess'&&!Room.active)?'':turnBanner()}<div class="gamebody">${mid}</div>${actions}</div>`;
 };
 function pmuSelect(i){ S.game.betSel=i; render(); }
 function echelleSetGuess(n){ S.game.guess=n; render(); }
@@ -2030,7 +2024,13 @@ function startVob(){ S.game={phase:'setup', cat:'tout', used:new Set(), q:null, 
 function vobSetCat(c){ S.game.cat=c; render(); }
 function vobSetCount(n){ const g=S.game; g.target=n; g.count=0; g.phase='play'; vobPick(); render(); }
 // --- Ciblage par sexe (via l'avatar choisi) pour Vérité ou Bois ---
-function sexOf(p){ return p && p.avatar && p.avatar.g; }
+function sexOf(p){ const a=p&&p.avatar; if(!a) return undefined; const m=/avatars\/([hf])\d/.exec(a.img||''); return a.g || (m?(m[1]==='f'?'Femme':'Homme'):undefined); }
+// « certain(e) » s'accorde avec le joueur visé ; « un(e) ami(e) » parle de quelqu'un d'autre et ne bouge pas
+function accorde(t,p){
+  const g=sexOf(p); if(!g) return t;
+  return t.replace(/menteur\/menteuse/g, g==='Femme'?'menteuse':'menteur')
+          .replace(/\(e\)/g,(m,i,tout)=>/(^|[^a-zà-ÿ])(un|ami)$/i.test(tout.slice(0,i))?m:(g==='Femme'?'e':''));
+}
 function vobOthers(){ return S.players.filter(p=>p!==cur()); }
 function vobBySex(g,excludeCur){ return S.players.filter(p=>sexOf(p)===g && (!excludeCur || p!==cur())); }
 function vobItem(x){ return typeof x==='string' ? {t:x} : x; }
@@ -2057,7 +2057,7 @@ function vobFill(t){
     // (avec filtre et aucun autre du bon sexe → on renvoie null = texte générique, jamais soi-même ni le mauvais sexe)
     if(p) used.push(p); return p;
   }
-  return t.replace(/\{autre2\}|\{autre\}|\{H\}|\{F\}/g, m=>{
+  return accorde(t,cur()).replace(/\{autre2\}|\{autre\}|\{H\}|\{F\}/g, m=>{
     const p = m==='{H}'?pick(isH) : m==='{F}'?pick(isF) : pick();
     return p ? playerTag(p) : (m==='{F}'?'une meuf du groupe':m==='{H}'?'un gars du groupe':'quelqu’un ici');
   });
@@ -2125,7 +2125,7 @@ SCREENS.vob = () => {
   const tgt = g.target===Infinity?'∞':g.target;
   return `<div class="pad fade">${gameHead('Action ou Vérité', `<div class="pill">${g.count+1} / ${tgt}</div>`)}
    <div style="display:flex;flex-direction:column;align-items:center;gap:10px;margin:8px 0 2px;">${avatar(cur(),96)}${Room.active?turnBanner():`<div style="font-family:var(--d);font-weight:800;color:#fff;font-size:26px;">${cur().name}</div>`}</div>
-   <div class="gamebody">${carteQ(g.q,'34px 24px',`<div style="font-family:var(--f);font-weight:800;font-size:${g.q.replace(/<[^>]*>/g,'').length>85?21:24}px;line-height:1.42;text-wrap:balance;color:#fff;">${nb(g.q)}</div>`)}</div>
+   <div class="gamebody">${carteQ(g.q,'38px 22px',`<div style="font-family:var(--f);font-weight:800;font-size:clamp(23px,3.4vh,30px);line-height:1.38;text-wrap:balance;color:#fff;">${nb(g.q)}</div>`)}</div>
    <div class="row"><button class="btn" onclick="vobAns(false)">Je bois&nbsp;<span style="color:#FFD33F;font-size:21px;">(${g.sips})</span></button><button class="btn primary" onclick="vobAns(true)">Je le fais !</button></div>
   </div>`;
 };
@@ -2153,7 +2153,7 @@ SCREENS.pref = () => {
   const opt=(i,letter)=>{ const pris=g.choix===i;
     return `<button ${fait?'disabled':`onclick="prefVote(${i})"`} style="border:none;cursor:${fait?'default':'pointer'};border-radius:24px;padding:24px 20px;text-align:left;background:linear-gradient(180deg,#FFFFFF,#F2EEFB);color:var(--ink);box-shadow:0 6px 0 #CDC5E8,0 16px 26px rgba(24,12,62,.28),inset 0 2px 0 #fff${pris?',0 0 0 4px #FFD33F':''};display:flex;align-items:center;gap:15px;transition:transform .15s,opacity .15s;${fait&&!pris?'opacity:.38;':''}">
         <div style="width:48px;height:48px;flex:none;border-radius:15px;background:${COL[i]};color:#fff;display:flex;align-items:center;justify-content:center;font-family:var(--d);font-weight:800;font-size:23px;">${letter}</div>
-        <div style="font-family:var(--f);font-weight:800;font-size:${Math.min(20,qz(g.p[i]))}px;line-height:1.35;text-wrap:pretty;">${nb(g.p[i])}</div></button>`; };
+        <div style="font-family:var(--f);font-weight:800;font-size:${Math.min(20,qz(g.p[i]))}px;line-height:1.35;text-wrap:pretty;">${nb(accorde(g.p[i],v))}</div></button>`; };
   return `<div class="pad fade">${gameHead('Tu préfères', '<div style="width:44px;"></div>')}
      <div style="display:flex;flex-direction:column;align-items:center;gap:9px;margin:4px 0 2px;">${avatar(v,76)}${Room.active?turnBanner():`<div style="font-family:var(--d);font-weight:800;color:#fff;font-size:22px;">${v.name}</div>`}</div>
      <div class="gamebody" style="justify-content:center;gap:12px;">
@@ -2178,7 +2178,10 @@ function startGame(id){
 function addPlayer(){ const n=(S.nameDraft||'').trim(); if(!n)return; haptic('tap'); S.players.push({name:n.slice(0,16), color:COLORS[S.players.length%COLORS.length], gorgees:0}); S.justAdded=S.players.length-1; S.nameDraft=''; saveSession(); render(); S.justAdded=null; const i=document.getElementById('nm'); if(i){ i.focus(); const f=i.closest('.su-sheet'); if(f) f.scrollTop=f.scrollHeight; } }
 function rmPlayer(i){ S.justAdded=null; S.players.splice(i,1); saveSession(); render(); }
 function resetAll(){ S.players.forEach(p=>p.gorgees=0); S.turn=0; go('home'); }
-function newParty(){ if(S.players.length<2)return; S.players.forEach(p=>p.gorgees=0); S.turn=0; go('hub'); }
+function newParty(){ if(S.players.length<2)return;
+  const sans=S.players.findIndex(p=>!sexOf(p));      // l'avatar dit homme ou femme : les questions en dépendent
+  if(sans>=0){ S.avatarSuite=true; openAvatar(sans); return; }
+  S.players.forEach(p=>p.gorgees=0); S.turn=0; go('hub'); }
 // Session locale (par téléphone) : on garde les noms/avatars entre les parties et les rechargements
 function saveSession(){ if(Room.active) return; try{ localStorage.setItem('overnight.players', JSON.stringify(S.players.map(p=>({name:p.name,color:p.color,avatar:p.avatar||null})))); }catch(e){} }
 /* Entrée en Party Mode : mode local — on quitte un éventuel salon online et on
@@ -2761,7 +2764,7 @@ SCREENS.gamemode = () => {
     <div style="display:flex;justify-content:center;margin-bottom:18px;">
       <div style="width:96px;height:96px;border-radius:26px;background:${(GAMES.find(x=>x.id===id)||{}).col||'#6C4FE0'};position:relative;overflow:hidden;box-shadow:0 16px 32px rgba(0,0,0,.35),inset 0 -12px 22px rgba(35,18,80,.18);display:flex;align-items:center;justify-content:center;font-family:var(--f);font-weight:800;font-size:34px;color:#fff;">
         ${(GAMES.find(x=>x.id===id)||{}).t||'?'}
-        <img src="assets/jeu-${id}.webp" alt="" decoding="async" onerror="this.remove()" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;">
+        <img src="assets/jeu-${(GAMES.find(g=>g.id===id)||{}).img||id}.webp" alt="" decoding="async" onerror="this.remove()" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;">
       </div>
     </div>
     <div class="cap" style="margin-bottom:12px;">Comment vous jouez ?</div>
