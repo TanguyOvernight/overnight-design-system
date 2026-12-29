@@ -120,7 +120,9 @@
             if (!settled) { settled = true; clearTimeout(timer); resolve(); }
             else if (opts.onResubscribe) opts.onResubscribe();   // reconnexion
           } else if (status === 'CHANNEL_ERROR' || status === 'TIMED_OUT') {
-            if (!settled) { settled = true; clearTimeout(timer); reject(new Error('Salon injoignable')); }
+            // Un raté isolé arrive (réseau mobile, wifi qui bascule) : le client retente seul,
+            // on n'abandonne qu'au bout du délai, ou tout de suite si le téléphone est hors ligne.
+            if (!settled && root.navigator && root.navigator.onLine === false) { settled = true; clearTimeout(timer); reject(new Error('Salon injoignable')); }
           }
         });
       });
