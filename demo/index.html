@@ -224,10 +224,10 @@
   /* Setup : quand le clavier iOS est ouvert, on replie le haut + le CTA et on colle la liste au-dessus du clavier */
   #nm::placeholder{color:rgba(255,255,255,.55);}
   .su-hide{transition:opacity .18s ease;}
-  .su-sheet{transition:top .22s ease,bottom .22s ease;}
+  .su-sheet{transition:top .22s ease,bottom .22s ease;--bas:calc(92px + env(safe-area-inset-bottom));-webkit-mask-image:linear-gradient(0deg,transparent var(--bas),#000 calc(var(--bas) + 22px));mask-image:linear-gradient(0deg,transparent var(--bas),#000 calc(var(--bas) + 22px));}
   .su-cta{transition:transform .22s ease,opacity .18s ease;}
   #app.kbopen .su-hide{opacity:0;pointer-events:none;}
-  #app.kbopen .su-sheet{top:18px !important;bottom:var(--kb,0px) !important;padding-bottom:18px !important;}
+  #app.kbopen .su-sheet{-webkit-mask-image:none;mask-image:none;top:18px !important;bottom:var(--kb,0px) !important;padding-bottom:18px !important;}
   #app.kbopen .su-cta{opacity:0;pointer-events:none;transform:translateY(60px);}
   /* Optimisation petits écrans (iPhone SE, etc.) : on resserre les marges pour que tout tienne sans coupe */
   @media (max-height:720px){
@@ -1065,6 +1065,13 @@ function turnBanner(){
 function tourPastille(p,titre,moi,sous){
   return `<div class="tour${moi?' moi':''}" role="status">${avatar(p,34)}<span><b>${titre}</b>${sous?`<i>${sous}</i>`:''}</span></div>`;
 }
+/* Écrans de réglage : personne ne joue encore, donc pas de « tour ». En ligne, ceux qui
+   attendent savent seulement qui règle la partie. */
+function choixNote(){
+  if(!Room.active || myTurn()) return '';
+  const p=controlMode()==='host' ? S.players[0] : S.players[expectedActorIndex()];
+  return `<div class="sub center" role="status" style="font-size:13.5px;font-weight:700;">${esc(p?p.name:'L’hôte')} choisit pour la partie.</div>`;
+}
 /* Petit message d'aide quand on touche un écran qui n'est pas à soi */
 function netHint(t){
   document.querySelectorAll('.nethint').forEach(x=>x.remove());
@@ -1094,29 +1101,29 @@ function busProg(){
 SCREENS.bus = () => {
   const g=S.game;
   if(g.phase==='setup'){
-    const modeBtn=(m,t,d)=>`<button onclick="busSetMode('${m}')" style="border:none;cursor:pointer;border-radius:18px;background:var(--lav-soft);padding:16px 18px;text-align:left;display:flex;flex-direction:column;gap:3px;">
+    const modeBtn=(m,t,d)=>`<button onclick="busSetMode('${m}')" style="border:none;cursor:pointer;border-radius:18px;background:var(--lav-soft);padding:13px 18px;text-align:left;display:flex;flex-direction:column;gap:2px;">
       <span style="font-family:var(--d);font-weight:800;font-size:18px;color:var(--indigo);">${t}</span>
       <span style="font-family:var(--b);font-weight:600;font-size:13px;color:var(--ink2);line-height:1.35;">${d}</span></button>`;
-    const mid=`<div class="gpanel" style="padding:24px;text-align:center;">
-        <div style="display:flex;justify-content:center;margin-bottom:14px;filter:drop-shadow(0 12px 14px rgba(10,4,40,.45));">
-          ${s3d('fan','min(150px,18vh)',`<div style="transform:rotate(-14deg) translateY(5px);">${cardBack(54,76)}</div>
+    const mid=`<div class="gpanel" style="padding:16px 16px 18px;text-align:center;">
+        <div style="display:flex;justify-content:center;margin-bottom:6px;filter:drop-shadow(0 12px 14px rgba(10,4,40,.45));">
+          ${s3d('fan','min(150px,16vh)',`<div style="transform:rotate(-14deg) translateY(5px);">${cardBack(54,76)}</div>
           <div style="transform:rotate(-2deg);margin-left:-30px;">${cardBack(54,76)}</div>
           <div style="transform:rotate(11deg) translateY(4px);margin-left:-30px;">${cardBack(54,76)}</div>`)}
         </div>
         <h2 style="font-size:22px;color:#fff;">Mode de jeu</h2>
-      <div style="display:flex;flex-direction:column;gap:12px;margin-top:18px;">
-       ${modeBtn('partage','La Pyramide','1 carte par tour, à plusieurs. Tu gardes ta progression même en ratant (tu bois juste). La partie finit quand chaque joueur a fait ses 4 cartes.')}
-       ${modeBtn('infini','Recommencer','Solo, sans pitié : le moindre rate te renvoie à l’étape 1. Tu gardes le téléphone jusqu’à réussir les 4 d’affilée.')}
-       ${modeBtn('normal','Solo','Tu enchaînes les 4 étapes seul. Rate l’étape 1 = tu rejoues ; rate après = tu bois et ça passe au suivant.')}
+      <div style="display:flex;flex-direction:column;gap:10px;margin-top:14px;">
+       ${modeBtn('partage','La Pyramide','À plusieurs, une carte chacun son tour. Tu rates, tu bois, et tu avances quand même.')}
+       ${modeBtn('infini','Recommencer','Au moindre raté, tu repars à l’étape 1, jusqu’à réussir les 4 cartes d’affilée.')}
+       ${modeBtn('normal','Solo','Tu enchaînes les 4 cartes. Si tu rates, tu bois et ça passe au suivant.')}
       </div></div>`;
-    return `<div class="pad fade">${gameHead('Le Bus')}${turnBanner()}<div class="gamebody">${mid}</div></div>`;
+    return `<div class="pad fade">${gameHead('Le Bus', '<div style="width:44px;"></div>')}${choixNote()}<div class="gamebody">${mid}</div></div>`;
   }
   if(g.phase==='pyrchoice'){
     const opt=(fn,titre,desc,amber)=>`<button class="btn ${amber?'amber':''}" style="min-height:0;padding:15px 18px;display:block;text-align:left;" onclick="${fn}">
       <span style="display:block;font-size:17px;">${titre}</span>
       <span style="display:block;font-family:var(--b);font-weight:600;font-size:12.5px;opacity:.85;margin-top:3px;line-height:1.35;">${desc}</span></button>`;
     return `<div class="pad fade">${gameHead('Le Bus', `<div class="pill">Pyramide</div>`)}<div class="spacer"></div>
-      ${Room.active?`<div style="display:flex;justify-content:center;">${turnBanner()}</div>`:''}
+      ${choixNote()}
       <h2 style="text-align:center;font-size:24px;">La vraie Pyramide ?</h2>
       <div class="sub center" style="font-size:13.5px;margin:8px 0 18px;">15 cartes en 5 lignes. Ligne 1 = 1 gorgée… ligne 5 = 5, par carte en main.</div>
       <div style="display:flex;flex-direction:column;gap:11px;">
@@ -1646,7 +1653,7 @@ SCREENS.palmier = () => {
        <h2 style="font-size:23px;color:#fff;">Mini-jeu d'équilibre ?</h2>
        <div class="sub" style="margin-top:12px;">Avec : après chaque carte, pose-la en équilibre sur le palmier (rate = 3 gorgées). Sans : on applique seulement les règles des cartes.</div>
        <div class="row" style="margin-top:22px;"><button class="btn" onclick="palmSetBalance(true)">Avec</button><button class="btn dark" onclick="palmSetBalance(false)">Sans</button></div></div>${palmChip()}`;
-    return `<div class="pad fade">${gameHead('Palmier')}${turnBanner()}<div class="gamebody">${mid}</div></div>`;
+    return `<div class="pad fade">${gameHead('Palmier', '<div style="width:44px;"></div>')}${choixNote()}<div class="gamebody">${mid}</div></div>`;
   }
   if(g.phase==='draw'){
     mid=`<div class="gpanel" style="padding:16px;">${palmierScene(g)}</div><div class="sub center" style="margin-top:10px;">${g.balance?('Palmier : '+g.stack+' carte'+(g.stack>1?'s':'')+' en équilibre.'):'Tire une carte et applique sa règle.'}</div>${palmChip()}`;
@@ -2017,7 +2024,7 @@ SCREENS.vob = () => {
   const g=S.game;
   if(g.phase==='setup'){
     // Plus de choix de thème : tout est mélangé (g.cat reste 'tout'), on choisit juste la durée.
-    return `<div class="pad fade">${gameHead('Action ou Vérité')}${Room.active?turnBanner():''}<div class="spacer"></div>
+    return `<div class="pad fade">${gameHead('Action ou Vérité', '<div style="width:44px;"></div>')}${choixNote()}<div class="spacer"></div>
       ${sceneProps()}
       <h2 style="text-align:center;font-size:24px;margin-top:14px;">Longueur de la partie</h2>
       <div class="sub center" style="font-size:14px;margin-top:8px;">Vérités, gages, humour noir… tout est mélangé.</div>
