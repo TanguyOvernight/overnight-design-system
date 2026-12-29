@@ -912,11 +912,35 @@ function homeTap(){
   if(window.D3) D3.tap(); haptic('tap');
   const O=window.DeviceOrientationEvent; if(O && O.requestPermission && !window.__gyro){ window.__gyro=1; O.requestPermission().catch(()=>{}); }
 }
+/* Plein écran. Android, iPad, ordinateur : vrai plein écran. iPhone : Safari ne le permet pas
+   depuis une page, seule l'app ajoutée à l'écran d'accueil s'ouvre sans barres. */
+const enPleinEcran=()=>!!(document.fullscreenElement||document.webkitFullscreenElement);
+const appInstallee=()=>navigator.standalone===true || (!enPleinEcran() && matchMedia('(display-mode: standalone),(display-mode: fullscreen)').matches);
+function pleinEcran(){
+  haptic('tap');
+  if(enPleinEcran()){ (document.exitFullscreen||document.webkitExitFullscreen).call(document); return; }
+  const e=document.documentElement, f=e.requestFullscreen||e.webkitRequestFullscreen;
+  if(f && (document.fullscreenEnabled||document.webkitFullscreenEnabled)){
+    try{ const p=f.call(e,{navigationUI:'hide'}); if(p&&p.catch) p.catch(pleinEcranAide); }catch(_){ pleinEcranAide(); }
+  } else pleinEcranAide();
+}
+function pleinEcranAide(){
+  const l=(n,t)=>`<div style="display:flex;gap:12px;align-items:center;text-align:left;margin-top:12px;"><b style="width:30px;height:30px;flex:none;border-radius:50%;background:var(--indigo);color:#fff;display:flex;align-items:center;justify-content:center;font-family:var(--d);">${n}</b><span>${t}</span></div>`;
+  showModal({title:'Joue en plein écran', msg:'Ajoute Drinkeur à ton écran d’accueil : il s’ouvrira sans les barres du navigateur.'
+    +l(1,'Touche <b>Partager</b> (ou « … », puis Partager)')+l(2,'Choisis <b>Sur l’écran d’accueil</b>')+l(3,'Ouvre Drinkeur depuis sa nouvelle icône'), cta:'Compris'});
+}
+['fullscreenchange','webkitfullscreenchange'].forEach(n=>document.addEventListener(n,()=>{ if(S.screen==='home') render(); }));
+function btnPleinEcran(){
+  if(appInstallee()) return '';
+  const d=enPleinEcran()?'M9 4v5H4M15 4v5h5M9 20v-5H4M15 20v-5h5':'M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5';
+  return `<button onclick="pleinEcran()" aria-label="${enPleinEcran()?'Quitter le plein écran':'Plein écran'}" style="position:absolute;z-index:5;top:max(20px,env(safe-area-inset-top));right:20px;width:44px;height:44px;border-radius:15px;border:1px solid rgba(255,255,255,.2);background:rgba(255,255,255,.12);display:flex;align-items:center;justify-content:center;cursor:pointer;"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="${d}"/></svg></button>`;
+}
 SCREENS.home = () => `<div class="fade" style="position:absolute;inset:0;${on3d()?'':NIGHT}">
   ${on3d()?`<div data-s3d="home" onclick="homeTap()" role="img" aria-label="Drinkeur" style="position:absolute;inset:0;"></div>`:`<div style="position:absolute;inset:0;">${homeScene()}</div>`}
   <div style="z-index:4;position:absolute;left:0;right:0;top:0;height:7%;background:linear-gradient(180deg,#2A1375 0%,rgba(42,19,117,.55) 45%,rgba(42,19,117,0) 100%);pointer-events:none;"></div>
   <div style="z-index:4;position:absolute;left:0;right:0;bottom:0;height:34%;background:linear-gradient(180deg,rgba(42,19,117,0) 0%,rgba(36,15,100,.5) 45%,rgba(26,10,84,.9) 80%,#18084F 100%);pointer-events:none;"></div>
 
+  ${btnPleinEcran()}
   <div style="position:absolute;left:24px;right:24px;bottom:calc(30px + env(safe-area-inset-bottom));display:flex;flex-direction:column;gap:11px;z-index:5;">
     <button onclick="enterParty()" style="height:58px;border-radius:19px;background:linear-gradient(180deg,#FFE46A,#FFC934 60%,#F3B222);color:#3A245C;border:none;box-shadow:0 10px 24px rgba(0,0,0,.30),inset 0 1px 0 rgba(255,255,255,.4);display:flex;align-items:center;justify-content:center;gap:9px;cursor:pointer;transition:transform .08s;" onpointerdown="this.style.transform='scale(.98)'" onpointerup="this.style.transform=''">
       <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="#3A245C" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.2"/><path d="M3.5 20a5.5 5.5 0 0 1 11 0"/><path d="M16 6.2a3 3 0 0 1 0 5.6M20.5 20a5.5 5.5 0 0 0-3.2-5"/></svg>
