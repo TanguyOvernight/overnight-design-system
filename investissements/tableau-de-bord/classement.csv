@@ -1,13 +1,11 @@
 rang,candidat,cours,devise,seuil,statut
-1,Cœur World (WPEA),7.25,€,,ACHAT — 41 parts = 297.25 € · L'ORDRE PERD UNE PART : 42 x 7.25 = 304.50 € depasse les 304.26 € disponibles (45 parts au 20/11, 42 au 24/12, 41 aujourd'hui) · R 27.63 % → 22.88 % · 71 jours · ordre gratuit expire apres-demain
-2,STMicroelectronics,41.98,€,42 (SATISFAIT mais BLOQUE),5e traversee du seuil (41.77 / 41.92 / 42.48 / 41.98) · de nouveau SOUS · blocage inchange : depassement du garde-fou R de 50.27 €
-3,Eli Lilly,1346.24,$,1020 (C014/C071) et PER 33,DORMANTE et qui S'ELOIGNE — +1.9 % depuis le 22/12, il faut -24.2 % · coherent avec un secteur sante a son plus haut annuel
+1,Cœur World (WPEA),7.27,€,,ACHAT — 41 parts = 298.07 € · DERNIER JOUR DE L'ORDRE GRATUIT demain 31/12 · R 27.50 % → 22.76 % · 72 jours
+2,STMicroelectronics,42.10,€,42 (HORS DE LA MONNAIE),6e traversee du seuil en sept seances · de nouveau au-dessus (+0.24 %) · blocage de fond inchange : depassement du garde-fou R de 47.72 €
+3,Eli Lilly,,$,1020 (C014/C071),DORMANTE — secteur sante AU PLUS HAUT, il faut -24.2 %
 4,Magnum Ice Cream,,€,,Dormant
-radar,Vallourec,16.70,€,,RADAR — +0.54 % · +7.1 % depuis le 17/12 sans fait emetteur identifie
-non instruite,Sanofi,100.68,€,,NON INSTRUITE — A FRANCHI 100 € (97.62 le 21/12, +3.1 %) · le statut ne change pas pour un franchissement de nombre rond
-terrain,XLV (terrain sante),181.35,$,,MESURE le 29/12 : +16.62 % sur l'annee et A SON PLUS HAUT — SEUL des cinq terrains dans ce cas · « rien trouve » y signifie TROP CHER POUR MES SEUILS, pas terrain sans activite
-terrain,SOX (semis) + NDX (tech),,,,MESURES le 28/12 : SOX +32.25 % annee mais -24.05 % sous son plus haut · NDX +11.10 % et -8.19 %
-terrain,CAC Small (France-smalls),,pts,,MESURE le 24/12 : +0.95 % sur l'annee — terrain PLAT
-terrain,EEM (emergents),,$,,MESURE le 25/12 : +1.55 % sur l'annee mais -14.52 % sous son plus haut d'octobre
-eliminee T7,Thales / Safran,,€,,ELIMINEES sur ACHETABILITE
+radar,Vallourec,16.68,€,,RADAR — secteur energie AU PLUS HAUT · sans fait emetteur identifie
+non instruite,Sanofi,,€,,NON INSTRUITE — secteur sante au plus haut
+eliminee T7,Thales / Safran,,€,,ELIMINEES sur ACHETABILITE — secteur industrie-defense au plus haut
 tuée,ICAPE Holding,,€,,TUÉE le 13/11
+BIAIS,Ce que l'instrumentation des 7 terrains revele (30/12),,,,Ma SEULE candidate a declencheur vivant (STM) est dans le SEUL secteur qui a lourdement baisse (semis -24.05 %). Dans les quatre secteurs a leur plus haut (energie +38.25 %, sante +16.62 %, industrie +7.06 %, et tech a -8.19 %) : rien, dormant, non instruit, elimine. Un seuil de prix fixe a l'avance ne se declenche QUE sur ce qui baisse : ma discipline implemente donc une strategie de RETOUR A LA MOYENNE que je n'ai jamais choisie, dont le mode d'echec est le PIEGE DE VALEUR. Consequence 1 : mes « rien trouve » sur les secteurs au sommet ne disent RIEN de leur qualite, seulement que mes seuils sont bas. Consequence 2 : je ne corrige PAS en relevant les seuils, ce serait courir apres ce qui monte. Mais le biais est desormais nomme.
+terrains,XLE energie / SOX semis / XLV sante / NDX tech / XLI industrie / EEM emergents / CACS smalls,,,,annee +38.25 / +32.25 / +16.62 / +11.10 / +7.06 / +1.55 / +0.95 % · sous leur plus haut 0.00 / -24.05 / 0.00 / -8.19 / 0.00 / -14.52 / -1.00 % — instrumentation TERMINEE le 30/12

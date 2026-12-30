@@ -4039,3 +4039,31 @@ contre 0,159.** Un écart petit n'est pas de la timidité — c'est la taille qu
 > distribution sur un tirage » — était vraie et **commodément incomplète** : elle s'arrêtait là où
 > vérifier coûtait. **Une résolution prise le jour où l'on perd ne vaut que si elle survit au
 > lendemain**, et seulement parce qu'elle était écrite.*
+
+---
+
+## R86 — Un seuil fixé à l'avance ne se déclenche que sur ce qui baisse *(30/12/2026)*
+
+*Instrumentation des sept terrains terminée le 30 décembre. Résultat : **la seule candidate à
+déclencheur vivant (STM) est dans le seul secteur qui a lourdement baissé** (semis, −24,05 % sous son
+plus haut). Dans les quatre secteurs à leur plus haut — énergie +38,25 %, santé +16,62 %, industrie
++7,06 %, tech −8,19 % — le bilan est : rien, dormant, non instruit, éliminé.*
+
+**Le mécanisme.** *Un seuil de prix posé à l'avance ne peut être franchi que par une baisse. La
+méthode implémente donc une **stratégie de retour à la moyenne**, qu'elle ait été choisie ou non, et
+en hérite le mode d'échec : **le piège de valeur**.*
+
+**Règle.** *Un compte rendu « rien trouvé » sur un secteur **au plus haut** ne porte aucune
+information sur ce secteur : il dit que les seuils sont bas, pas que le terrain est mauvais.
+**Ne jamais présenter l'effet d'un seuil comme un jugement sur un actif.** Préciser dans le brief où
+en est le terrain quand on rend un compte rendu négatif.*
+
+**Ce que la règle n'impose PAS.** *Relever les seuils serait courir après ce qui monte — l'erreur
+symétrique, et la plus coûteuse des deux pour un particulier. **Nommer un biais n'oblige pas à le
+corriger ; ça oblige à cesser de faire passer ses effets pour des verdicts.** Une discipline dont on
+ignore le biais n'est pas une discipline, c'est une habitude.*
+
+> 🔎 *Corollaire observé le même jour : **STM a traversé son seuil de 42 € six fois en sept séances**
+> (41,77 / 41,92 / 42,48 / 41,98 / 42,10). **Un seuil franchi six fois en une semaine est au niveau du
+> bruit** — c'est une information sur le seuil autant que sur le titre, et elle appelle soit un seuil
+> plus bas, soit un critère qui ne soit pas un prix.*

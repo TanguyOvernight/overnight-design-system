@@ -1,7 +1,7 @@
 poche,ligne,ticker,valeur_eur,pv_eur,categorie,note
-PEA Fortuneo,iShares MSCI World Swap PEA,WPEA,507.50,+11.76,Cœur,70 parts · PRU 7.082 € · EGALE EXACTEMENT son plus haut du 12/10 (507.50 €), sans le depasser
-eToro,Vanguard Total Stock Market,VTI,291.95,+68.72,Cœur,-0.5 % sous son plus haut
-eToro,iShares Core MSCI World,SWDA,236.42,+63.69,Cœur,-0.2 % sous son plus haut · cours du 24/12 reporte (Londres fermee le 28/12) · DESTINATION du produit si l'allegement Nvidia est execute
-eToro,Nvidia,NVDA,140.06,+6.12,Risqué,35.4 % de la poche · -37.7 % sous son plus haut du 05/10, contre -24.1 % pour le SOX et -8.2 % pour le NDX : 14 points de plus que son secteur, reserves inscrites au journal du 28/12 · proposition maintenue (moitie 70.03 EUR)
-eToro,Tesla,TSLA,185.37,+6.78,Risqué,46.9 % de la poche · -1.95 % le 28/12 · these du 13/12, A/B/C non declenchees
-eToro,Microsoft,MSFT.RTH,70.13,+13.88,Risqué,17.7 % de la poche · these du 16/12, A/B/C non declenchees
+PEA Fortuneo,iShares MSCI World Swap PEA,WPEA,508.90,+13.16,Cœur,70 parts · PRU 7.082 € · NOUVEAU PLUS HAUT : 508.90 € depasse le sommet du 12/10 (507.50 €)
+eToro,Vanguard Total Stock Market,VTI,291.67,+68.44,Cœur,-0.6 % sous son plus haut
+eToro,iShares Core MSCI World,SWDA,237.50,+64.77,Cœur,0.3 % sous son plus haut · Londres a rouvert le 29/12 · DESTINATION du produit si l'allegement Nvidia est execute
+eToro,Nvidia,NVDA,138.67,+4.73,Risqué,35.2 % de la poche · -38.4 % sous son plus haut du 05/10 contre -24.1 % pour le SOX · reserves au journal du 28/12 · proposition maintenue (moitie 69.33 EUR)
+eToro,Tesla,TSLA,185.06,+6.47,Risqué,47.0 % de la poche · these du 13/12, A/B/C non declenchees
+eToro,Microsoft,MSFT.RTH,70.02,+13.77,Risqué,17.8 % de la poche · these du 16/12, A/B/C non declenchees
