@@ -1,11 +1,12 @@
 rang,candidat,cours,devise,seuil,statut
-1,Cœur World (WPEA),7.27,€,,ACHAT — 41 parts = 298.07 € · DERNIER JOUR DE L'ORDRE GRATUIT demain 31/12 · R 27.50 % → 22.76 % · 72 jours
-2,STMicroelectronics,42.10,€,42 (HORS DE LA MONNAIE),6e traversee du seuil en sept seances · de nouveau au-dessus (+0.24 %) · blocage de fond inchange : depassement du garde-fou R de 47.72 €
-3,Eli Lilly,,$,1020 (C014/C071),DORMANTE — secteur sante AU PLUS HAUT, il faut -24.2 %
+1,Cœur World (WPEA),7.27,€,,ACHAT — 41 parts = 298.07 € · DERNIER JOUR de l'ordre gratuit de decembre (celui de janvier redevient gratuit demain : rien n'est perdu sur les frais, seulement sur l'exposition) · R 27.53 % → 22.79 % · 73 jours
+2,STMicroelectronics,42.11,€,42 (HORS DE LA MONNAIE),+0.26 % au-dessus · sept seances, six traversees · blocage de fond : depassement du garde-fou R de 48.18 €
+3,Eli Lilly,,$,1020 (C014/C071),DORMANTE — secteur sante au plus haut
 4,Magnum Ice Cream,,€,,Dormant
-radar,Vallourec,16.68,€,,RADAR — secteur energie AU PLUS HAUT · sans fait emetteur identifie
-non instruite,Sanofi,,€,,NON INSTRUITE — secteur sante au plus haut
-eliminee T7,Thales / Safran,,€,,ELIMINEES sur ACHETABILITE — secteur industrie-defense au plus haut
+radar,Vallourec,16.70,€,,RADAR — secteur energie au plus haut · sans fait emetteur identifie
+non instruite,Sanofi,,€,,NON INSTRUITE
+terrain,CAC Small (France-smalls),16934.40,pts,,NOUVEAU PLUS HAUT le 30/12 : +1.82 % sur l'annee contre +0.12 % au 23/12 · le terrain que je decrivais comme PLAT a pris 1.7 point en huit seances — limite de R83 : un diagnostic de terrain se perime vite
+terrain,Les sept terrains au 30/12,,,,energie +38.25 / semis +32.25 / sante +16.62 / tech +11.10 / industrie +7.06 / smalls +1.82 / emergents +1.55 % sur l'annee
+BIAIS,R86 (30/12),,,,Un seuil de prix pose a l'avance ne se declenche QUE sur ce qui baisse : la methode implemente une strategie de retour a la moyenne non choisie, dont le mode d'echec est le piege de valeur · un « rien trouve » sur un secteur au sommet ne dit rien de sa qualite
+eliminee T7,Thales / Safran,,€,,ELIMINEES sur ACHETABILITE
 tuée,ICAPE Holding,,€,,TUÉE le 13/11
-BIAIS,Ce que l'instrumentation des 7 terrains revele (30/12),,,,Ma SEULE candidate a declencheur vivant (STM) est dans le SEUL secteur qui a lourdement baisse (semis -24.05 %). Dans les quatre secteurs a leur plus haut (energie +38.25 %, sante +16.62 %, industrie +7.06 %, et tech a -8.19 %) : rien, dormant, non instruit, elimine. Un seuil de prix fixe a l'avance ne se declenche QUE sur ce qui baisse : ma discipline implemente donc une strategie de RETOUR A LA MOYENNE que je n'ai jamais choisie, dont le mode d'echec est le PIEGE DE VALEUR. Consequence 1 : mes « rien trouve » sur les secteurs au sommet ne disent RIEN de leur qualite, seulement que mes seuils sont bas. Consequence 2 : je ne corrige PAS en relevant les seuils, ce serait courir apres ce qui monte. Mais le biais est desormais nomme.
-terrains,XLE energie / SOX semis / XLV sante / NDX tech / XLI industrie / EEM emergents / CACS smalls,,,,annee +38.25 / +32.25 / +16.62 / +11.10 / +7.06 / +1.55 / +0.95 % · sous leur plus haut 0.00 / -24.05 / 0.00 / -8.19 / 0.00 / -14.52 / -1.00 % — instrumentation TERMINEE le 30/12
