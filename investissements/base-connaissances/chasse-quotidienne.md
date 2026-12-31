@@ -4067,3 +4067,31 @@ ignore le biais n'est pas une discipline, c'est une habitude.*
 > (41,77 / 41,92 / 42,48 / 41,98 / 42,10). **Un seuil franchi six fois en une semaine est au niveau du
 > bruit** — c'est une information sur le seuil autant que sur le titre, et elle appelle soit un seuil
 > plus bas, soit un critère qui ne soit pas un prix.*
+
+---
+
+## R87 — La butée d'un appel et l'instrument de sa résolution doivent coïncider *(31/12/2026)*
+
+*C056, écrit le 27/09, portait une butée au **31/12/2026** et nommait comme instrument « le texte
+définitif du PLF 2027 **(loi de finances promulguée)** ». Au 31/12, la loi était **adoptée** (18/12,
+par 49.3) mais **non promulguée** : le Conseil constitutionnel, saisi le 21/12, ne s'était pas
+prononcé. **La butée est arrivée, l'instrument n'existait pas.***
+
+**Règle.** *En ouvrant un appel, vérifier que l'instrument nommé **existera** à la butée. Une date et
+une source ne coïncident pas d'elles-mêmes : un texte législatif passe par adoption, saisine
+éventuelle, décision, promulgation et publication, et **chaque étape peut franchir une fin d'année**.
+Fixer la butée **sur l'événement qui produit l'instrument**, ou accepter d'avance un report nommé.*
+
+**Ce que le défaut n'autorise pas.** *Résoudre sur un **substitut** — le texte adopté plutôt que le
+texte promulgué, une absence de rapports de presse plutôt que la lecture du texte. **Surtout quand le
+substitut donne la réponse qui arrange** : ici VRAI vaut 0,0484 contre 0,6084. Le label
+`⏸️ EN ATTENTE DE L'INSTRUMENT` existe pour ça, à côté de `NON INSTRUITE`, `SUSPENDU` et
+`HORS DE LA MONNAIE`.*
+
+> 🔎 *Noter aussi l'asymétrie quand elle existe, **sans la prendre pour une résolution** : le Conseil
+> constitutionnel **ne peut que censurer, jamais ajouter**, donc sa décision ne peut faire basculer
+> C056 que vers VRAI. **Une asymétrie favorable n'est pas un verdict.***
+>
+> ⚠️ *Et le défaut était **prévisible à l'écriture** : une saisine du Conseil sur une loi de finances
+> est banale, pas exotique. Ce n'est pas la malchance, c'est une condition mal posée — comme R85 la
+> semaine dernière.*

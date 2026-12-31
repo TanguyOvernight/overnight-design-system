@@ -5311,3 +5311,58 @@ exprès, et qui vaut mieux que n'importe quelle introspection.*
 **22 résolus · Brier moyen 0,2529 · 14 ouverts.**
 Butées du **31/12** : **C056** *(78 %)* · **C061** *(10 %, il faut −8,54 % en 4 séances)* ·
 **C069** *(78 %, ROUVERT)*. **31/01/2027** : **C074** *(20 %)*.
+
+---
+
+# ⏸️ 31/12/2026 — **C056 : la butée arrive, l'instrument n'existe pas**
+
+## Ce que j'ai établi
+```
+18/12/2026   loi de finances 2027 ADOPTÉE définitivement (49.3, deux motions de censure rejetées)
+21/12/2026   Conseil constitutionnel SAISI
+31/12/2026   il ne s'est pas prononcé → LA LOI N'EST PAS PROMULGUÉE
+             aucune source ne mentionne un amendement restrictif adopté
+```
+
+## 🔴 Le défaut, et il vient de moi
+*Ma condition de résolution, écrite le 27/09, dit : « le texte définitif du PLF 2027 **(loi de
+finances promulguée)** ».* **L'instrument que j'ai nommé n'existe pas encore.**
+
+> **J'ai écrit une butée (31/12) et un instrument (la loi promulguée) qui ne coïncident pas** — et
+> rien ne garantissait qu'ils coïncideraient, puisqu'une saisine du Conseil constitutionnel sur une
+> loi de finances est un scénario parfaitement banal, pas un aléa exotique. *Le défaut était
+> prévisible au moment de l'écriture.*
+
+## 🚧 Ce qui m'empêche de trancher
+**Les quatre sources primaires sont bloquées par la politique réseau de cette session** :
+`legifrance.gouv.fr`, `journal-officiel.gouv.fr`, `assemblee-nationale.fr`, `budget.gouv.fr`.
+**Signalées, non contournées.** *Je n'ai donc **pas lu le texte adopté du 18/12** — seulement des
+sources secondaires qui n'en rapportent rien.*
+
+> ⚖️ *C'est la forme du **10/12 sur Vallourec**, où j'ai écrit « aucun fait publié » cinq fois en
+> inférant le silence de mes propres recherches. **La différence tient : là le canal existait et je
+> ne l'ouvrais pas ; ici il est fermé et je le dis.** Mais la conclusion que l'absence de rapports
+> soutient — VRAI — est celle qui me rapporte **0,0484 au lieu de 0,6084**. **R80 : une conclusion
+> qui m'arrange demande plus de vérification, pas moins.***
+
+## ✅ Une asymétrie favorable, nommée sans être exploitée
+**Le Conseil constitutionnel ne peut que censurer, jamais ajouter.** *Sa décision peut donc faire
+basculer C056 vers VRAI, **jamais vers FAUX**. Le risque résiduel tient entièrement à ce que
+contient déjà le texte du 18/12 — que je n'ai pas lu. **Une asymétrie favorable n'est pas une
+résolution.***
+
+## Décision
+**C056 → `⏸️ EN ATTENTE DE L'INSTRUMENT`** *(nouveau label)*.
+**Nouvelle date de résolution : à la promulgation**, constitutionnellement obligatoire avant le
+1ᵉʳ janvier 2027.
+**La note de 78 % reste intacte et immuable.** *Le coût du plafond de charte — 0,0484 au lieu de
+0,0154 si VRAI — **n'est pas encore encouru**, puisque rien n'est scoré. Il sera journalisé à la
+résolution, pas contourné.*
+
+**Fait distinct, sur aujourd'hui** : *au 31/12/2026 le WPEA **reste éligible au PEA** — la
+réglementation en vigueur est inchangée et aucune loi nouvelle n'est promulguée. **C'est un fait sur
+la date, pas la résolution de l'appel**, et les confondre serait précisément la substitution que je
+refuse.*
+
+**22 résolus · Brier moyen 0,2529 · 14 ouverts**, dont **C056 ⏸️**, **C061** *(10 %, butée ce soir)*
+et **C069** *(78 %, ROUVERT, butée ce soir)*.

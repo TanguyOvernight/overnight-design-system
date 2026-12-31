@@ -170,3 +170,37 @@ deux structures de swap non vérifiées.*
 > 🔑 **Clore une question par un « non » daté vaut mieux que la laisser ouverte.** *Elle traînait
 > depuis le 17/09. Les trois incertitudes du DIC ont été levées — et la réponse qu'elles
 > permettent est : ce n'était pas la bonne question.*
+
+
+---
+
+## ⏸️ MISE À JOUR du 31/12/2026 — le risque réglementaire porté en tête de ce fichier n'est PAS levé
+
+*Ce fichier s'ouvre sur un constat : **la réplication synthétique est obligatoire pour être
+PEA-éligible**, donc le risque réglementaire pesant sur les ETF à swap pèse sur **tout** ce que ce
+fichier recense — PAEEM comme le WPEA déjà détenu.*
+
+**État au 31/12/2026 :**
+```
+18/12/2026   loi de finances 2027 ADOPTÉE définitivement (49.3, motions de censure rejetées)
+21/12/2026   Conseil constitutionnel SAISI
+31/12/2026   pas de décision → LOI NON PROMULGUÉE
+             aucune source secondaire ne mentionne d'amendement restrictif adopté
+```
+
+> ⚠️ **Le risque n'est ni réalisé ni levé.** *Les sources primaires — `legifrance.gouv.fr`,
+> `journal-officiel.gouv.fr`, `assemblee-nationale.fr`, `budget.gouv.fr` — sont **bloquées par la
+> politique réseau de cette session**, signalées et non contournées. **Je n'ai pas lu le texte adopté
+> du 18/12.***
+>
+> ✅ *Asymétrie favorable, nommée sans être prise pour un verdict : **le Conseil constitutionnel ne
+> peut que censurer, jamais ajouter** — sa décision ne peut donc qu'améliorer la situation, jamais
+> l'aggraver.*
+
+**Conséquence pour ce fichier.** *Les trois points à verrouiller sur le DIC de PAEEM, listés au bas
+de ce document, **restent ouverts**, et un quatrième s'y ajoute : **lire le texte promulgué** avant
+tout achat d'un ETF synthétique supplémentaire. **L'appel C056 est en `⏸️ EN ATTENTE DE
+L'INSTRUMENT`**, résolution à la promulgation.*
+
+**Fait distinct, sur la date** : *au 31/12/2026 le WPEA détenu **reste éligible au PEA**, la
+réglementation en vigueur étant inchangée. **C'est un fait sur aujourd'hui, pas une résolution.***
