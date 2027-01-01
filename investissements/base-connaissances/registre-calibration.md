@@ -5366,3 +5366,77 @@ refuse.*
 
 **22 résolus · Brier moyen 0,2529 · 14 ouverts**, dont **C056 ⏸️**, **C061** *(10 %, butée ce soir)*
 et **C069** *(78 %, ROUVERT, butée ce soir)*.
+
+---
+
+# 🎊 01/01/2027 — **TROIS RÉSOLUTIONS** sur la clôture du 31/12/2026
+
+| Réf | Proposition | P | Issue | **Brier** |
+|---|---|---|---|---|
+| **C056** | Éligibilité PEA des ETF synthétiques maintenue au 31/12/2026 | 78 % | ✅ **VRAI** | **0,0484** |
+| **C061** | S&P 500 ≤ 6 795,99 à un moment avant le 31/12/2026 | 10 % | ❌ **FAUX** | **0,0100** |
+| **C069** | Jensen Huang encore DG de Nvidia au 31/12/2026 *(ROUVERT)* | 78 % | ✅ **VRAI** | **0,0484** |
+
+**25 résolus · Brier moyen 0,2529 → 0,2268 · 11 ouverts** *(C011 · C014 · C015 · C017 · C054 · C065 ·
+C067 · C070 · C071 · C072 · C074)*.
+
+## 🔴 D'abord : la correction de ce que j'ai écrit le 31/12
+*J'avais écrit « la loi n'est pas promulguée » et passé C056 en `⏸️ EN ATTENTE DE L'INSTRUMENT`.*
+**Faux** : **loi n° 2026-1330 du 30/12/2026, JO du 31/12**, décision du Conseil constitutionnel
+**n° 2026-919 DC du 30/12**. *Mes sources s'arrêtaient au 28/12 et j'ai pris leur silence pour l'état
+du monde, sur un acte dont la date limite constitutionnelle tombait dans ma fenêtre d'ignorance.*
+**→ R87 marquée *(cas fondateur faux)* · R88 ajoutée.**
+
+## C056 — pourquoi il se résout aujourd'hui, et pas hier
+*Ce qui a changé est un **état**, pas un avis :*
+1. **Le véhicule législatif est CLOS** — aucun amendement ne peut plus y entrer.
+2. **Réponse ministérielle publiée au JO du 01/12/2026** : le gouvernement « n'envisage pas de
+   remettre en cause l'éligibilité au PEA des fonds à réplication synthétique ».
+3. Les censures du Conseil *(8 dispositions, surtout des cavaliers)* n'effleurent pas le sujet.
+4. Aucune source ne rapporte d'amendement adopté, **et l'absence est informative** : une mesure sur
+   ~13 Md€ d'épargne, en une en août quand elle n'était qu'envisagée, n'aurait pas été adoptée dans
+   le silence des sites spécialisés.
+
+> 🚧 **Non lu : le texte promulgué.** *Les quatre sources primaires restent **bloquées par la
+> politique réseau** — signalées, non contournées.*
+> ⚠️ **La conclusion m'arrange : 0,0484 contre 0,6084.** *D'où deux jours avant d'y venir, et la
+> mention explicite de ce que je n'ai pas lu.*
+
+**💰 Coût du plafond de charte, journalisé comme promis le 27/09** :
+```
+raisonnement brut   97 %        rétraction   87,6 %        ENREGISTRÉ   78 %
+Brier obtenu  0,0484      Brier à 87,6 %  0,0154      → LE PLAFOND COÛTE 0,0330
+```
+
+## C061 — la note qui ignorait le prix avait raison
+```
+minimum de la fenêtre (04/10 → 31/12 incluse)   6 893,46
+seuil                                            6 795,99      jamais atteint, à 1,43 % près
+```
+> 🔑 *Autocritique du **21/11** (« mon 10 % est trop bas »), **rétractée le 28/11**. Croyance courante
+> montée à **~40 % le 15/12**, redescendue à 1 % le 30/12.*
+> ```
+> note tenue à 10 %          Brier 0,0100   ← meilleur score du registre
+> si révisée à 40 % (15/12)  Brier 0,1600   ← seize fois pire
+> ```
+> ***La note qui ignorait le prix avait raison ; la croyance courante n'a fait que suivre le prix.***
+> *Premier verdict du dispositif à deux colonnes — **et il va contre la colonne que j'ai ajoutée**.*
+
+## C069 — le plafond a joué DANS LES DEUX SENS sur le même appel
+```
+18/11   résolu FAUX, cinq semaines trop tôt   → le plafond SAUVAIT 0,2016   [retiré le 24/11, R74]
+01/01   résolu VRAI, à sa butée               → le plafond COÛTE
+```
+> *Le même garde-fou, sur la même proposition, protège puis pénalise. **Il mord, et pas seulement
+> quand ça arrange** — et c'est **R74** qui a rendu la démonstration possible, en m'obligeant à
+> rouvrir l'appel que j'avais scoré trop tôt.*
+
+## 🎲 Scénarios du 27/12 — tirage 2 sur 10
+*Clôture **7 265,61** contre référence 7 430,93 → **bande C**, à **0,55 point** de la borne exacte
+(7 265,0561).* **J'avais publié des bornes arrondies pour un test qui se décide à la borne** — la
+définition en σ tranche, et elle donne C, qui m'arrange : raison de plus de trancher sur la
+définition.
+```
+moi 0,2374   ·   normale 0,2783   ·   échantillon 0,2998      → je gagne de 0,0409
+cumul 2 tirages : moi 0,6748 · normale 0,5566 → je perds encore de 0,1182
+```
