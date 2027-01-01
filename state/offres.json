@@ -1,6 +1,6 @@
 {
  "_doc": "Source de vérité du job board artifact. Chaque run quotidien : ajouter les NOUVELLES offres publiées au brief, mettre à jour st (ouverte/fermee/incertaine) et jours des suivies, puis python3 state/build_board.py et republier l'artifact (même URL). Champs : d=date publication brief, b=n° brief, s=cible|solide|avoir, st=ouverte|fermee|incertaine, t=titre, c=entreprise, l=lieu, tx=taux, ct=contrat, xp=expérience exigée, u=lien verbatim (null=à retrouver), n=note/accroche, g=GenAI, cl=mention Claude, dl=deadline, suivi=pin re-checké quotidiennement, depuis=date première apparition pour les suivies",
- "maj": "2026-12-31",
+ "maj": "2027-01-01",
  "offres": [
   {
    "d": "2026-10-03",
@@ -8311,7 +8311,7 @@
    "b": 112,
    "st": "ouverte",
    "cl": false,
-   "dl": "2027-01-02",
+   "dl": "2027-01-03",
    "s": "solide",
    "t": "Responsable communication - Recherche et Initiatives stratégiques",
    "c": "EPFL (Vice-présidence recherche et initiatives stratégiques)",
@@ -8810,6 +8810,41 @@
    "inf": [
     "Poste senior avec management d'équipe",
     "100 % sur site"
+   ],
+   "at": ""
+  },
+  {
+   "d": "2027-01-01",
+   "b": 121,
+   "st": "ouverte",
+   "cl": false,
+   "dl": null,
+   "s": "cible",
+   "t": "Creative Technologist",
+   "c": "Jobgether (client non nommé, production publicitaire)",
+   "l": "Suisse",
+   "dist": "n.p.",
+   "tx": "100%",
+   "ct": "n.p.",
+   "xp": "n.p.",
+   "lg": "EN",
+   "g": true,
+   "u": "https://ch.linkedin.com/jobs/view/creative-technologist-at-jobgether-4506597440",
+   "n": "Transformer les workflows créatifs (designers, DA, production publicitaire) en « AI skills » réutilisables exécutables par des agents IA : instructions, références, scripts, contrôles qualité ; traduire DA et chartes en prompts et règles de mise en page ; choisir les modèles d'image et de vidéo ; appliquer le tout à de vrais projets clients. Profil : design graphique ou direction artistique avec portfolio, aisance avec les agents de code IA, MCP, API, Git.",
+   "fit": {
+    "m": 2,
+    "da": 3,
+    "ia": 3,
+    "pct": 90
+   },
+   "ms": [
+    "AI skills pour agents",
+    "Direction artistique traduite en prompts",
+    "Génération image et vidéo"
+   ],
+   "inf": [
+    "Client non nommé",
+    "Lieu en Suisse non précisé"
    ],
    "at": ""
   }

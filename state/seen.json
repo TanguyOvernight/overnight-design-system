@@ -1,7 +1,7 @@
 {
  "_doc": "État persistant de déduplication. vus = liens/ids déjà rencontrés par source. postees = offres envoyées dans Slack. La clé primaire est toujours le lien/id, jamais la date.",
  "maj": "2026-11-27",
- "dernier_brief": 120,
+ "dernier_brief": 121,
  "vus": {
   "jobup": [
    "https://www.jobup.ch/fr/emplois/detail/e0d84c8f-749d-4fc8-bfe4-c2d090384441/",
@@ -6219,7 +6219,8 @@
    "4506268942",
    "4506225915",
    "4505382049",
-   "4505870972"
+   "4505870972",
+   "4506597440"
   ],
   "chuv": [
    "https://recrutement.chuv.ch/vacancy/motion-designer-videaste-au-sein-du-service-de-communication-316433.html"
@@ -6285,7 +6286,8 @@
    "hirondelle-assistant-comm-2712",
    "workana-ssm-2912",
    "neuralconcept-techmkt-2912",
-   "spataro-onlinemkt-2912"
+   "spataro-onlinemkt-2912",
+   "skillveris-director-0101"
   ],
   "lever": [
    "3d1597a7-4535-4f22-8554-9a4a5df242b9",
@@ -11701,6 +11703,14 @@
    "titre": "Communications Manager - Social Media & Campaigns",
    "entreprise": "Nestlé (Corporate Affairs)",
    "lien": "https://ch.linkedin.com/jobs/view/communications-manager-social-media-campaigns-at-nestl%C3%A9-4507315716"
+  },
+  {
+   "brief": 121,
+   "date": "2027-01-01",
+   "score": "🎯",
+   "titre": "Creative Technologist",
+   "entreprise": "Jobgether (client non nommé, production publicitaire)",
+   "lien": "https://ch.linkedin.com/jobs/view/creative-technologist-at-jobgether-4506597440"
   }
  ]
 }
