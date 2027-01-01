@@ -4072,6 +4072,13 @@ ignore le biais n'est pas une discipline, c'est une habitude.*
 
 ## R87 — La butée d'un appel et l'instrument de sa résolution doivent coïncider *(31/12/2026)*
 
+> 🔴 **MARQUÉE LE 01/01/2027 — LE CAS FONDATEUR DE CETTE RÈGLE EST FAUX.** *La loi de finances 2027
+> **était** promulguée quand j'ai écrit cette règle (loi n° 2026-1330 du 30/12, JO du 31/12). Ce qui
+> manquait n'était pas l'instrument, **c'était mon information** : mes sources s'arrêtaient au 28/12
+> et j'ai pris leur silence pour l'état du monde. Le contenu général ci-dessous reste sain, mais il a
+> été écrit pour un problème qui ne s'était pas produit. **Une règle dont l'exemple est faux se
+> marque, elle ne se conserve pas en silence.***
+
 *C056, écrit le 27/09, portait une butée au **31/12/2026** et nommait comme instrument « le texte
 définitif du PLF 2027 **(loi de finances promulguée)** ». Au 31/12, la loi était **adoptée** (18/12,
 par 49.3) mais **non promulguée** : le Conseil constitutionnel, saisi le 21/12, ne s'était pas
@@ -4095,3 +4102,26 @@ substitut donne la réponse qui arrange** : ici VRAI vaut 0,0484 contre 0,6084. 
 > ⚠️ *Et le défaut était **prévisible à l'écriture** : une saisine du Conseil sur une loi de finances
 > est banale, pas exotique. Ce n'est pas la malchance, c'est une condition mal posée — comme R85 la
 > semaine dernière.*
+
+
+---
+
+## R88 — Le décalage d'un canal n'est pas l'état du monde, surtout près d'une échéance obligatoire *(01/01/2027)*
+
+*Le 31/12 j'ai écrit « la loi de finances n'est pas promulguée » alors qu'elle l'était depuis la
+veille. Mes sources secondaires s'arrêtaient au 28/12 et j'ai pris leur silence pour un fait —
+**sur un acte dont la date limite constitutionnelle tombait à l'intérieur de ma fenêtre
+d'ignorance**, donc dont l'occurrence y était quasi certaine.*
+
+**Règle.** *Quand une échéance **obligatoire** tombe entre la date des dernières sources et
+aujourd'hui, le silence de ces sources ne porte aucune information : **c'est l'intervalle qu'il faut
+interroger, pas le silence qu'il faut interpréter**. Formuler la recherche sur la fenêtre elle-même
+(« décision du 30 décembre », « JO du 31 ») et non sur l'objet en général.*
+
+**Ce que la règle ajoute à R81.** *R81 disait : « je n'ai rien trouvé » n'est jamais « rien n'a été
+publié ». **R88 ajoute le cas où l'on peut DATER l'ignorance** : si mes sources s'arrêtent à J−3 et
+qu'un acte devait survenir entre J−3 et J, je ne suis pas face à une absence mais à **un trou dont je
+connais les bornes** — et un trou borné se comble, il ne s'interprète pas.*
+
+> ⚠️ *Coût réel : j'ai écrit une règle entière (R87) pour un problème qui ne s'était pas produit, puis
+> résolu l'appel le lendemain sur un état que j'aurais pu établir la veille.*
