@@ -1,0 +1,7 @@
+ligne,ticker,valeur_depart,valeur_fin,gain_eur,perf_pct,devise_cotation,depart
+Vanguard Total Stock Market,VTI,246.09,288.64,+42.55,17.29,USD,02/01/2026
+iShares Core MSCI World,SWDA,199.21,235.91,+36.70,18.42,GBX,02/01/2026 — CORRIGE le 01/01/2027 (199.21 et non 172.73, qui etait le PRU)
+Nvidia,NVDA,170.11,134.44,-35.67,-20.97,USD,02/01/2026 — CORRIGE le 01/01/2027 (170.11 et non 133.94, qui etait le PRU)
+Tesla,TSLA,192.01,189.20,-2.81,-1.46,USD,02/01/2026
+Microsoft,MSFT,65.25,69.84,+4.59,7.03,USD,02/01/2026
+iShares MSCI World Swap PEA,WPEA,495.74,505.40,+9.66,1.95,EUR,01/10/2026 (ton achat)
