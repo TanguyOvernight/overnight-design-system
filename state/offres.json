@@ -1,6 +1,6 @@
 {
  "_doc": "Source de vérité du job board artifact. Chaque run quotidien : ajouter les NOUVELLES offres publiées au brief, mettre à jour st (ouverte/fermee/incertaine) et jours des suivies, puis python3 state/build_board.py et republier l'artifact (même URL). Champs : d=date publication brief, b=n° brief, s=cible|solide|avoir, st=ouverte|fermee|incertaine, t=titre, c=entreprise, l=lieu, tx=taux, ct=contrat, xp=expérience exigée, u=lien verbatim (null=à retrouver), n=note/accroche, g=GenAI, cl=mention Claude, dl=deadline, suivi=pin re-checké quotidiennement, depuis=date première apparition pour les suivies",
- "maj": "2027-01-01",
+ "maj": "2027-01-02",
  "offres": [
   {
    "d": "2026-10-03",
@@ -8311,7 +8311,7 @@
    "b": 112,
    "st": "ouverte",
    "cl": false,
-   "dl": "2027-01-03",
+   "dl": "2027-01-04",
    "s": "solide",
    "t": "Responsable communication - Recherche et Initiatives stratégiques",
    "c": "EPFL (Vice-présidence recherche et initiatives stratégiques)",
@@ -8845,6 +8845,41 @@
    "inf": [
     "Client non nommé",
     "Lieu en Suisse non précisé"
+   ],
+   "at": ""
+  },
+  {
+   "d": "2027-01-02",
+   "b": 122,
+   "st": "ouverte",
+   "cl": false,
+   "dl": null,
+   "s": "solide",
+   "t": "Digital Marketing Manager (marché local)",
+   "c": "The Flex / Base360.ai (SaaS pour locations courte durée)",
+   "l": "Remote Suisse",
+   "dist": "Remote",
+   "tx": "100%",
+   "ct": "n.p.",
+   "xp": "croissance démontrée (années non chiffrées)",
+   "lg": "langue du marché visé (FR natif pour la Suisse romande)",
+   "g": true,
+   "u": "https://ch.linkedin.com/jobs/view/digital-marketing-manager-at-the-flex-4507835090",
+   "n": "Lancer Base360, le système d'exploitation IA des opérateurs de location courte durée, sur ton marché et dans ta langue : Meta ads, SEO et recherche IA, prospection, YouTube, social, partenariats, email, contenus locaux pour générer des démos. L'annonce demande d'utiliser les outils IA au quotidien. Salaire, primes de performance et equity après 6 mois ; travail direct avec le fondateur (passé par Y Combinator).",
+   "fit": {
+    "m": 3,
+    "da": 1,
+    "ia": 1,
+    "pct": 62
+   },
+   "ms": [
+    "Growth marketing multicanal",
+    "Contenus en français",
+    "Outils IA au quotidien"
+   ],
+   "inf": [
+    "Très orienté croissance et chiffres",
+    "Rythme start-up"
    ],
    "at": ""
   }

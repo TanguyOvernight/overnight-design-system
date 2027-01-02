@@ -1,7 +1,7 @@
 {
  "_doc": "État persistant de déduplication. vus = liens/ids déjà rencontrés par source. postees = offres envoyées dans Slack. La clé primaire est toujours le lien/id, jamais la date.",
  "maj": "2026-11-27",
- "dernier_brief": 121,
+ "dernier_brief": 122,
  "vus": {
   "jobup": [
    "https://www.jobup.ch/fr/emplois/detail/e0d84c8f-749d-4fc8-bfe4-c2d090384441/",
@@ -6220,7 +6220,10 @@
    "4506225915",
    "4505382049",
    "4505870972",
-   "4506597440"
+   "4506597440",
+   "4507835090",
+   "4506707918",
+   "4505732964"
   ],
   "chuv": [
    "https://recrutement.chuv.ch/vacancy/motion-designer-videaste-au-sein-du-service-de-communication-316433.html"
@@ -6287,7 +6290,9 @@
    "workana-ssm-2912",
    "neuralconcept-techmkt-2912",
    "spataro-onlinemkt-2912",
-   "skillveris-director-0101"
+   "skillveris-director-0101",
+   "propulse-stratege-0201",
+   "recrudo-paidsocial-0201"
   ],
   "lever": [
    "3d1597a7-4535-4f22-8554-9a4a5df242b9",
@@ -11711,6 +11716,14 @@
    "titre": "Creative Technologist",
    "entreprise": "Jobgether (client non nommé, production publicitaire)",
    "lien": "https://ch.linkedin.com/jobs/view/creative-technologist-at-jobgether-4506597440"
+  },
+  {
+   "brief": 122,
+   "date": "2027-01-02",
+   "score": "✅",
+   "titre": "Digital Marketing Manager (marché local)",
+   "entreprise": "The Flex / Base360.ai (SaaS pour locations courte durée)",
+   "lien": "https://ch.linkedin.com/jobs/view/digital-marketing-manager-at-the-flex-4507835090"
   }
  ]
 }
