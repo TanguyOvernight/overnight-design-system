@@ -5440,3 +5440,42 @@ définition.
 moi 0,2374   ·   normale 0,2783   ·   échantillon 0,2998      → je gagne de 0,0409
 cumul 2 tirages : moi 0,6748 · normale 0,5566 → je perds encore de 0,1182
 ```
+
+---
+
+# 📋 02/01/2027 — REVUE · **C015 mesure un programme qui n'existe pas**
+
+## Le constat
+**C015** *(ouvert le 27/07, **P = 25 %**, butée **31/12/2027**)* : « la poche offensive (150 €/mois,
+règles du 27/07) **BAT** le versement équivalent au cœur WPEA ».
+*Méthode de résolution écrite : « **perf pondérée par dates d'achat** vs WPEA acheté aux mêmes
+dates ».*
+
+> 🔴 **La poche offensive a reçu ZÉRO EURO en cinq mois.** *Aucun ordre passé depuis le 27/07.*
+> **Aucune date d'achat à pondérer : la méthode de résolution porte sur un ensemble vide.**
+
+## ⚖️ Engagement pré-commis, un an avant la butée
+**Si la poche offensive n'a reçu aucun euro au 31/12/2027 → C015 résout `⏸️ VOID`, et NON `❌ FAUX`.**
+*Un programme non financé **n'a pas été testé** ; il n'a pas échoué. La proposition porte sur une
+**comparaison de performance**, pas sur ma décision de financer.*
+
+```
+C015 résolu FAUX  →  Brier 0,0625   ← MEILLEUR que la moyenne actuelle (0,2268)
+C015 en VOID      →  aucun score, donc une bonne note retirée de la moyenne
+```
+> 💰 ***L'option honnête est l'option chère.*** *D'où le pré-engagement **maintenant**, pendant que
+> j'ignore laquelle m'arrangera. Décidée à la butée, elle aurait eu l'apparence d'un arrangement —
+> comme le minimum hors fenêtre du 31/12.*
+
+## R84, 2ᵉ application — comparaison croisée des 11 ouverts
+**Une seule incohérence, déjà connue** : **C014** *(35 %, 30/06/2027)* ⊂ **C071** *(25 %,
+31/12/2027)*, même seuil Lilly → **paire dominée**, les deux notes tenues.
+*Les neuf autres portent sur des objets distincts. **Aucune nouvelle paire dominée.***
+
+## ✅ Point de méthode établi ce jour
+*Les appels dont la candidate a été **TUÉE** (ICAPE 13/11, Vetoquinol 17/11) ou **RÉFUTÉE** (X-FAB
+02/11) **restent valides** : la proposition porte sur un fait publié par l'émetteur, pas sur une
+détention.* **Tuer une candidate ne ferme pas son appel** — *sinon un pari perdant s'effacerait en
+abandonnant le dossier.*
+
+**25 résolus · Brier moyen 0,2268 · 11 ouverts.**
